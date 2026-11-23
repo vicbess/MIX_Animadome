@@ -2,20 +2,224 @@
  "format": 1,
  "mix": "sylvasonic",
  "user": "vicbess",
- "publishedAt": "2026-11-19T22:54:10.145Z",
- "toolVersion": "2.3.0",
+ "publishedAt": "2026-11-23T00:38:37.506Z",
+ "toolVersion": "2.6.0",
  "audio": "audio.mp3",
  "duration": 1397,
  "phases": [
   {
    "id": "p00000",
-   "version": 1,
-   "hash": "1apl798fubs",
+   "num": "1",
+   "version": 2,
+   "hash": "2b2g6te2ura",
    "start": 0,
+   "end": 210,
+   "title": "Aube dans la canopée",
+   "descriptif": "[00:00 => 03:30] Aube dans la canopée\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLe jour se lève sous la canopée : feuillage sombre, un puits de lumière au sommet, les premiers oiseaux s'éveillent.\n**▸ Feuillage**\n**• Des feuilles séparées, réparties sur tout le dôme, qui se balancent dans le vent (plus fort sur les rafales d'aigus) ; le noir est l'espace entre les feuilles ; trouée de ciel turquoise pâle au sommet.**\n**▸ Plumage**\n**• Trois territoires d'oiseaux (groupe « aube » : turquoise, émeraude, magenta) à peine éveillés, qui s'allument quand leurs oiseaux chantent.**\n**▸ Ramage**\n**• Chaque chant de la bande des oiseaux (aigus) allume une courte trille de perles dans le territoire de son espèce.**\n_Son : à noter (ambiance zen, premiers chants, instruments)._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "level": 0.8
+     },
+     {
+      "n": "Plumage",
+      "set": "aube",
+      "floor": 0.15
+     },
+     {
+      "n": "Ramage",
+      "set": "aube",
+      "size": 0.9
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00210",
+   "num": "2",
+   "version": 1,
+   "hash": "1ku6okqzmzl",
+   "start": 210,
+   "end": 390,
+   "title": "Les oiseaux seuls",
+   "descriptif": "[03:30 => 06:30] Les oiseaux seuls\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nPlus rien que les oiseaux : tout le dôme devient une volière, chaque espèce à sa place.\n**▸ Plumage**\n**• Dix territoires (groupe « tous ») : chaque couleur reste dans son secteur.**\n**▸ Ramage**\n**• Trilles de perles sur chaque chant, plus grandes ; un halo qui retombe lentement.**\n**▸ Lianes**\n**• Quelques lianes poussent du bord vers le sommet et fleurissent au bout.**\n_Son : à noter (espèces entendues, placement dans l'espace, densité des chants)._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Plumage",
+      "set": "tous",
+      "floor": 0.35
+     },
+     {
+      "n": "Ramage",
+      "set": "tous",
+      "size": 1.1
+     },
+     {
+      "n": "Lianes",
+      "count": 8,
+      "level": 0.8
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00390",
+   "num": "3",
+   "version": 1,
+   "hash": "1n1v6esrh2l",
+   "start": 390,
+   "end": 600,
+   "title": "Expérimental : électro puis trap",
+   "descriptif": "[06:30 => 10:00] Expérimental : électro puis trap\n⏱ Timing : début __:__ → fin __:__ · électro : __:__ → __:__ · trap : __:__ → __:__ · repères : ____________________\nChœur solaire : les grands perroquets prennent la place, sur des basses lourdes.\n**▸ Plumage**\n**• Groupe « solaire » (écarlate, orange feu, jaune) : territoires éveillés par les chants.**\n**▸ Ramage**\n**• Chants en trilles, avec une force minimale pour ne garder que les cris marqués.**\n**▸ Feuillage**\n**• Feuillage très bas en fond.**\n**▸ CriAra (event)**\n**• Posé sur les cris les plus marqués : éclat net sur l'attaque, répété deux ou trois fois.**\n_Son : à noter (entrée de l'électro, bascule en trap, grosses basses, oiseaux)._\n  - [06:30 => 08:00] Électro.\n  - [08:00 => 10:00] Trap, grosses basses et oiseaux.",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "level": 0.35
+     },
+     {
+      "n": "Plumage",
+      "set": "solaire",
+      "floor": 0.12
+     },
+     {
+      "n": "Ramage",
+      "set": "solaire",
+      "size": 1.2,
+      "minS": 0.45
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00600",
+   "num": "4",
+   "version": 1,
+   "hash": "xnewmaf95r",
+   "start": 600,
+   "end": 870,
+   "title": "Techno tribale I : la forêt de nuit",
+   "descriptif": "[10:00 => 14:30] Techno tribale I : la forêt de nuit\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa nuit tombe sur la forêt : feuillage bleu-vert sombre, lucioles, oiseaux nocturnes.\n**▸ Feuillage**\n**• Version nuit : bleu-vert, plus sombre.**\n**▸ Lucioles**\n**• Insectes lumineux qui errent et clignotent, plus nombreux quand les aigus sont denses.**\n**▸ Ramage**\n**• Groupe « nuit » (violet, bleu glacier, blanc lunaire) : chants rares et ponctuels.**\n_Son : à noter (percussions, oiseaux étranges, insectes)._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "night": 1,
+      "level": 0.7
+     },
+     {
+      "n": "Lucioles",
+      "count": 36
+     },
+     {
+      "n": "Ramage",
+      "set": "nuit",
+      "minS": 0.5,
+      "rate": 0.7
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00870",
+   "num": "5",
+   "version": 1,
+   "hash": "ra7phdn7kl",
+   "start": 870,
+   "end": 1110,
+   "title": "Techno tribale II : les grenouilles",
+   "descriptif": "[14:30 => 18:30] Techno tribale II : les grenouilles\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLes grenouilles se répondent au ras du sol, sous les percussions.\n**▸ Feuillage**\n**• Version nuit.**\n**▸ Grenouilles**\n**• Grenouilles posées près du bord : chaque coassement (bas-médiums) gonfle le sac vocal de l'une d'elles.**\n**▸ Lucioles**\n**• Moins nombreuses.**\n**▸ Ramage**\n**• Groupe « nuit ».**\n_Son : à noter (grenouilles, percussions, morceau suivant)._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "night": 1,
+      "level": 0.6
+     },
+     {
+      "n": "Grenouilles",
+      "count": 6
+     },
+     {
+      "n": "Lucioles",
+      "count": 20
+     },
+     {
+      "n": "Ramage",
+      "set": "nuit",
+      "minS": 0.55,
+      "rate": 0.6
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01110",
+   "num": "6",
+   "version": 1,
+   "hash": "1rrt82wulfx",
+   "start": 1110,
+   "end": 1290,
+   "title": "Techno tribale III",
+   "descriptif": "[18:30 => 21:30] Techno tribale III\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nÀ décrire.\n**▸ Feuillage**\n**• Version nuit.**\n**▸ Grenouilles**\n**▸ Ramage**\n**• Groupe « nuit ».**\n_Son : à noter._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "night": 1,
+      "level": 0.6
+     },
+     {
+      "n": "Grenouilles",
+      "count": 7,
+      "minS": 0.5
+     },
+     {
+      "n": "Ramage",
+      "set": "nuit",
+      "minS": 0.5
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01290",
+   "num": "7",
+   "version": 1,
+   "hash": "1qu9uwojla2",
+   "start": 1290,
    "end": 1397,
-   "title": "À décrire",
-   "descriptif": "[00:00 => 23:17] À décrire",
-   "fx": null,
+   "title": "Clairière au petit jour",
+   "descriptif": "[21:30 => 23:17] Clairière au petit jour\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa forêt se réveille dans une clairière : lianes en fleurs, feuillage vert, derniers chants.\n**▸ Feuillage**\n**• Version jour, puits de lumière au sommet.**\n**▸ Lianes**\n**• Les lianes poussent et fleurissent.**\n**▸ Plumage**\n**• Groupe « clairière » (indigo, émeraude, or).**\n**▸ Ramage**\n**• Groupe « clairière ».**\n**▸ Parade, Colibri, Envol (events)**\n**• Posés sur les chants forts et la rafale de chants du début de phase ; une dernière volée s'envole sur les derniers chants.**\n_Son : à noter (sortie des basses, derniers oiseaux, fin)._",
+   "fx": {
+    "fx": [
+     {
+      "n": "Feuillage",
+      "level": 0.8
+     },
+     {
+      "n": "Lianes",
+      "count": 12
+     },
+     {
+      "n": "Plumage",
+      "set": "clairiere",
+      "floor": 0.3
+     },
+     {
+      "n": "Ramage",
+      "set": "clairiere"
+     }
+    ]
+   },
    "events": []
   }
  ]
