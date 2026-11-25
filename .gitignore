@@ -19,3 +19,6 @@ analysis.log
 analysis2.log
 analysis2.err
 analysis2.js
+
+# Ambisonie : audio et guide calculés (locaux, jamais publiés)
+ambisonie/
