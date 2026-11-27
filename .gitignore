@@ -22,3 +22,6 @@ analysis2.js
 
 # Ambisonie : audio et guide calculés (locaux, jamais publiés)
 ambisonie/
+
+# Type des pistes choisi avant analyse (local)
+analysis-types.json
