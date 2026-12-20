@@ -2,16 +2,16 @@
  "format": 1,
  "mix": "sylvasonic",
  "user": "vicbess",
- "publishedAt": "2026-12-20T00:19:18.245Z",
- "toolVersion": "2.9.0",
+ "publishedAt": "2026-12-20T16:19:16.436Z",
+ "toolVersion": "2.9.1",
  "audio": "audio.mp3",
  "duration": 2711,
  "phases": [
   {
    "id": "p00000",
    "num": "1",
-   "version": 3,
-   "hash": "ueelbjcc9t",
+   "version": 4,
+   "hash": "dznpivhz1k",
    "start": 0,
    "end": 91,
    "title": "Aube dans la canopée",
@@ -45,7 +45,22 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Migration",
+     "on": 11.6,
+     "span": 5.5,
+     "ov": {
+      "th": -1.2,
+      "son": "high",
+      "col": "#CFF5E4",
+      "col2": "#00A896",
+      "level": 0.85
+     },
+     "cid": "11.6"
+    }
+   ]
   },
   {
    "id": "p00091",
@@ -267,8 +282,8 @@
   {
    "id": "p00504",
    "num": "3b",
-   "version": 1,
-   "hash": "76b0rz7my0",
+   "version": 2,
+   "hash": "1nx1nmmrpey",
    "start": 504,
    "end": 581,
    "title": "Oiseaux-synthés",
@@ -305,7 +320,20 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Migration",
+     "on": 555.1,
+     "span": 5,
+     "ov": {
+      "th": 0,
+      "col": "#FFE9A8",
+      "col2": "#FF5400"
+     },
+     "cid": "555.1"
+    }
+   ]
   },
   {
    "id": "p00581",
@@ -355,8 +383,8 @@
   {
    "id": "p00600",
    "num": "4",
-   "version": 2,
-   "hash": "l4irnnmt7w",
+   "version": 3,
+   "hash": "t4id5r02ty",
    "start": 600,
    "end": 761,
    "title": "TRAP-music tribale avec bruits d'oiseaux :",
@@ -401,7 +429,24 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Regard",
+     "on": 713.2,
+     "span": 7,
+     "ov": {
+      "th": 1.3,
+      "col": "#4CC9F0",
+      "col2": "#F2E9FF",
+      "clin": [
+       3.95,
+       6.35
+      ]
+     },
+     "cid": "713.2"
+    }
+   ]
   },
   {
    "id": "p00761",
@@ -522,8 +567,8 @@
   {
    "id": "p00870",
    "num": "5",
-   "version": 2,
-   "hash": "1x96lnp90sq",
+   "version": 3,
+   "hash": "25xdt5skdho",
    "start": 870,
    "end": 1110,
    "title": "Techno expérimentale : le bois et les arbres sont vivants",
@@ -591,7 +636,50 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Craquement",
+     "on": 874.7,
+     "span": 3.4,
+     "ov": {
+      "th": 2.2,
+      "len": 4
+     },
+     "cid": "874.7"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Craquement",
+     "on": 883.2,
+     "span": 4.2,
+     "ov": {
+      "th": -0.6
+     },
+     "cid": "883.2"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Craquement",
+     "on": 905,
+     "span": 4.2,
+     "ov": {
+      "th": -2.2
+     },
+     "cid": "905"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Craquement",
+     "on": 915,
+     "span": 4,
+     "ov": {
+      "th": 3,
+      "len": 6
+     },
+     "cid": "915"
+    }
+   ]
   },
   {
    "id": "p01110",
@@ -643,8 +731,8 @@
   {
    "id": "p01231",
    "num": "6b",
-   "version": 1,
-   "hash": "qbvr8qngdj",
+   "version": 2,
+   "hash": "ej4n6ilivk",
    "start": 1231,
    "end": 1290,
    "title": "Partie calme de la phase 6",
@@ -709,13 +797,30 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Regard",
+     "on": 1236.9,
+     "span": 6.5,
+     "ov": {
+      "th": -1.9,
+      "col": "#B14CFF",
+      "col2": "#E9FBFF",
+      "clin": [
+       3.5,
+       4
+      ]
+     },
+     "cid": "1236.9"
+    }
+   ]
   },
   {
    "id": "p01290",
    "num": "7",
-   "version": 2,
-   "hash": "4gm5k83bqx",
+   "version": 3,
+   "hash": "1qumgtkobu7",
    "start": 1290,
    "end": 1397,
    "title": "Techno tribale II",
@@ -747,7 +852,24 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Regard",
+     "on": 1292.8,
+     "span": 7,
+     "ov": {
+      "th": 2.4,
+      "col": "#B14CFF",
+      "col2": "#CAF0F8",
+      "clin": [
+       2.3,
+       4.9
+      ]
+     },
+     "cid": "1292.8"
+    }
+   ]
   },
   {
    "id": "p01397",
@@ -805,8 +927,8 @@
   {
    "id": "p01567",
    "num": "11",
-   "version": 1,
-   "hash": "1fnv1ou4ki6",
+   "version": 2,
+   "hash": "2voliqjy7p",
    "start": 1567,
    "end": 1793,
    "title": "Techno tribale IV",
@@ -862,7 +984,24 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Regard",
+     "on": 1568,
+     "span": 8,
+     "ov": {
+      "th": 1.2,
+      "col": "#FFD60A",
+      "col2": "#EFFFD6",
+      "clin": [
+       4.6,
+       5.5
+      ]
+     },
+     "cid": "1568"
+    }
+   ]
   },
   {
    "id": "p01793",
@@ -965,8 +1104,8 @@
   {
    "id": "p01979",
    "num": "14",
-   "version": 1,
-   "hash": "2babd3zwlvt",
+   "version": 2,
+   "hash": "1b64ofbbvf4",
    "start": 1979,
    "end": 2156,
    "title": "Electro expérimentale",
@@ -1005,7 +1144,42 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Dominos",
+     "on": 2013.4,
+     "span": 4,
+     "ov": {
+      "th": 2.4,
+      "dir": 1
+     },
+     "cid": "2013.4"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Dominos",
+     "on": 2105.3,
+     "span": 4.2,
+     "ov": {
+      "th": 1,
+      "dir": 1,
+      "len": 13
+     },
+     "cid": "2105.3"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Dominos",
+     "on": 2134.1,
+     "span": 4,
+     "ov": {
+      "th": -2.4,
+      "dir": -1
+     },
+     "cid": "2134.1"
+    }
+   ]
   },
   {
    "id": "p02156",
@@ -1065,8 +1239,8 @@
   {
    "id": "p02183",
    "num": "16",
-   "version": 1,
-   "hash": "snwp0kgbbt",
+   "version": 2,
+   "hash": "vvimfzjuoj",
    "start": 2183,
    "end": 2326,
    "title": "Entrée dans la forêt millénaire",
@@ -1117,7 +1291,58 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Regard",
+     "on": 2184.2,
+     "span": 7.5,
+     "ov": {
+      "th": -1.9,
+      "level": 0.85,
+      "col": "#F2B34A",
+      "col2": "#CAF0F8",
+      "clin": [
+       3.2,
+       5.8
+      ]
+     },
+     "cid": "2184.2"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Goutte",
+     "on": 2225.7,
+     "span": 3.8,
+     "ov": {
+      "level": 1.35,
+      "th": 1.1
+     },
+     "cid": "2225.7"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Goutte",
+     "on": 2267.5,
+     "span": 3.8,
+     "ov": {
+      "level": 1.35,
+      "th": 2.7
+     },
+     "cid": "2267.5"
+    },
+    {
+     "lib": 1,
+     "k": "lib:Goutte",
+     "on": 2301.3,
+     "span": 3.8,
+     "ov": {
+      "level": 1.35,
+      "th": -0.4
+     },
+     "cid": "2301.3"
+    }
+   ]
   },
   {
    "id": "p02326",
@@ -1309,8 +1534,8 @@
   {
    "id": "p02616",
    "num": "20",
-   "version": 1,
-   "hash": "1sxild94511",
+   "version": 2,
+   "hash": "iilq0bfj09",
    "start": 2616,
    "end": 2711,
    "title": "Fontaines et oiseaux, chants magiques",
@@ -1363,7 +1588,20 @@
      }
     ]
    },
-   "events": []
+   "events": [
+    {
+     "lib": 1,
+     "k": "lib:Migration",
+     "on": 2619,
+     "span": 5,
+     "ov": {
+      "th": 2.5,
+      "col": "#FFF3D6",
+      "col2": "#FFB703"
+     },
+     "cid": "2619"
+    }
+   ]
   }
  ]
 }

@@ -96,5 +96,16 @@ Phases 3b1, 4, 4b, 4b1, 5, 6, 6b, 10, 11, 12, 13, 14, 15, 17, 18, 19 dessinées 
 - Les 11 events et 7 variations automatiques qui restaient étaient calés sur l'ancien audio : retirés. Sauvegarde : `clean/backups/avant-barres-20261220/`.
 - Les phases déjà validées n'ont pas été touchées.
 
+## Events dans les moments vides (20 déc. 2026, **à juger par l'auteur**)
+Demande de l'auteur : peu d'events, surtout là où l'image « fait vide ». 18 events, 5 types, tous dessinés avec les barres ; posés par la page, calés sur un son réel, couleurs de la phase, place et taille différentes à chaque fois. Les anciens events (Parade, Colibri, Duo, Envol, CriAra, Floraison) ne servent plus.
+| Event | Ce qu'on voit | Où |
+|---|---|---|
+| Migration | vol d'oiseaux en V qui traverse le dôme | 0:11 ; 9:15 ; 43:39 |
+| Regard | deux yeux à pupille fendue s'ouvrent, clignent, se ferment | 11:53 ; 20:36 ; 21:32 ; 26:08 ; 36:24 |
+| Craquement | le bois se fend du sol vers le sommet, puis la sève le remplit | 14:34 ; 14:43 ; 15:05 ; 15:15 |
+| Dominos | rangée de barres qui tombe en cascade | 33:33 ; 35:05 ; 35:34 |
+| Goutte | goutte depuis le sommet, ronds dans l'eau | 37:05 ; 37:47 ; 38:21 |
+Pour Goutte et Dominos, c'est l'impact (30 % et 25 % de la durée) qui tombe sur le son, pas le début. Trouver les vides : `tools/mesure-vide.js`.
+
 ### Notes de collaborateurs
 (à ajouter sous un titre `### Notes de <utilisateur>`)
