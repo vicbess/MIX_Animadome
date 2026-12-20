@@ -1,785 +1,355 @@
 [
-    {
-        "name":  "LavaSpeed",
-        "on":  347,
-        "span":  7,
-        "why":  "phase 5 : la lave remonte vite dans les conduits, les graves reviennent fort"
-    },
-    {
-        "name":  "Balayage",
-        "on":  355,
-        "span":  2.5,
-        "why":  "phase 5 : un son cristallin brille à 5:55, une bande de lumière traverse le dôme"
-    },
-    {
-        "name":  "CrossGlitch",
-        "on":  372,
-        "span":  9.6,
-        "why":  "phase 5 : suite de sons cristallins aigus (bruitages 6:12 à 6:29)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  380,
-        "span":  5,
-        "why":  "phase 5 : suite de sons cristallins (6:12 à 6:29), spirale qui se resserre vers le sommet"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  412,
-        "span":  4,
-        "why":  "phase 5 : la batterie se densifie, une onde par kick"
-    },
-    {
-        "name":  "Ruée",
-        "on":  425,
-        "span":  4,
-        "why":  "phase 5 : fin de montée juste avant la phase 6 (la pression se prépare)"
-    },
-    {
-        "name":  "Cendres",
-        "on":  672,
-        "span":  14,
-        "why":  "phase 11 : retombée après l\u0027éruption, les cendres dérivent"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  690.5,
-        "span":  2.1,
-        "why":  "phase 11 : écho isolé quand la musique se tait (11:30)"
-    },
-    {
-        "name":  "Cendres",
-        "on":  760,
-        "span":  12,
-        "why":  "phase 11 : majesté calme, des cendres légères",
-        "ov":  {
-                   "level":  0.8
-               }
-    },
-    {
-        "name":  "Ruée",
-        "on":  793,
-        "span":  4,
-        "why":  "phase 11 : la musique revient d\u0027un coup à 13:21 (+16 dB)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  802,
-        "span":  4,
-        "why":  "phase 12 : le rythme revient d\u0027un coup (+69 dB)"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  808,
-        "span":  2.6,
-        "why":  "phase 12 : poussée de dubstep (13:28)"
-    },
-    {
-        "name":  "Balayage",
-        "on":  822,
-        "span":  2.5,
-        "why":  "phase 12 : impact fort à 13:41"
-    },
-    {
-        "name":  "Rien",
-        "on":  825,
-        "span":  0.5,
-        "why":  "phase 12 : creux net à 13:45 (le son tombe de 62 dB)"
-    },
-    {
-        "name":  "EvilPenta",
-        "on":  831,
-        "span":  4.5,
-        "why":  "phase 12 : le rythme repart à 13:51 (+41 dB)"
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  860,
-        "span":  8,
-        "why":  "phase 12 : le rythme dense s\u0027installe jusqu\u0027à 15:00"
-    },
-    {
-        "name":  "Spirale",
-        "on":  880,
-        "span":  6,
-        "why":  "phase 12 : le rythme dense s\u0027installe"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  895,
-        "span":  4,
-        "why":  "phase 12 : dernier tiers dense, avant le creux de 15:09"
-    },
-    {
-        "name":  "Cendres",
-        "on":  910,
-        "span":  20,
-        "why":  "phase 13 : lueur sombre, quelques cendres dans le creux",
-        "ov":  {
-                   "level":  0.8
-               }
-    },
-    {
-        "name":  "Vibration",
-        "on":  913,
-        "span":  4.5,
-        "why":  "phase 13 : graves profonds dans le creux le plus marqué (15:13 à 15:17)"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  926,
-        "span":  1.6,
-        "why":  "phase 13 : son cristallin isolé à 15:26"
-    },
-    {
-        "name":  "Ruée",
-        "on":  942,
-        "span":  3.5,
-        "why":  "phase 14 : remontée franche à partir de 15:45"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  946,
-        "span":  4,
-        "why":  "phase 14 : remontée franche à 15:45"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  954,
-        "span":  2.6,
-        "why":  "phase 14 : les kicks reviennent à 15:54 après un long creux"
-    },
-    {
-        "name":  "Rien",
-        "on":  965,
-        "span":  0.5,
-        "why":  "phase 14 : le son chute de 23 dB à 16:05"
-    },
-    {
-        "name":  "Balayage",
-        "on":  971,
-        "span":  2.5,
-        "why":  "phase 14 : le son retombe de 7 dB à 16:11, rebond de lumière"
-    },
-    {
-        "name":  "Cendres",
-        "on":  1010,
-        "span":  15,
-        "why":  "phase 15 : le son devient aérien, des cendres flottent"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  1019,
-        "span":  1.6,
-        "why":  "phase 15 : un point brillant dans le son aérien (16:59)"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  1030,
-        "span":  1.4,
-        "why":  "phase 15 : fin du long creux de kicks (17:10)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  1032,
-        "span":  7,
-        "why":  "phase 15 : la tension monte vers la brisure de la croûte"
-    },
-    {
-        "name":  "Ruée",
-        "on":  1036,
-        "span":  4,
-        "why":  "phase 15 : l\u0027énergie remonte juste avant la brisure de croûte (17:16)"
-    },
-    {
-        "name":  "Vibration",
-        "on":  1042,
-        "span":  8,
-        "why":  "phase 16 : graves très puissants (le niveau le plus fort du mix)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1047,
-        "span":  4,
-        "why":  "phase 16 : la croûte se brise (+10 dB à 17:26)"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1069,
-        "span":  2.6,
-        "why":  "phase 16 : poussée régulière à 17:49"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1078,
-        "span":  4,
-        "why":  "phase 16 : poussée régulière à 17:57"
-    },
-    {
-        "name":  "Jaillissement",
-        "on":  1089,
-        "span":  5,
-        "why":  "phase 16 : résurgence de lave à 18:09"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1097,
-        "span":  2.6,
-        "why":  "phase 16 : poussée à 18:17 (-10 dB puis retour)"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1110,
-        "span":  2.5,
-        "why":  "phase 16 : graves très puissants, balayage rapide"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1125,
-        "span":  4,
-        "why":  "phase 16 : dernière montée avant l\u0027apaisement"
-    },
-    {
-        "name":  "Cendres",
-        "on":  1140,
-        "span":  18,
-        "why":  "phase 17 : les failles s\u0027éteignent, il reste des cendres",
-        "ov":  {
-                   "level":  0.8
-               }
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  1165,
-        "span":  9,
-        "why":  "phase 18 : la lave remonte et s\u0027accumule"
-    },
-    {
-        "name":  "Spirale",
-        "on":  1180,
-        "span":  9,
-        "why":  "phase 18 : la lave remonte lentement en spirale",
-        "ov":  {
-                   "pal":  "lava"
-               }
-    },
-    {
-        "name":  "CrossGlitch",
-        "on":  1192,
-        "span":  9.6,
-        "why":  "phase 18 : sons cristallins aigus de 19:52 à 20:08"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1210,
-        "span":  4,
-        "why":  "phase 18 : sons cristallins (20:03 à 20:08)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1228,
-        "span":  4,
-        "why":  "phase 18 : fin de la montée lente"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1282,
-        "span":  4,
-        "why":  "phase 20 : retour de la puissance"
-    },
-    {
-        "name":  "EvilPenta",
-        "on":  1282,
-        "span":  4.5,
-        "why":  "phase 20 : retour de la puissance à 21:22"
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  1290,
-        "span":  8,
-        "why":  "phase 20 : la montée repart"
-    },
-    {
-        "name":  "Spirale",
-        "on":  1295,
-        "span":  5,
-        "why":  "phase 20 : la montée repart"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1308,
-        "span":  2.6,
-        "why":  "phase 20 : poussée à 21:48"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1315,
-        "span":  2.5,
-        "why":  "phase 20 : dernier élan avant le recul magique"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  1340,
-        "span":  1.4,
-        "why":  "phase 21 : étincelles dorées, fin de la longue plage sans kick (22:20)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  1350,
-        "span":  9,
-        "why":  "phase 21 : recul magique, spirale douce",
-        "ov":  {
-                   "pal":  "violet"
-               }
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  1372,
-        "span":  1.4,
-        "why":  "phase 21 : retour de la batterie à 22:52"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  1389,
-        "span":  1.6,
-        "why":  "phase 21 : le son bondit de 7 dB (23:09)"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1392,
-        "span":  3,
-        "why":  "phase 21 : le son bondit à 23:09",
-        "ov":  {
-                   "pal":  "violet"
-               }
-    },
-    {
-        "name":  "Spirale",
-        "on":  1416,
-        "span":  5,
-        "why":  "phase 22 : tourbillon rapide, premier bras de spirale"
-    },
-    {
-        "name":  "Ruée",
-        "on":  1428,
-        "span":  3,
-        "why":  "phase 22 : creux de kicks avant l\u0027accélération (23:48)"
-    },
-    {
-        "name":  "CrossGlitch",
-        "on":  1458,
-        "span":  9.6,
-        "why":  "phase 22 : le plus brillant du mix, rythme très rapide (24:18)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1470,
-        "span":  4,
-        "why":  "phase 22 : rythme très rapide"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1484,
-        "span":  2.6,
-        "why":  "phase 22 : poussée à 24:44"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1500,
-        "span":  4,
-        "why":  "phase 22 : aigus maximum jusqu\u0027à 25:06"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1515,
-        "span":  2.5,
-        "why":  "phase 22 : fin du tourbillon"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1552,
-        "span":  4,
-        "why":  "phase 23 : l\u0027éruption se prépare, plateau d\u0027intensité"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1573,
-        "span":  4,
-        "why":  "phase 23 : baisse de 11 dB à 26:12"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1600,
-        "span":  2.5,
-        "why":  "phase 23 : plateau intense"
-    },
-    {
-        "name":  "Vibration",
-        "on":  1622,
-        "span":  6,
-        "why":  "phase 23 : baisse brève puis graves très forts (27:02)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1668,
-        "span":  4,
-        "why":  "phase 23 : graves à nouveau très forts (27:47)"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1671,
-        "span":  2.6,
-        "why":  "phase 23 : graves puissants (27:51)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  1695,
-        "span":  8,
-        "why":  "phase 23 : la lave remonte les tunnels",
-        "ov":  {
-                   "pal":  "lava"
-               }
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  1710,
-        "span":  10,
-        "why":  "phase 23 : la lave remonte les tunnels vers l\u0027éruption"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1730,
-        "span":  4,
-        "why":  "phase 23 : montée finale"
-    },
-    {
-        "name":  "Ruée",
-        "on":  1746,
-        "span":  4,
-        "why":  "phase 23 : tension avant la phase Limace (29:06)"
-    },
-    {
-        "name":  "Cendres",
-        "on":  1760,
-        "span":  20,
-        "why":  "phase 24 : front rouge sombre qui brûle les pierres",
-        "ov":  {
-                   "level":  0.9
-               }
-    },
-    {
-        "name":  "Rien",
-        "on":  1840,
-        "span":  0.5,
-        "why":  "phase 24 : coupure des graves à 30:40"
-    },
-    {
-        "name":  "Balayage",
-        "on":  1845,
-        "span":  5,
-        "why":  "phase 24 : après la coupure des graves (30:40)",
-        "ov":  {
-                   "pal":  "ember"
-               }
-    },
-    {
-        "name":  "Cendres",
-        "on":  1880,
-        "span":  20,
-        "why":  "phase 24 : suite de la progression du front"
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  1890,
-        "span":  9,
-        "why":  "phase 24 : le front de lave avance, le son est filtré"
-    },
-    {
-        "name":  "Ruée",
-        "on":  1925,
-        "span":  4,
-        "why":  "phase 24 : montée vers l\u0027éboulement (32:05)"
-    },
-    {
-        "name":  "Vibration",
-        "on":  1934,
-        "span":  8,
-        "why":  "phase 25 : éboulement, graves puissants"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1936,
-        "span":  4,
-        "why":  "phase 25 : éboulement"
-    },
-    {
-        "name":  "Éruption",
-        "on":  1950,
-        "span":  3.6,
-        "why":  "phase 25 : pic d\u0027énergie à 32:30, éboulement puis éruption"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  1954,
-        "span":  4,
-        "why":  "phase 25 : après le pic d\u0027énergie"
-    },
-    {
-        "name":  "Gerbes",
-        "on":  1972,
-        "span":  2.6,
-        "why":  "phase 26 : grande flamme sur un graves (32:52)"
-    },
-    {
-        "name":  "Jaillissement",
-        "on":  1987,
-        "span":  5,
-        "why":  "phase 26 : la forêt s\u0027embrase (33:07)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  2010,
-        "span":  6,
-        "why":  "phase 26 : grandes flammes en spirale"
-    },
-    {
-        "name":  "Rien",
-        "on":  2037,
-        "span":  0.5,
-        "why":  "phase 26 : le son chute de 17 dB (33:57)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  2065,
-        "span":  4,
-        "why":  "phase 26 : le son chute de 16 dB à 34:25"
-    },
-    {
-        "name":  "Ruée",
-        "on":  2096,
-        "span":  4,
-        "why":  "phase 26 : montée vers la propagation du feu (34:56)"
-    },
-    {
-        "name":  "OndeDeChoc",
-        "on":  2114,
-        "span":  6,
-        "why":  "phase 27 : groove porté par la grosse caisse, une onde par kick"
-    },
-    {
-        "name":  "CrossGlitch",
-        "on":  2120,
-        "span":  9.6,
-        "why":  "phase 27 : groove porté par la grosse caisse (35:20)"
-    },
-    {
-        "name":  "TriGlitch",
-        "on":  2189,
-        "span":  12,
-        "why":  "phase 27 : la batterie s\u0027efface, les synthés prennent le relais (36:29)"
-    },
-    {
-        "name":  "Cendres",
-        "on":  2215,
-        "span":  14,
-        "why":  "phase 28 : la lave ralentit et rougit"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2246,
-        "span":  1.4,
-        "why":  "phase 28 : le son rebondit de 8 dB (37:26), la lave rougit"
-    },
-    {
-        "name":  "Marée",
-        "on":  2256,
-        "span":  10,
-        "why":  "phase 28 : l\u0027océan approche"
-    },
-    {
-        "name":  "LavaSpeed",
-        "on":  2280,
-        "span":  9,
-        "why":  "phase 29 : premiers torrents de lave (38:00, +12 dB)"
-    },
-    {
-        "name":  "Balayage",
-        "on":  2282,
-        "span":  3,
-        "why":  "phase 29 : premiers torrents vers la mer (+12 dB à 38:00)",
-        "ov":  {
-                   "pal":  "ocean"
-               }
-    },
-    {
-        "name":  "Jaillissement",
-        "on":  2296,
-        "span":  5,
-        "why":  "phase 29 : torrent vers la mer (38:16)"
-    },
-    {
-        "name":  "Marée",
-        "on":  2300,
-        "span":  10,
-        "why":  "phase 29 : la mer reçoit la lave"
-    },
-    {
-        "name":  "EvilPenta",
-        "on":  2337,
-        "span":  4.5,
-        "why":  "phase 29 : contact avec la mer (38:57)"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  2345,
-        "span":  1.6,
-        "why":  "phase 30 : le chaud rencontre le froid (39:05)"
-    },
-    {
-        "name":  "Marée",
-        "on":  2362,
-        "span":  12,
-        "why":  "phase 30 : le chaud rencontre le froid"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  2366,
-        "span":  1.6,
-        "why":  "phase 30 : plateau calme, rebond à 39:26"
-    },
-    {
-        "name":  "Bulles",
-        "on":  2400,
-        "span":  10,
-        "why":  "phase 30 : plateau calme, bulles"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2430,
-        "span":  1.4,
-        "why":  "phase 30 : plateau calme (40:30)"
-    },
-    {
-        "name":  "Balayage",
-        "on":  2450,
-        "span":  4,
-        "why":  "phase 30 : traversée lente",
-        "ov":  {
-                   "pal":  "ocean"
-               }
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  2497,
-        "span":  1.6,
-        "why":  "phase 31 : le son devient sourd, rebond de 12 dB (41:37)"
-    },
-    {
-        "name":  "Bulles",
-        "on":  2500,
-        "span":  12,
-        "why":  "phase 31 : le son devient sourd, comme sous l\u0027eau"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2526,
-        "span":  1.4,
-        "why":  "phase 31 : sous l\u0027eau (42:06)"
-    },
-    {
-        "name":  "Marée",
-        "on":  2550,
-        "span":  10,
-        "why":  "phase 31 : l\u0027océan absorbe la lave",
-        "ov":  {
-                   "level":  0.7
-               }
-    },
-    {
-        "name":  "Bulles",
-        "on":  2600,
-        "span":  10,
-        "why":  "phase 32 : sous l\u0027eau, bulles"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2605,
-        "span":  1.4,
-        "why":  "phase 32 : vague lente (43:25)"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2627,
-        "span":  1.4,
-        "why":  "phase 32 : vague lente (43:47)"
-    },
-    {
-        "name":  "LineAPulse",
-        "on":  2643,
-        "span":  1.6,
-        "why":  "phase 32 : rebond à 44:03"
-    },
-    {
-        "name":  "Marée",
-        "on":  2650,
-        "span":  9,
-        "why":  "phase 32 : vagues lentes"
-    },
-    {
-        "name":  "Bulles",
-        "on":  2730,
-        "span":  12,
-        "why":  "phase 33 : magie des vagues"
-    },
-    {
-        "name":  "CirclesDanse",
-        "on":  2740,
-        "span":  22,
-        "why":  "phase 33 : magie des vagues, les cercles tournent en sens alternés"
-    },
-    {
-        "name":  "Marée",
-        "on":  2780,
-        "span":  9,
-        "why":  "phase 33 : la lave se fond dans le bleu"
-    },
-    {
-        "name":  "PentaCircle",
-        "on":  2817,
-        "span":  1.4,
-        "why":  "phase 33 : sons cristallins lointains (46:57)"
-    },
-    {
-        "name":  "Spirale",
-        "on":  2818,
-        "span":  6,
-        "why":  "phase 33 : sons cristallins lointains",
-        "ov":  {
-                   "pal":  "ocean"
-               }
-    },
-    {
-        "name":  "Bulles",
-        "on":  2870,
-        "span":  10,
-        "why":  "phase 34 : abysses, bulles rares",
-        "ov":  {
-                   "level":  0.6
-               }
-    },
-    {
-        "name":  "Bulles",
-        "on":  2910,
-        "span":  12,
-        "why":  "phase 34 : les braises s\u0027éteignent sous l\u0027eau",
-        "ov":  {
-                   "level":  0.5
-               }
-    },
-    {
-        "name":  "Vibration",
-        "on":  2930,
-        "span":  8,
-        "why":  "phase 34 : il ne reste que les graves (48:50), qui s\u0027éteignent"
-    }
+ {"name": "Crue", "on": 953.85, "span": 1.4, "snap": false, "why": "phase 14 : premier coup fort 15:54,2 (crash + kick) à l entrée du roulement de 64 kicks : le cratère déborde dans 9 ravines, à mi-pente (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 9, "level": 0.75, "reach": 0.8, "hot": 0}},
+ {"name": "Crue", "on": 957.65, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 15:58,0 (crash + kick) au milieu du roulement, débordement un peu plus loin (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 10, "level": 0.8, "reach": 0.85, "hot": 0}},
+ {"name": "Crue", "on": 964.45, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:04,8 (crash + snare, batterie sans basse) : débordement court, il doit être lancé avant le Rien de 16:05,2 (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 11, "level": 0.85, "reach": 0.55, "hot": 0.2}},
+ {"name": "Crue", "on": 967.55, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:07,9 (crash + kick) : la basse revient, première crue qui atteint le bord (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 12, "level": 1, "reach": 1, "hot": 0.3}},
+ {"name": "Crue", "on": 973.35, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:13,7 (crash + snare) (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 12, "level": 0.85, "reach": 0.9, "hot": 0.25}},
+ {"name": "Crue", "on": 977.45, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:17,8 (crash + snare) (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 13, "level": 0.9, "reach": 0.95, "hot": 0.3}},
+ {"name": "Crue", "on": 981.55, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:21,9 (crash + snare) au bout du roulement de 16:21 (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 13, "level": 0.9, "reach": 1, "hot": 0.35}},
+ {"name": "Crue", "on": 992.25, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:32,6 (crash + kick) au bout du roulement de 16:31 (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 14, "level": 1, "reach": 1, "hot": 0.45}},
+ {"name": "Crue", "on": 1002.65, "span": 1.4, "snap": false, "why": "phase 14 : coup fort 16:43,0 (crash + kick) dans le dernier roulement : la plus chaude, juste avant le refroidissement de la fin de phase (moment clé = débordement, 0,35 s après le début)", "ov": {"count": 14, "level": 1, "reach": 1, "hot": 0.6}},
+ {"name": "Rougeoie", "on": 915.65, "span": 2.5, "snap": false, "why": "phase 13 : le cratère enfle et libère son anneau de chaleur pile sur le coup fort de 15:16,1 (crash + kick), au plus noir du creux", "ov": {"reach": 0.5, "hot": 0, "level": 0.7, "size": 0.9}},
+ {"name": "Rougeoie", "on": 930.39, "span": 2.5, "snap": false, "why": "phase 13 : coup fort de 15:30,9 (crash + kick), le cratère s'est réchauffé, l'anneau descend plus loin", "ov": {"reach": 0.65, "hot": 0.2, "level": 0.85, "size": 1}},
+ {"name": "Rougeoie", "on": 937.23, "span": 2.5, "snap": false, "why": "phase 13 : coup fort de 15:37,7 (crash + kick), dernier anneau plus orangé qui atteint presque le bord et annonce les coulées de 15:40", "ov": {"reach": 0.8, "hot": 0.5, "level": 1, "size": 1.15}},
+ {"name": "Fêlure", "on": 1019.91, "span": 1.6, "snap": false, "why": "phase 15 : coup fort 17:00,0 (crash + kick), premier craquement de la croûte dans le calme, court (moment clé = craquement, 0,12 s après le début)", "ov": {"ang": 0.6, "reach": 0.3, "level": 0.7, "hot": 0}},
+ {"name": "Fêlure", "on": 1030.09, "span": 1.6, "snap": false, "why": "phase 15 : coup fort 17:10,2 (crash + snare), à la fin du long creux de kicks, la fêlure va plus loin (moment clé = craquement, 0,12 s après le début)", "ov": {"ang": 2.2, "reach": 0.4, "level": 0.8, "hot": 0.1}},
+ {"name": "Fêlure", "on": 1033.14, "span": 1.6, "snap": false, "why": "phase 15 : coup fort 17:13,3 (crash + kick + snare), la batterie revient, fêlure plus chaude (moment clé = craquement, 0,12 s après le début)", "ov": {"ang": 3.8, "reach": 0.5, "level": 0.9, "hot": 0.2}},
+ {"name": "Fêlure", "on": 1038.11, "span": 1.6, "snap": false, "why": "phase 15 : coup fort 17:18,2 (crash + snare) au début du roulement final : la plus longue, annonce la brisure de 17:20 (moment clé = craquement, 0,12 s après le début)", "ov": {"ang": 5.4, "reach": 0.65, "level": 1, "hot": 0.4}},
+ {"name": "LavaSpeed", "on": 347, "span": 7, "why": "phase 5 : la lave remonte vite dans les conduits, les graves reviennent fort"},
+ {"name": "Balayage", "on": 355, "span": 2.5, "why": "phase 5 : un son cristallin brille à 5:55, une bande de lumière traverse le dôme"},
+ {"name": "CrossGlitch", "on": 372, "span": 9.6, "why": "phase 5 : suite de sons cristallins aigus (bruitages 6:12 à 6:29)"},
+ {"name": "Spirale", "on": 380, "span": 5, "why": "phase 5 : suite de sons cristallins (6:12 à 6:29), spirale qui se resserre vers le sommet"},
+ {"name": "OndeDeChoc", "on": 412, "span": 4, "why": "phase 5 : la batterie se densifie, une onde par kick"},
+ {"name": "Ruée", "on": 425, "span": 4, "why": "phase 5 : fin de montée juste avant la phase 6 (la pression se prépare)"},
+ {"name": "ÉchoCristal", "on": 670.96, "span": 19.59, "why": "phase 11 : chaque note de l'écho allume un éclat (aigu = près du sommet) ; le motif de 2,75 s revient 7 fois, la figure tourne d'un septième de tour à chaque retour", "ov": {"ticks": [[0.0, 0.0, 0.81, 1.0], [0.12, 0.5, 0.32, 1.0], [0.3, 1.0, 0.68, 1.0], [0.48, 1.5, 0.57, 1.0], [0.64, 2.0, 0.74, 1.0], [0.88, 2.5, 0.8, 0.69], [1.02, 3.0, 0.61, 1.0], [1.2, 3.5, 0.35, 0.87], [1.37, 4.0, 0.31, 1.0], [1.78, 4.5, 0.47, 0.92], [2.79, 0.9, 0.81, 1.0], [2.9, 1.4, 0.31, 1.0], [3.09, 1.9, 0.68, 1.0], [3.26, 2.4, 0.57, 1.0], [3.43, 2.9, 0.74, 1.0], [3.8, 3.4, 0.61, 1.0], [3.99, 3.9, 0.38, 0.79], [4.16, 4.4, 0.31, 1.0], [4.56, 4.9, 0.47, 0.83], [5.52, 1.8, 0.82, 1.0], [5.63, 2.3, 0.35, 1.0], [5.82, 2.8, 0.68, 1.0], [5.99, 3.3, 0.58, 0.95], [6.17, 3.8, 0.74, 1.0], [6.54, 4.3, 0.61, 0.93], [6.72, 4.8, 0.41, 0.73], [6.89, 5.3, 0.34, 1.0], [7.3, 5.8, 0.46, 0.78], [8.25, 2.69, 0.82, 1.0], [8.37, 3.19, 0.32, 1.0], [8.55, 3.69, 0.69, 1.0], [8.73, 4.19, 0.58, 0.89], [8.89, 4.69, 0.74, 1.0], [9.26, 5.19, 0.61, 0.92], [9.45, 5.69, 0.42, 0.72], [9.62, 6.19, 0.3, 1.0], [10.02, 0.41, 0.5, 0.79], [11.02, 3.59, 0.81, 1.0], [11.14, 4.09, 0.31, 1.0], [11.33, 4.59, 0.67, 1.0], [11.52, 5.09, 0.33, 0.9], [11.67, 5.59, 0.74, 1.0], [12.04, 6.09, 0.61, 0.96], [12.23, 0.31, 0.48, 0.75], [12.39, 0.81, 0.33, 1.0], [12.8, 1.31, 0.49, 0.84], [13.76, 4.49, 0.82, 1.0], [13.87, 4.99, 0.35, 1.0], [14.06, 5.49, 0.67, 1.0], [14.23, 5.99, 0.58, 0.89], [14.4, 0.2, 0.74, 1.0], [14.77, 0.7, 0.61, 1.0], [14.96, 1.2, 0.51, 0.75], [15.13, 1.7, 0.34, 1.0], [15.53, 2.2, 0.54, 0.86], [16.49, 5.39, 0.81, 1.0], [16.6, 5.89, 0.32, 1.0], [16.79, 0.1, 0.66, 1.0], [16.99, 0.6, 0.34, 1.0], [17.14, 1.1, 0.72, 1.0], [17.5, 1.6, 0.61, 1.0], [17.69, 2.1, 0.57, 0.78], [17.86, 2.6, 0.33, 1.0], [18.27, 3.1, 0.58, 0.91]]}, "snap": false},
+ {"name": "Foudre", "on": 681.66, "span": 0.8, "why": "phase 11 : gros bruitage à 11:21,7, un éclair puis une réplique", "ov": {"strikes": [0, 0.4]}, "snap": false},
+ {"name": "Foudre", "on": 690.9, "span": 1.33, "why": "phase 11 : le coup qui ferme la retombée (11:30,9) : trois frappes sur kick et caisse claire, puis la voix entre", "ov": {"strikes": [0, 0.69, 0.93]}, "snap": false},
+ {"name": "Aurore", "on": 692.28, "span": 13.1, "why": "phase 11 : la voix entre sur le bourdon (11:32), sans batterie : des voiles violets, roses et bleus suivent la voix jusqu'à l'entrée de la batterie (11:48)", "snap": false},
+ {"name": "Foudre", "on": 700.78, "span": 0.4, "why": "phase 11 : kick isolé à 11:40,7 dans le passage sans batterie", "ov": {"strikes": [0], "level": 0.8}, "snap": false},
+ {"name": "Foudre", "on": 719.7, "span": 0.4, "why": "phase 11 : coup isolé à 11:59,7 pendant que la batterie s'installe", "ov": {"strikes": [0], "level": 0.85}, "snap": false},
+ {"name": "Spirale", "on": 730.68, "span": 5.48, "why": "phase 11 : fin de la montée (12:10 → 12:16), l'énergie se resserre vers le cratère juste avant que les coulées partent", "snap": false},
+ {"name": "OndeDeChoc", "on": 736.16, "span": 4.12, "why": "phase 11 : le rythme plein démarre à 12:16 : une onde part du cratère, les coulées la suivent", "snap": false},
+ {"name": "Foudre", "on": 756.74, "span": 1.76, "why": "phase 11 : cymbale à 12:36,7 : la coulée se retire, un éclair et sa réplique un temps fort plus tard", "ov": {"strikes": [0, 1.36]}, "snap": false},
+ {"name": "Aurore", "on": 760.86, "span": 9.36, "why": "phase 11 : passage chanté sur le rythme (12:40 → 12:52), les voiles reviennent par-dessus les coulées", "ov": {"level": 0.8}, "snap": false},
+ {"name": "Surchauffe", "on": 771.4, "span": 8.4, "why": "phase 11 : montée en puissance avec le sifflement de bouilloire (12:51,4 → 12:59,8), juste avant le drop de 13:00 ; un anneau part du bord à chaque premier temps puis à chaque kick du roulement, de plus en plus serré", "ov": {"ticks": [[0.42, 1.3], [1.79, 1.3], [3.17, 0.72], [3.89, 0.65], [4.54, 0.73], [5.27, 0.21], [5.48, 0.43], [5.91, 0.34], [6.25, 0.34], [6.59, 0.34], [6.93, 0.35], [7.28, 0.55], [7.83, 0.5]]}, "snap": false},
+ {"name": "OndeDeChoc", "on": 780.06, "span": 4.1, "why": "phase 11 : retour du rythme plein à 13:00 après la suspension", "snap": false},
+ {"name": "Foudre", "on": 786.39, "span": 0.92, "why": "phase 11 : gros coup à 13:06,4 (kick + caisse claire puis cymbale)", "ov": {"strikes": [0, 0.52]}, "snap": false},
+ {"name": "Foudre", "on": 791.02, "span": 1.26, "why": "phase 11 : gros coup à 13:11,0 et ses deux répliques", "ov": {"strikes": [0, 0.52, 0.86]}, "snap": false},
+ {"name": "Foudre", "on": 799.24, "span": 1.78, "why": "phase 11 : roulement final 13:19,2 → 13:20,6 : quatre frappes, puis le noir du grand calme", "ov": {"strikes": [0, 0.2, 0.48, 1.38]}, "snap": false},
+ {"name": "Panache", "on": 801.61, "span": 19.83, "why": "phase 11 : grand calme (13:21 → 13:44), un panache de fumée s'étire lentement au-dessus du cratère", "snap": false},
+ {"name": "Foudre", "on": 816.55, "span": 2.49, "why": "phase 11 : deux sons cristallins dans le grand calme (13:36,5 et 13:38,6)", "ov": {"strikes": [0, 2.09], "level": 0.8}, "snap": false},
+ {"name": "Foudre", "on": 824.44, "span": 0.77, "why": "phase 11 : le son revient à 13:44,4 (kick + cymbale)", "ov": {"strikes": [0, 0.37]}, "snap": false},
+ {"name": "Ruée", "on": 830.28, "span": 4.62, "why": "phase 11 : la reprise s'emballe (13:50 → 13:55) et lance les coulées rapides de la phase 12", "snap": false},
+ {"name": "Langue", "on": 835.07, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 13:55,9 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 0.5, "r0": 0.16, "size": 0.7}, "snap": false},
+ {"name": "TropPlein", "on": 836.2, "span": 10.68, "why": "phase 12 : pendant le grand roulement du début (64 kicks, sans basse) la lave gonfle au sommet ; elle cède à 14:06,9 quand la basse entre et le front commence sa descente", "ov": {"r0": 0.34, "size": 1}, "snap": false},
+ {"name": "Langue", "on": 838.2, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 13:59,0 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 2.9, "r0": 0.21, "size": 0.75}, "snap": false},
+ {"name": "Langue", "on": 844.33, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:05,2 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 5.3, "r0": 0.31, "size": 0.8}, "snap": false},
+ {"name": "Langue", "on": 849.12, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:10,0 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 1.42, "r0": 0.4, "size": 0.9}, "snap": false},
+ {"name": "Langue", "on": 853.58, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:14,4 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 3.82, "r0": 0.49, "size": 0.95}, "snap": false},
+ {"name": "Langue", "on": 858.04, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:18,9 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 6.22, "r0": 0.55, "size": 1}, "snap": false},
+ {"name": "LavaSpeed", "on": 860, "span": 8, "why": "phase 12 : le rythme dense s'installe jusqu'à 15:00"},
+ {"name": "Langue", "on": 864.13, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:25,0 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 2.33, "r0": 0.55, "size": 1.05}, "snap": false},
+ {"name": "Langue", "on": 878.26, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:39,1 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 4.73, "r0": 0.55, "size": 1.15}, "snap": false},
+ {"name": "Spirale", "on": 880, "span": 6, "why": "phase 12 : le rythme dense s'installe"},
+ {"name": "TropPlein", "on": 883.23, "span": 4.63, "why": "phase 12 : roulement de 39 kicks (14:43,2 → 14:47,9), le sommet se remplit puis cède sur le dernier kick ; la vague arrive au bord dans le silence de batterie qui suit", "ov": {"r0": 0.13, "size": 1.25}, "snap": false},
+ {"name": "Langue", "on": 889.28, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:50,1 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 0.85, "r0": 0.4, "size": 1.25}, "snap": false},
+ {"name": "OndeDeChoc", "on": 895, "span": 4, "why": "phase 12 : dernier tiers dense, avant le creux de 15:09"},
+ {"name": "Langue", "on": 898.84, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 14:59,7 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 3.25, "r0": 0.4, "size": 1.2}, "snap": false},
+ {"name": "Langue", "on": 903.29, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 15:04,1 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 5.65, "r0": 0.45, "size": 1, "level": 0.85}, "snap": false},
+ {"name": "TropPlein", "on": 903.44, "span": 2.06, "why": "phase 12 : dernier roulement (15:03,4 → 15:05,5), un dernier débordement plus petit avant le noir de la phase 13", "ov": {"r0": 0.12, "size": 0.75, "level": 0.8}, "snap": false},
+ {"name": "Langue", "on": 906.56, "span": 1.2, "why": "phase 12 : une langue de lave atteint le bord pile sur le coup fort de 15:07,4 ; les langues font le tour du dôme et grossissent, les deux dernières refroidissent", "ov": {"th": 1.77, "r0": 0.45, "size": 0.85, "level": 0.7}, "snap": false},
+ {"name": "Cendres", "on": 910, "span": 20, "why": "phase 13 : lueur sombre, quelques cendres dans le creux", "ov": {"level": 0.8}},
+ {"name": "Vibration", "on": 913, "span": 4.5, "why": "phase 13 : graves profonds dans le creux le plus marqué (15:13 à 15:17)"},
+ {"name": "LineAPulse", "on": 926, "span": 1.6, "why": "phase 13 : son cristallin isolé à 15:26"},
+ {"name": "Ruée", "on": 942, "span": 3.5, "why": "phase 14 : remontée franche à partir de 15:45"},
+ {"name": "OndeDeChoc", "on": 946, "span": 4, "why": "phase 14 : remontée franche à 15:45"},
+ {"name": "Gerbes", "on": 954, "span": 2.6, "why": "phase 14 : les kicks reviennent à 15:54 après un long creux"},
+ {"name": "Rien", "on": 965, "span": 0.5, "why": "phase 14 : le son chute de 23 dB à 16:05"},
+ {"name": "Balayage", "on": 971, "span": 2.5, "why": "phase 14 : le son retombe de 7 dB à 16:11, rebond de lumière"},
+ {"name": "Cendres", "on": 1010, "span": 15, "why": "phase 15 : le son devient aérien, des cendres flottent"},
+ {"name": "LineAPulse", "on": 1019, "span": 1.6, "why": "phase 15 : un point brillant dans le son aérien (16:59)"},
+ {"name": "PentaCircle", "on": 1030, "span": 1.4, "why": "phase 15 : fin du long creux de kicks (17:10)"},
+ {"name": "Spirale", "on": 1032, "span": 7, "why": "phase 15 : la tension monte vers la brisure de la croûte"},
+ {"name": "Ruée", "on": 1036, "span": 4, "why": "phase 15 : l'énergie remonte juste avant la brisure de croûte (17:16)"},
+ {"name": "Vibration", "on": 1042, "span": 8, "why": "phase 16 : graves très puissants (le niveau le plus fort du mix)"},
+ {"name": "OndeDeChoc", "on": 1047, "span": 4, "why": "phase 16 : la croûte se brise (+10 dB à 17:26)"},
+ {"name": "Gerbes", "on": 1069, "span": 2.6, "why": "phase 16 : poussée régulière à 17:49"},
+ {"name": "OndeDeChoc", "on": 1078, "span": 4, "why": "phase 16 : poussée régulière à 17:57"},
+ {"name": "Jaillissement", "on": 1089, "span": 5, "why": "phase 16 : résurgence de lave à 18:09"},
+ {"name": "Gerbes", "on": 1097, "span": 2.6, "why": "phase 16 : poussée à 18:17 (-10 dB puis retour)"},
+ {"name": "Balayage", "on": 1110, "span": 2.5, "why": "phase 16 : graves très puissants, balayage rapide"},
+ {"name": "OndeDeChoc", "on": 1125, "span": 4, "why": "phase 16 : dernière montée avant l'apaisement"},
+ {"name": "Cendres", "on": 1140, "span": 18, "why": "phase 17 : les failles s'éteignent, il reste des cendres", "ov": {"level": 0.8}},
+ {"name": "LavaSpeed", "on": 1165, "span": 9, "why": "phase 18 : la lave remonte et s'accumule"},
+ {"name": "Spirale", "on": 1180, "span": 9, "why": "phase 18 : la lave remonte lentement en spirale", "ov": {"pal": "lava"}},
+ {"name": "CrossGlitch", "on": 1192, "span": 9.6, "why": "phase 18 : sons cristallins aigus de 19:52 à 20:08"},
+ {"name": "Balayage", "on": 1210, "span": 4, "why": "phase 18 : sons cristallins (20:03 à 20:08)"},
+ {"name": "OndeDeChoc", "on": 1228, "span": 4, "why": "phase 18 : fin de la montée lente"},
+ {"name": "Intrusion", "on": 1160.45, "span": 2, "snap": false, "ov": {"th": 1.6, "from": 0.74, "reach": 0.5, "hot": 0.3, "level": 0.8}, "why": "phase 18 : coup fort 19:20,7 (crash + kick + caisse claire), même angle que la dernière Réplique : la lave qui restait au bord jaillit"},
+ {"name": "Intrusion", "on": 1167.85, "span": 2, "snap": false, "ov": {"th": 3.8, "from": 0.66, "reach": 0.45, "hot": 0.3, "level": 0.8}, "why": "phase 18 : coup fort 19:28,1 (crash + kick)"},
+ {"name": "Intrusion", "on": 1172.15, "span": 2, "snap": false, "ov": {"th": 5.6, "from": 0.62, "reach": 0.4, "hot": 0.4, "level": 0.85}, "why": "phase 18 : coup fort 19:32,4 (crash + kick + caisse claire)"},
+ {"name": "Intrusion", "on": 1182.45, "span": 2.4, "snap": false, "ov": {"th": 0.5, "from": 0.55, "reach": 0.3, "hot": 0.6, "level": 0.95}, "why": "phase 18 : coup fort 19:42,7 au départ du long roulement de 11 kicks"},
+ {"name": "Intrusion", "on": 1189.35, "span": 2, "snap": false, "ov": {"th": 2.6, "from": 0.49, "reach": 0.3, "hot": 0.5, "level": 0.9}, "why": "phase 18 : coup fort 19:49,6 (crash + kick)"},
+ {"name": "Intrusion", "on": 1192.65, "span": 2.2, "snap": false, "ov": {"th": 4.4, "from": 0.46, "reach": 0.32, "hot": 0.4, "level": 0.9}, "why": "phase 18 : coup fort 19:52,9 (crash + kick + caisse claire), la basse se retire"},
+ {"name": "Intrusion", "on": 1198.75, "span": 2, "snap": false, "ov": {"th": 6.0, "from": 0.44, "reach": 0.34, "hot": 0.2, "level": 0.7}, "why": "phase 18 : coup fort 19:59,0 (crash + kick), passage sans basse : petit jet"},
+ {"name": "Intrusion", "on": 1207.35, "span": 2, "snap": false, "ov": {"th": 1.2, "from": 0.42, "reach": 0.32, "hot": 0.2, "level": 0.7}, "why": "phase 18 : coup fort 20:07,6 (crash + kick), passage sans basse"},
+ {"name": "Intrusion", "on": 1217.45, "span": 2.2, "snap": false, "ov": {"th": 3.2, "from": 0.37, "reach": 0.18, "hot": 0.8, "level": 1}, "why": "phase 18 : coup fort 20:17,7 au retour de la basse"},
+ {"name": "Intrusion", "on": 1221.75, "span": 2.2, "snap": false, "ov": {"th": 5.0, "from": 0.31, "reach": 0.12, "hot": 0.9, "level": 1}, "why": "phase 18 : coup fort 20:22,0 (crash + kick) dans les roulements"},
+ {"name": "Intrusion", "on": 1229.35, "span": 2.4, "snap": false, "ov": {"th": 0.2, "from": 0.24, "reach": 0.05, "hot": 1, "level": 1}, "why": "phase 18 : coup fort 20:29,6 (kick + caisse claire), la lave atteint le sommet avant de stagner"},
+ {"name": "OndeDeChoc", "on": 1282, "span": 4, "why": "phase 20 : retour de la puissance"},
+ {"name": "EvilPenta", "on": 1282, "span": 4.5, "why": "phase 20 : retour de la puissance à 21:22"},
+ {"name": "LavaSpeed", "on": 1290, "span": 8, "why": "phase 20 : la montée repart"},
+ {"name": "Spirale", "on": 1295, "span": 5, "why": "phase 20 : la montée repart"},
+ {"name": "Gerbes", "on": 1308, "span": 2.6, "why": "phase 20 : poussée à 21:48"},
+ {"name": "Balayage", "on": 1315, "span": 2.5, "why": "phase 20 : dernier élan avant le recul magique"},
+ {"name": "PentaCircle", "on": 1340, "span": 1.4, "why": "phase 21 : étincelles dorées, fin de la longue plage sans kick (22:20)"},
+ {"name": "Spirale", "on": 1350, "span": 9, "why": "phase 21 : recul magique, spirale douce", "ov": {"pal": "violet"}},
+ {"name": "PentaCircle", "on": 1372, "span": 1.4, "why": "phase 21 : retour de la batterie à 22:52"},
+ {"name": "LineAPulse", "on": 1389, "span": 1.6, "why": "phase 21 : le son bondit de 7 dB (23:09)"},
+ {"name": "Balayage", "on": 1392, "span": 3, "why": "phase 21 : le son bondit à 23:09", "ov": {"pal": "violet"}},
+ {"name": "Spirale", "on": 1416, "span": 5, "why": "phase 22 : tourbillon rapide, premier bras de spirale"},
+ {"name": "Ruée", "on": 1428, "span": 3, "why": "phase 22 : creux de kicks avant l'accélération (23:48)"},
+ {"name": "CrossGlitch", "on": 1458, "span": 9.6, "why": "phase 22 : le plus brillant du mix, rythme très rapide (24:18)"},
+ {"name": "OndeDeChoc", "on": 1470, "span": 4, "why": "phase 22 : rythme très rapide"},
+ {"name": "Gerbes", "on": 1484, "span": 2.6, "why": "phase 22 : poussée à 24:44"},
+ {"name": "OndeDeChoc", "on": 1500, "span": 4, "why": "phase 22 : aigus maximum jusqu'à 25:06"},
+ {"name": "Balayage", "on": 1515, "span": 2.5, "why": "phase 22 : fin du tourbillon"},
+ {"name": "OndeDeChoc", "on": 1552, "span": 4, "why": "phase 23 : l'éruption se prépare, plateau d'intensité"},
+ {"name": "OndeDeChoc", "on": 1573, "span": 4, "why": "phase 23 : baisse de 11 dB à 26:12"},
+ {"name": "Balayage", "on": 1600, "span": 2.5, "why": "phase 23 : plateau intense"},
+ {"name": "Vibration", "on": 1622, "span": 6, "why": "phase 23 : baisse brève puis graves très forts (27:02)"},
+ {"name": "OndeDeChoc", "on": 1668, "span": 4, "why": "phase 23 : graves à nouveau très forts (27:47)"},
+ {"name": "Gerbes", "on": 1671, "span": 2.6, "why": "phase 23 : graves puissants (27:51)"},
+ {"name": "Spirale", "on": 1695, "span": 8, "why": "phase 23 : la lave remonte les tunnels", "ov": {"pal": "lava"}},
+ {"name": "LavaSpeed", "on": 1710, "span": 10, "why": "phase 23 : la lave remonte les tunnels vers l'éruption"},
+ {"name": "OndeDeChoc", "on": 1730, "span": 4, "why": "phase 23 : montée finale"},
+ {"name": "Ruée", "on": 1746, "span": 4, "why": "phase 23 : tension avant la phase Limace (29:06)"},
+ {"name": "Cendres", "on": 1760, "span": 20, "why": "phase 24 : front rouge sombre qui brûle les pierres", "ov": {"level": 0.9}},
+ {"name": "Rien", "on": 1840, "span": 0.5, "why": "phase 24 : coupure des graves à 30:40"},
+ {"name": "Balayage", "on": 1845, "span": 5, "why": "phase 24 : après la coupure des graves (30:40)", "ov": {"pal": "ember"}},
+ {"name": "Cendres", "on": 1880, "span": 20, "why": "phase 24 : suite de la progression du front"},
+ {"name": "LavaSpeed", "on": 1890, "span": 9, "why": "phase 24 : le front de lave avance, le son est filtré"},
+ {"name": "Ruée", "on": 1925, "span": 4, "why": "phase 24 : montée vers l'éboulement (32:05)"},
+ {"name": "Vibration", "on": 1934, "span": 8, "why": "phase 25 : éboulement, graves puissants"},
+ {"name": "OndeDeChoc", "on": 1936, "span": 4, "why": "phase 25 : éboulement"},
+ {"name": "Éruption", "on": 1950, "span": 3.6, "why": "phase 25 : pic d'énergie à 32:30, éboulement puis éruption"},
+ {"name": "OndeDeChoc", "on": 1954, "span": 4, "why": "phase 25 : après le pic d'énergie"},
+ {"name": "Écroulement", "on": 1931.5, "span": 1.6, "snap": false, "why": "phase 25 : coup fort 32:12,2 crash + kick, début de l éboulement (moment clé = impact du pan dans la nappe du bord, 0,7 s après le début ; part de l angle de la dernière Calcine)", "ov": {"th": 3.45, "aw": 0.35, "rs": 0.22, "hot": 0.45, "level": 0.8}},
+ {"name": "Écroulement", "on": 1935.1, "span": 1.6, "snap": false, "why": "phase 25 : coup fort 32:15,8 crash + kick, fin du premier roulement (moment clé = impact, 0,7 s après le début)", "ov": {"th": 5.15, "aw": 0.45, "rs": 0.16, "hot": 0.5, "level": 0.85}},
+ {"name": "Écroulement", "on": 1939.8, "span": 1.6, "snap": false, "why": "phase 25 : coup fort 32:20,5 crash + kick, fin du troisième roulement (moment clé = impact, 0,7 s après le début)", "ov": {"th": 0.6, "aw": 0.55, "rs": 0.1, "hot": 0.55, "level": 0.9}},
+ {"name": "Écroulement", "on": 1942.9, "span": 1.6, "snap": false, "why": "phase 25 : coup fort 32:23,6 crash + snare, le plus grand pan part du sommet (moment clé = impact, 0,7 s après le début)", "ov": {"th": 2.4, "aw": 0.7, "rs": 0.05, "hot": 0.6, "level": 1}},
+ {"name": "Gerbes", "on": 1972, "span": 2.6, "why": "phase 26 : grande flamme sur un graves (32:52)"},
+ {"name": "Jaillissement", "on": 1987, "span": 5, "why": "phase 26 : la forêt s'embrase (33:07)"},
+ {"name": "Spirale", "on": 2010, "span": 6, "why": "phase 26 : grandes flammes en spirale"},
+ {"name": "Gerbes", "on": 2024, "span": 2.6, "why": "phase 26 : jets de flammes sur les grandes flammes de la forêt"},
+ {"name": "Rien", "on": 2037, "span": 0.5, "why": "phase 26 : le son chute de 17 dB (33:57)"},
+ {"name": "OndeDeChoc", "on": 2065, "span": 4, "why": "phase 26 : le son chute de 16 dB à 34:25"},
+ {"name": "Spirale", "on": 2076, "span": 6, "why": "phase 26 : tourbillon de débris enflammés avant la propagation"},
+ {"name": "Ruée", "on": 2096, "span": 4, "why": "phase 26 : montée vers la propagation du feu (34:56)"},
+ {"name": "OndeDeChoc", "on": 2114, "span": 6, "why": "phase 27 : groove porté par la grosse caisse, une onde par kick"},
+ {"name": "Fuite", "on": 2114.1, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, troisième roulement à 35:14,1", "snap": false},
+ {"name": "ArbreTombe", "on": 2118.2, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:19,0 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 0.6, "size": 1, "dir": 1}, "snap": false},
+ {"name": "CrossGlitch", "on": 2120, "span": 9.6, "why": "phase 27 : groove porté par la grosse caisse (35:20)"},
+ {"name": "Fuite", "on": 2121.0, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, le groove s installe à 35:21", "snap": false},
+ {"name": "ArbreTombe", "on": 2123.1, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:23,9 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 1.35, "size": 1, "dir": 1}, "snap": false},
+ {"name": "ArbreTombe", "on": 2126.7, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:27,5 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 2.1, "size": 1, "dir": 1}, "snap": false},
+ {"name": "ArbreTombe", "on": 2133.5, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:34,3, la batterie repart ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 2.85, "size": 1.1, "dir": 1}, "snap": false},
+ {"name": "Fuite", "on": 2135.4, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, reprise du roulement à 35:35,4", "snap": false},
+ {"name": "ArbreTombe", "on": 2138.0, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:38,8 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 3.6, "size": 1, "dir": 1}, "snap": false},
+ {"name": "ArbreTombe", "on": 2143.8, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 35:44,6 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 4.35, "size": 1, "dir": 1}, "snap": false},
+ {"name": "Fuite", "on": 2149.4, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, reprise à 35:49,4", "snap": false},
+ {"name": "Gerbes", "on": 2150, "span": 2.6, "why": "phase 27 : le feu se propage, jets de flammes"},
+ {"name": "ArbreTombe", "on": 2162.7, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le retour de la batterie à 36:03,5 ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 5.1, "size": 1.1, "dir": 1}, "snap": false},
+ {"name": "Fuite", "on": 2165.6, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, reprise à 36:05,6", "snap": false},
+ {"name": "Balayage", "on": 2168, "span": 3, "why": "phase 27 : un front de feu traverse le dôme"},
+ {"name": "Fuite", "on": 2175.4, "span": 1.4, "why": "phase 27 : les animaux fuient vers le sommet, dernier roulement à 36:15,4", "snap": false},
+ {"name": "ArbreTombe", "on": 2182.1, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le dernier kick du groove à 36:22,9, le plus grand arbre tombe quand la batterie se tait ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 5.85, "size": 1.35, "dir": 1}, "snap": false},
+ {"name": "TriGlitch", "on": 2189, "span": 12, "why": "phase 27 : la batterie s'efface, les synthés prennent le relais (36:29)"},
+ {"name": "Embrase", "on": 2249.5, "span": 2.5, "snap": false, "why": "phase 28 : un arbre de la côte s embrase quand la deuxième coulée d Épanche touche le bord, flamme pile sur le coup fort de 37:30,0 (crash + kick ; moment clé 0,5 s après le début)", "ov": {"path": 24, "size": 1}},
+ {"name": "Embrase", "on": 2258.8, "span": 2.5, "snap": false, "why": "phase 28 : un second arbre s embrase quand la quatrième coulée d Épanche touche le bord, flamme pile sur le coup fort de 37:39,3 (crash + snare ; moment clé 0,5 s après le début)", "ov": {"path": 15, "size": 1.2}},
+ {"name": "ArbreTombe", "on": 2198.9, "span": 1.2, "why": "phase 27 : un arbre s abat, impact calé sur le coup fort de 36:39,7 dans le passage des synthés ; les arbres tombent de proche en proche autour du dôme", "ov": {"th": 6.6, "size": 0.9, "dir": 1}, "snap": false},
+ {"name": "Jaillissement", "on": 2200, "span": 5, "why": "phase 27 : arbres qui s effondrent, gerbe de braises"},
+ {"name": "Cendres", "on": 2215, "span": 14, "why": "phase 28 : la lave ralentit et rougit"},
+ {"name": "PentaCircle", "on": 2246, "span": 1.4, "why": "phase 28 : le son rebondit de 8 dB (37:26), la lave rougit"},
+ {"name": "Marée", "on": 2256, "span": 10, "why": "phase 28 : l'océan approche"},
+ {"name": "EvilPenta", "on": 2271.9, "span": 4.5, "why": "phase 29 : flash sur un impact, event automatique d origine gardé à la main (il disparaissait à cause du TorrentVif voisin)", "snap": false},
+ {"name": "TorrentVif", "on": 2274.65, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 37:56,1 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 16, "steam": 0.4}, "snap": false},
+ {"name": "TorrentVif", "on": 2278.65, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:00,1, entrée de la basse ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 27, "steam": 0.55}, "snap": false},
+ {"name": "LavaSpeed", "on": 2280, "span": 9, "why": "phase 29 : premiers torrents de lave (38:00, +12 dB)"},
+ {"name": "Balayage", "on": 2282, "span": 3, "why": "phase 29 : premiers torrents vers la mer (+12 dB à 38:00)", "ov": {"pal": "ocean"}},
+ {"name": "TorrentVif", "on": 2285.95, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:07,4 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 38, "steam": 0.55}, "snap": false},
+ {"name": "TorrentVif", "on": 2292.85, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:14,3 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 9, "steam": 0.65}, "snap": false},
+ {"name": "Jaillissement", "on": 2296, "span": 5, "why": "phase 29 : torrent vers la mer (38:16)"},
+ {"name": "TorrentVif", "on": 2299.75, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:21,2 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 20, "steam": 0.7}, "snap": false},
+ {"name": "Marée", "on": 2300, "span": 10, "why": "phase 29 : la mer reçoit la lave"},
+ {"name": "TorrentVif", "on": 2302.75, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:24,2 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 31, "steam": 0.75}, "snap": false},
+ {"name": "TorrentVif", "on": 2312.95, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:34,4 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 2, "steam": 0.9}, "snap": false},
+ {"name": "TorrentVif", "on": 2321.35, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:42,8 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 13, "steam": 1}, "snap": false},
+ {"name": "TorrentVif", "on": 2326.75, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:48,2 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 24, "steam": 1.05}, "snap": false},
+ {"name": "TorrentVif", "on": 2330.95, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:52,4 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 35, "steam": 1.15}, "snap": false},
+ {"name": "TorrentVif", "on": 2336.15, "span": 1.6, "why": "phase 29 : un torrent vif touche le bord pile sur le coup fort de 38:57,6 ; la vapeur grossit à mesure que la mer approche", "ov": {"path": 6, "steam": 1.3}, "snap": false},
+ {"name": "EvilPenta", "on": 2337, "span": 4.5, "why": "phase 29 : contact avec la mer (38:57)"},
+ {"name": "LineAPulse", "on": 2345, "span": 1.6, "why": "phase 30 : le chaud rencontre le froid (39:05)"},
+ {"name": "Marée", "on": 2362, "span": 12, "why": "phase 30 : le chaud rencontre le froid"},
+ {"name": "LineAPulse", "on": 2366, "span": 1.6, "why": "phase 30 : plateau calme, rebond à 39:26"},
+ {"name": "Bulles", "on": 2400, "span": 10, "why": "phase 30 : plateau calme, bulles"},
+ {"name": "PentaCircle", "on": 2430, "span": 1.4, "why": "phase 30 : plateau calme (40:30)"},
+ {"name": "Balayage", "on": 2450, "span": 4, "why": "phase 30 : traversée lente", "ov": {"pal": "ocean"}},
+ {"name": "LineAPulse", "on": 2497, "span": 1.6, "why": "phase 31 : le son devient sourd, rebond de 12 dB (41:37)"},
+ {"name": "Bulles", "on": 2500, "span": 12, "why": "phase 31 : le son devient sourd, comme sous l'eau"},
+ {"name": "PentaCircle", "on": 2526, "span": 1.4, "why": "phase 31 : sous l'eau (42:06)"},
+ {"name": "Marée", "on": 2550, "span": 10, "why": "phase 31 : l'océan absorbe la lave", "ov": {"level": 0.7}},
+ {"name": "Bulles", "on": 2600, "span": 10, "why": "phase 32 : sous l'eau, bulles"},
+ {"name": "PentaCircle", "on": 2605, "span": 1.4, "why": "phase 32 : vague lente (43:25)"},
+ {"name": "PentaCircle", "on": 2627, "span": 1.4, "why": "phase 32 : vague lente (43:47)"},
+ {"name": "LineAPulse", "on": 2643, "span": 1.6, "why": "phase 32 : rebond à 44:03"},
+ {"name": "Marée", "on": 2650, "span": 9, "why": "phase 32 : vagues lentes"},
+ {"name": "Bulles", "on": 2730, "span": 12, "why": "phase 33 : magie des vagues"},
+ {"name": "CirclesDanse", "on": 2740, "span": 22, "why": "phase 33 : magie des vagues, les cercles tournent en sens alternés"},
+ {"name": "Marée", "on": 2780, "span": 9, "why": "phase 33 : la lave se fond dans le bleu"},
+ {"name": "PentaCircle", "on": 2817, "span": 1.4, "why": "phase 33 : sons cristallins lointains (46:57)"},
+ {"name": "Spirale", "on": 2818, "span": 6, "why": "phase 33 : sons cristallins lointains", "ov": {"pal": "ocean"}},
+ {"name": "Bulles", "on": 2870, "span": 10, "why": "phase 34 : abysses, bulles rares", "ov": {"level": 0.6}},
+ {"name": "Bulles", "on": 2910, "span": 12, "why": "phase 34 : les braises s'éteignent sous l'eau", "ov": {"level": 0.5}},
+ {"name": "Vibration", "on": 2930, "span": 8, "why": "phase 34 : il ne reste que les graves (48:50), qui s'éteignent"},
+ {"name": "Secousse", "on": 1050.26, "span": 2.4, "snap": false, "ov": {"th": -1.2, "reach": 0.6}, "why": "phase 16 : coup fort 17:30.3 (premier coup fort après le drop (crash+kick+caisse claire)), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1055.26, "span": 2.4, "snap": false, "ov": {"th": 1.2, "reach": 0.6}, "why": "phase 16 : coup fort 17:35.3 (crash+kick), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1058.56, "span": 2.4, "snap": false, "ov": {"th": -2.68, "reach": 0.65}, "why": "phase 16 : coup fort 17:38.6 (kick+caisse claire), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1063.66, "span": 2.4, "snap": false, "ov": {"th": -0.28, "reach": 0.7}, "why": "phase 16 : coup fort 17:43.7 (crash+kick), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1072.06, "span": 2.4, "snap": false, "ov": {"th": 2.12, "reach": 0.75}, "why": "phase 16 : coup fort 17:52.1 (crash+kick, après le roulement de 20 kicks), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1082.26, "span": 2.4, "snap": false, "ov": {"th": -1.77, "reach": 0.8}, "why": "phase 16 : coup fort 18:02.3 (crash+kick), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1092.06, "span": 2.4, "snap": false, "ov": {"th": 0.63, "reach": 1.1}, "why": "phase 16 : coup fort 18:12.1 (fin du grand roulement de 26 kicks : la plus grande secousse), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1100.46, "span": 2.4, "snap": false, "ov": {"th": 3.03, "reach": 0.85}, "why": "phase 16 : coup fort 18:20.5 (crash+kick), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1104.96, "span": 2.4, "snap": false, "ov": {"th": -0.85, "reach": 0.85}, "why": "phase 16 : coup fort 18:25.0 (kick+caisse claire), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1114.46, "span": 2.4, "snap": false, "ov": {"th": 1.55, "reach": 0.95}, "why": "phase 16 : coup fort 18:34.5 (crash+kick, après le roulement de 18:31), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1118.06, "span": 2.4, "snap": false, "ov": {"th": -2.33, "reach": 0.9}, "why": "phase 16 : coup fort 18:38.1 (crash+kick), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1122.46, "span": 2.4, "snap": false, "ov": {"th": 0.07, "reach": 0.9}, "why": "phase 16 : coup fort 18:42.5 (kick+caisse claire), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1130.76, "span": 2.4, "snap": false, "ov": {"th": 2.47, "reach": 1.05}, "why": "phase 16 : coup fort 18:50.8 (crash+kick+caisse claire, dernière grande), l’onde part du bord pile sur le coup"},
+ {"name": "Secousse", "on": 1134.86, "span": 2.4, "snap": false, "ov": {"th": -1.42, "reach": 0.7, "level": 0.7}, "why": "phase 16 : coup fort 18:54.9 (crash+kick+caisse claire, la croûte refroidit), l’onde part du bord pile sur le coup"},
+ {"name": "Réplique", "on": 1140.34, "span": 2, "snap": false, "ov": {"th": 2.2, "reach": 0.5, "level": 0.75, "hot": 0, "back": 1}, "why": "phase 17 : coup fort 19:00,5 (crash + caisse claire) à la sortie du creux, frisson pile sur le coup (0,15 s après le début), la lave se retire"},
+ {"name": "Réplique", "on": 1144.48, "span": 2, "snap": false, "ov": {"th": -2.6, "reach": 0.42, "level": 0.65, "hot": 0, "back": 1}, "why": "phase 17 : coup fort 19:04,6 (crash + caisse claire) au milieu du long roulement, réplique plus courte"},
+ {"name": "EvilPenta", "on": 1148.76, "span": 4.5, "snap": false, "why": "phase 17 : event automatique d origine (flash sur le retour de la basse à 19:08,8), recopié ici pour qu il ne soit pas retiré par la Réplique voisine"},
+ {"name": "Réplique", "on": 1149.49, "span": 2, "snap": false, "ov": {"th": 0.6, "reach": 0.38, "level": 0.7, "hot": 0.3, "back": 0.8}, "why": "phase 17 : coup fort 19:09,6 (crash + kick) juste après le retour de la basse, un peu plus chaude"},
+ {"name": "Réplique", "on": 1155.69, "span": 2, "snap": false, "ov": {"th": -0.9, "reach": 0.42, "level": 0.75, "hot": 0.5, "back": 0.5}, "why": "phase 17 : coup fort 19:15,8 (kick + caisse claire), la lave ne se retire qu à moitié"},
+ {"name": "Réplique", "on": 1159.66, "span": 2, "snap": false, "ov": {"th": 1.6, "reach": 0.5, "level": 0.85, "hot": 0.7, "back": 0}, "why": "phase 17 : coup fort 19:19,8 (kick + caisse claire), la lave reste au bord et annonce la remontée de la phase 18"},
+ {"name": "Débord", "on": 357.85, "span": 2.6, "snap": false, "ov": {"k": 1, "size": 0.8}, "why": "phase 5 : coup fort 5:58,0 (crash+kick), le bassin 1 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 366.15, "span": 2.6, "snap": false, "ov": {"k": 3, "size": 0.84}, "why": "phase 5 : coup fort 6:06,3 (crash+kick+caisse claire), le bassin 3 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 385.45, "span": 2.6, "snap": false, "ov": {"k": 5, "size": 0.88}, "why": "phase 5 : coup fort 6:25,6 (kick+caisse claire), le bassin 5 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 390.95, "span": 2.6, "snap": false, "ov": {"k": 7, "size": 0.92}, "why": "phase 5 : coup fort 6:31,1 (kick+caisse claire), le bassin 7 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 394.35, "span": 2.6, "snap": false, "ov": {"k": 2, "size": 0.96}, "why": "phase 5 : coup fort 6:34,5 (crash+kick), le bassin 2 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 401.65, "span": 2.6, "snap": false, "ov": {"k": 4, "size": 0.99}, "why": "phase 5 : coup fort 6:41,8 (crash+caisse claire), le bassin 4 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 404.75, "span": 2.6, "snap": false, "ov": {"k": 6, "size": 1.03}, "why": "phase 5 : coup fort 6:44,9 (kick+caisse claire), le bassin 6 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 407.85, "span": 2.6, "snap": false, "ov": {"k": 0, "size": 1.07}, "why": "phase 5 : coup fort 6:48,0 (crash+caisse claire), le bassin 0 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 414.55, "span": 2.6, "snap": false, "ov": {"k": 1, "size": 1.11}, "why": "phase 5 : coup fort 6:54,7 (kick+caisse claire), le bassin 1 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Débord", "on": 420.75, "span": 2.6, "snap": false, "ov": {"k": 3, "size": 1.15}, "why": "phase 5 : coup fort 7:00,9 (crash+kick), le bassin 3 déborde pile sur le coup, débords de plus en plus amples"},
+ {"name": "Déflagration", "on": 618.35, "span": 1.8, "snap": false, "ov": {"size": 0.45, "th": 0.6}, "why": "phase 9 : attaque du mur de synthés à 10:18,4 (flux), première salve depuis le sommet après la finale aveuglante"},
+ {"name": "Déflagration", "on": 620.75, "span": 1.8, "snap": false, "ov": {"size": 0.55, "th": 2.7}, "why": "phase 9 : attaque des synthés à 10:20,8, deuxième salve, plus ample, qui tourne autour du dôme"},
+ {"name": "Déflagration", "on": 622.15, "span": 1.8, "snap": false, "ov": {"size": 0.65, "th": 4.8}, "why": "phase 9 : attaque des synthés à 10:22,2, troisième salve, encore plus ample"},
+ {"name": "Déflagration", "on": 623.89, "span": 1.8, "snap": false, "ov": {"size": 0.88, "th": 0.9}, "why": "phase 9 : coup fort 10:23,9 (crash+kick+snare) : la plus grande salve atteint le bord et passe le relais aux explosions du cratère de la phase 10"},
+ {"name": "GrandGeyser", "on": 624.57, "span": 2.4, "snap": false, "ov": {"th": 1.2, "reach": 0.55, "wd": 0.3}, "why": "phase 10 : coup fort 10:24,6 (crash+snare) : la salve de Déflagration arrivée au bord rebondit, première grande explosion du cratère (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 630.67, "span": 2.4, "snap": false, "ov": {"th": 3.5, "reach": 0.62, "wd": 0.32}, "why": "phase 10 : coup fort 10:30,7 (crash+kick), au milieu du roulement (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 633.67, "span": 2.4, "snap": false, "ov": {"th": 5.8, "reach": 0.68, "wd": 0.34}, "why": "phase 10 : coup fort 10:33,7 (crash+kick), explosion plus haute qui tourne autour du dôme (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 637.27, "span": 2.4, "snap": false, "ov": {"th": 1.8, "reach": 0.74, "wd": 0.36}, "why": "phase 10 : coup fort 10:37,3 (kick+snare) au départ du roulement de 7 kicks (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 642.07, "span": 2.4, "snap": false, "ov": {"th": 4.1, "reach": 0.8, "wd": 0.4}, "why": "phase 10 : coup fort 10:42,1 (crash+kick) sous le SlowLavaBlanc (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 658.77, "span": 2.4, "snap": false, "ov": {"th": 0.3, "reach": 0.85, "wd": 0.42}, "why": "phase 10 : coup fort 10:58,8 (crash+kick) : batterie sans basse, explosion presque jusqu au sommet (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "GrandGeyser", "on": 665.87, "span": 2.4, "snap": false, "ov": {"th": 2.6, "reach": 1.0, "wd": 0.5}, "why": "phase 10 : coup fort 11:05,9 (kick+snare) dans le roulement final de 23 kicks : la plus grande explosion atteint le sommet avant le recul de la phase 11 (moment clé = éclair au pied, 0,03 s après le début ; le coup fort 10:54,6 est laissé aux Gerbes de l auteur)"},
+ {"name": "Colonne", "on": 1281.0, "span": 1.6, "snap": false, "why": "phase 20 : premier coup fort 21:21,2 (kick + snare), juste après la dernière bulle de Stagne : la colonne part du même endroit du bord (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 4.417, "reach": 0.55, "hot": 0.3, "level": 0.75}},
+ {"name": "Colonne", "on": 1287.4, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:27,6 (crash + kick) après le roulement de 5 kicks (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 0.534, "reach": 0.5, "hot": 0.4, "level": 0.8}},
+ {"name": "Colonne", "on": 1292.9, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:33,1 (crash + kick + snare) (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 2.934, "reach": 0.46, "hot": 0.5, "level": 0.85}},
+ {"name": "Colonne", "on": 1297.5, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:37,7 (crash + kick + snare) à la sortie des roulements (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 5.334, "reach": 0.42, "hot": 0.5, "level": 0.85}},
+ {"name": "Colonne", "on": 1301.0, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:41,2 (kick + snare) (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 1.451, "reach": 0.36, "hot": 0.6, "level": 0.9}},
+ {"name": "Colonne", "on": 1304.6, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:44,8 (crash + kick) dans le roulement de 7 kicks (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 3.851, "reach": 0.3, "hot": 0.6, "level": 0.9}},
+ {"name": "Colonne", "on": 1308.1, "span": 1.6, "snap": false, "why": "phase 20 : coup fort 21:48,3 (crash + kick) avant le grand roulement (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 6.251, "reach": 0.24, "hot": 0.7, "level": 0.95}},
+ {"name": "Colonne", "on": 1311.3, "span": 1.9, "snap": false, "why": "phase 20 : coup fort 21:51,5 (crash + kick) à la fin du roulement de 12 kicks : la plus haute, elle atteint le sommet (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 2.367, "reach": 0.06, "hot": 1, "level": 1}},
+ {"name": "Colonne", "on": 1318.4, "span": 1.6, "snap": false, "why": "phase 20 : dernier coup fort 21:58,6 (crash + kick) : colonne plus basse et moins chaude, la lave commence à refroidir (moment clé = jaillissement, 0,2 s après le début)", "ov": {"th": 4.767, "reach": 0.4, "hot": 0.3, "level": 0.7}},
+ {"name": "Saule", "on": 1321.85, "span": 2.4, "snap": false, "why": "phase 21 : coup fort 22:02,1 (crash + kick) : la couronne de la dernière Colonne devient le premier saule, au même angle, en ouverture du recul magique (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 4.767, "rb": 0.42, "size": 0.22, "level": 0.7}},
+ {"name": "Saule", "on": 1386.25, "span": 2.4, "snap": false, "why": "phase 21 : coup fort 23:06,5 (crash + kick), premier après le retour de la batterie (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 0.9, "rb": 0.5, "size": 0.25, "level": 0.75}},
+ {"name": "Saule", "on": 1390.45, "span": 2.4, "snap": false, "why": "phase 21 : coup fort 23:10,7 (crash + kick) (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 2.6, "rb": 0.45, "size": 0.28, "level": 0.8}},
+ {"name": "Saule", "on": 1393.55, "span": 2.4, "snap": false, "why": "phase 21 : coup fort 23:13,8 (crash + kick + snare) (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 4.3, "rb": 0.4, "size": 0.3, "level": 0.85}},
+ {"name": "Saule", "on": 1399.15, "span": 2.4, "snap": false, "why": "phase 21 : coup fort 23:19,4 (kick + snare), juste avant le roulement (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 5.95, "rb": 0.32, "size": 0.33, "level": 0.9}},
+ {"name": "Saule", "on": 1402.25, "span": 2.8, "snap": false, "why": "phase 21 : coup fort 23:22,5 (crash + kick + snare) au milieu du roulement 23:20,8 - 23:25,8 : le plus haut et le plus large (moment clé = éclatement, 0,25 s après le début)", "ov": {"th": 1.7, "rb": 0.18, "size": 0.42, "level": 1}},
+ {"name": "Siphon", "on": 1414.71, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 23:34,7 (crash + kick + snare), entrée du tourbillon : la lave jaillit à l angle du dernier Saule et est aspirée (moment clé = jaillissement au bord, au début)", "ov": {"th": 1.7, "rb": 0.45, "size": 0.9, "level": 0.8}},
+ {"name": "Siphon", "on": 1430.92, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 23:50,9 (kick + snare)", "ov": {"th": 4.1, "rb": 0.42, "size": 0.95, "level": 0.8}},
+ {"name": "Siphon", "on": 1437.91, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 23:57,9 (crash + kick) à la fin du roulement de 6 kicks", "ov": {"th": 0.22, "rb": 0.35, "size": 1.05, "level": 0.9}},
+ {"name": "Siphon", "on": 1448.2, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 24:08,2 (crash + kick) pendant les coulées", "ov": {"th": 2.62, "rb": 0.38, "size": 0.9, "level": 0.8}},
+ {"name": "Siphon", "on": 1460.74, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 24:20,8 (crash + kick + snare), arrivée des flammes", "ov": {"th": 5.02, "rb": 0.32, "size": 1, "level": 0.85}},
+ {"name": "Siphon", "on": 1476.11, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 24:36,1 (crash + kick)", "ov": {"th": 1.13, "rb": 0.3, "size": 1, "level": 0.85}},
+ {"name": "Siphon", "on": 1488.15, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 24:48,1 (crash + snare) pendant les failles", "ov": {"th": 3.53, "rb": 0.28, "size": 1.05, "level": 0.9}},
+ {"name": "Siphon", "on": 1495.99, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 24:56,0 (crash + snare), dernier du passage le plus brillant", "ov": {"th": 5.93, "rb": 0.25, "size": 1.1, "level": 0.9}},
+ {"name": "Siphon", "on": 1504.02, "span": 1.8, "snap": false, "why": "phase 22 : coup fort 25:04,0 (kick + snare) au début de la brûlure et de la voix : plus lent, moins chaud", "ov": {"th": 2.05, "rb": 0.4, "size": 0.85, "pk": 1.1, "hot": 0.3, "level": 0.7}},
+ {"name": "Siphon", "on": 1513.03, "span": 1.6, "snap": false, "why": "phase 22 : coup fort 25:12,9 (crash + kick) dans le grand roulement, le tourbillon repart", "ov": {"th": 4.45, "rb": 0.18, "size": 1.15, "level": 0.95}},
+ {"name": "Siphon", "on": 1525.91, "span": 1.6, "snap": false, "why": "phase 22 : dernier coup fort 25:25,9 (kick + snare) du roulement final : bras presque redressé, la lave est aspirée jusqu au sommet pour annoncer les tunnels de la phase 23", "ov": {"th": 0.57, "rb": 0.03, "size": 1.3, "tw": 0.5, "hot": 1, "level": 1}},
+ {"name": "Afflux", "on": 1529.27, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 25:29,3 crash + kick, entrée de phase : la lave du dernier Siphon ressort au bord et gicle dans une colonne (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 0.57, "rb": 0.5, "size": 1.2, "hot": 0.9, "level": 0.9}},
+ {"name": "Afflux", "on": 1539.87, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 25:39,9 crash + snare (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 2.97, "rb": 0.45, "size": 1, "hot": 0.8, "level": 0.9}},
+ {"name": "Afflux", "on": 1544.67, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 25:44,7 crash + snare (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 5.37, "rb": 0.5, "size": 1, "hot": 0.8, "level": 0.9}},
+ {"name": "Afflux", "on": 1562.77, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 26:02,8 crash + kick au départ du roulement (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 1.49, "rb": 0.55, "size": 1.2, "hot": 0.85, "level": 0.9}},
+ {"name": "Afflux", "on": 1584.57, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 26:24,6 crash + snare (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 3.89, "rb": 0.55, "size": 1, "hot": 0.8, "level": 0.9}},
+ {"name": "Afflux", "on": 1607.37, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 26:47,4 crash + kick au départ du roulement (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 0.0, "rb": 0.6, "size": 1.2, "hot": 0.85, "level": 0.9}},
+ {"name": "Afflux", "on": 1616.87, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 26:56,9 crash + kick dans le roulement de 11 kicks (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 2.4, "rb": 0.62, "size": 1.2, "hot": 0.9, "level": 0.9}},
+ {"name": "Afflux", "on": 1626.07, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:06,1 crash + kick + snare (triple) (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 4.8, "rb": 0.68, "size": 1.4, "hot": 0.95, "level": 0.9}},
+ {"name": "Afflux", "on": 1633.07, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:13,1 crash + snare, entrée du passage sans basse : plus petit et moins chaud (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 0.92, "rb": 0.45, "size": 1, "hot": 0.55, "level": 0.9}},
+ {"name": "Afflux", "on": 1642.77, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:22,8 crash + kick, retour de la basse avec la voix (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 3.32, "rb": 0.62, "size": 1.3, "hot": 0.85, "level": 0.9}},
+ {"name": "Afflux", "on": 1646.97, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:27,0 crash + kick (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 5.72, "rb": 0.62, "size": 1, "hot": 0.85, "level": 0.9}},
+ {"name": "Afflux", "on": 1659.57, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:39,6 crash + kick dans le roulement de 27 kicks (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 1.84, "rb": 0.72, "size": 1.3, "hot": 0.9, "level": 0.9}},
+ {"name": "Afflux", "on": 1679.37, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 27:59,4 crash + snare (voix) (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 4.24, "rb": 0.72, "size": 1, "hot": 0.85, "level": 0.9}},
+ {"name": "Afflux", "on": 1685.37, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 28:05,4 crash + kick dans le roulement de 12 kicks (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 0.35, "rb": 0.78, "size": 1.3, "hot": 0.9, "level": 0.9}},
+ {"name": "Afflux", "on": 1718.47, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 28:38,5 crash + snare (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 2.75, "rb": 0.88, "size": 1.2, "hot": 0.9, "level": 0.9}},
+ {"name": "Afflux", "on": 1723.37, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 28:43,4 crash + snare (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 5.15, "rb": 0.9, "size": 1.3, "hot": 0.95, "level": 0.9}},
+ {"name": "Afflux", "on": 1738.17, "span": 1.4, "snap": false, "why": "phase 23 : coup fort 28:58,2 kick + snare, sans basse : la lave atteint le sommet en refroidissant (moment clé = éclat au bord, la tête monte de plus en plus haut au fil de la phase)", "ov": {"th": 1.27, "rb": 1.0, "size": 1.4, "hot": 0.6, "level": 0.9}},
+ {"name": "Calcine", "on": 1754.52, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 29:14,6 crash + snare : la première pierre brûle au pied du sommet, à l angle du dernier Afflux (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 1.27, "size": 0.9, "hot": 0.7, "level": 0.9}},
+ {"name": "Calcine", "on": 1769.32, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 29:29,4 kick + snare, sans basse : pierre plus petite et moins chaude (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 3.67, "size": 0.71, "hot": 0.55, "level": 0.8}},
+ {"name": "Calcine", "on": 1781.72, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 29:41,8 crash + kick, au cœur du roulement de 18 kicks (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 6.07, "size": 0.99, "hot": 0.73, "level": 0.9}},
+ {"name": "Calcine", "on": 1801.42, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 30:01,5 crash + snare (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 2.19, "size": 1.03, "hot": 0.74, "level": 0.9}},
+ {"name": "Calcine", "on": 1806.62, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 30:06,7 kick + snare (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 4.59, "size": 1.07, "hot": 0.76, "level": 0.9}},
+ {"name": "Calcine", "on": 1819.82, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 30:19,9 crash + kick, entrée des grands roulements (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 0.7, "size": 1.11, "hot": 0.77, "level": 0.9}},
+ {"name": "Calcine", "on": 1830.92, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 30:31,0 crash + kick, fin du roulement avant la coupure des graves (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 3.1, "size": 1.16, "hot": 0.79, "level": 0.9}},
+ {"name": "Calcine", "on": 1853.02, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 30:53,1 kick + snare, sans basse et sur la voix : pierre plus petite et moins chaude (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 5.5, "size": 0.9, "hot": 0.55, "level": 0.8}},
+ {"name": "Calcine", "on": 1862.52, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:02,6 crash + kick, retour de la basse (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 1.62, "size": 0.93, "hot": 0.55, "level": 0.8}},
+ {"name": "Calcine", "on": 1869.52, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:09,6 crash + kick, dans le roulement de 28 kicks (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 4.02, "size": 1.29, "hot": 0.83, "level": 0.9}},
+ {"name": "Calcine", "on": 1875.02, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:15,1 crash + kick (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 0.14, "size": 1.33, "hot": 0.84, "level": 0.9}},
+ {"name": "Calcine", "on": 1898.42, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:38,5 crash + kick (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 2.54, "size": 1.37, "hot": 0.86, "level": 0.9}},
+ {"name": "Calcine", "on": 1902.62, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:42,7 crash + kick (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 4.94, "size": 1.41, "hot": 0.87, "level": 0.9}},
+ {"name": "Calcine", "on": 1913.12, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:53,2 crash + snare, le front approche du bord (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 1.05, "size": 1.46, "hot": 0.89, "level": 0.9}},
+ {"name": "Calcine", "on": 1916.92, "span": 1.8, "snap": false, "why": "phase 24 : coup fort 31:57,0 crash + kick : le front atteint le bord, la plus grande pierre (moment clé = le contour de la pierre flambe, 0,08 s après le début ; position = front de Limace, taille qui grandit au fil de la phase)", "ov": {"th": 3.45, "size": 1.5, "hot": 0.9, "level": 0.9}},
+ {"name": "Coussin", "on": 2355.80, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:16,4, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 0.60, "rs": 0.908, "size": 0.80, "level": 0.9}},
+ {"name": "Coussin", "on": 2358.80, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:19,4, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 3.00, "rs": 0.904, "size": 0.83, "level": 0.9}},
+ {"name": "Coussin", "on": 2373.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:34,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 5.40, "rs": 0.874, "size": 0.87, "level": 0.9}},
+ {"name": "Coussin", "on": 2378.30, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:38,9, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 1.52, "rs": 0.861, "size": 0.90, "level": 0.9}},
+ {"name": "Coussin", "on": 2386.10, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:46,7, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 3.92, "rs": 0.839, "size": 0.93, "level": 0.9}},
+ {"name": "Coussin", "on": 2390.60, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:51,2, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 0.03, "rs": 0.826, "size": 0.97, "level": 0.9}},
+ {"name": "Coussin", "on": 2395.70, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 39:56,3, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 2.43, "rs": 0.809, "size": 1.00, "level": 0.9}},
+ {"name": "Coussin", "on": 2403.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:04,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 4.83, "rs": 0.784, "size": 1.03, "level": 0.9}},
+ {"name": "Coussin", "on": 2411.30, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:11,9, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 0.95, "rs": 0.757, "size": 1.07, "level": 0.9}},
+ {"name": "Coussin", "on": 2415.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:16,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 3.35, "rs": 0.743, "size": 1.10, "level": 0.9}},
+ {"name": "Coussin", "on": 2422.10, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:22,7, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 5.75, "rs": 0.720, "size": 1.13, "level": 0.9}},
+ {"name": "Coussin", "on": 2425.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:26,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 1.87, "rs": 0.709, "size": 1.17, "level": 0.9}},
+ {"name": "Coussin", "on": 2436.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:37,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 4.27, "rs": 0.674, "size": 1.20, "level": 0.9}},
+ {"name": "Coussin", "on": 2440.40, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:41,0, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 0.38, "rs": 0.663, "size": 1.23, "level": 0.9}},
+ {"name": "Coussin", "on": 2444.30, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:44,9, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 2.78, "rs": 0.652, "size": 1.27, "level": 0.9}},
+ {"name": "Coussin", "on": 2457.50, "span": 1.4, "snap": false, "why": "phase 30 : coup fort 40:58,1, un lobe de lave crève à la côte pile sur le coup (moment clé = rupture, 0,6 s après le début ; position = côte de Trempe, taille qui grandit au fil de la phase)", "ov": {"th": 5.18, "rs": 0.620, "size": 1.30, "level": 0.9}},
+ {"name": "Engouffre", "on": 2503.70, "span": 1.2, "snap": false, "why": "phase 31 : coup fort 41:44,2 (crash + kick + caisse claire), l eau se referme sur une poche de lave à la côte pile sur le coup (moment clé = fermeture, 0,5 s après le début ; angle du dernier Coussin, côte d Engloutit)", "ov": {"th": 5.18, "rs": 0.52, "size": 1.0, "level": 0.9}},
+ {"name": "Engouffre", "on": 2559.90, "span": 1.2, "snap": false, "why": "phase 31 : coup fort 42:40,4 (crash + kick) juste avant le rythme plein, poche plus grande près du sommet pile sur le coup (moment clé = fermeture, 0,5 s après le début ; côte d Engloutit)", "ov": {"th": 1.30, "rs": 0.27, "size": 1.35, "level": 0.95}},
+ {"name": "Fumerolle", "on": 2615.90, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 43:36,3, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 0.87, "rs": 0.405, "size": 0.90, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2655.30, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:15,7, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 2.64, "rs": 0.721, "size": 1.00, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2663.10, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:23,5, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 6.18, "rs": 0.675, "size": 1.05, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2670.40, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:30,8, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 1.49, "rs": 0.416, "size": 1.15, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2677.90, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:38,3, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 5.19, "rs": 0.485, "size": 1.20, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2686.80, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:47,2, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 0.94, "rs": 0.390, "size": 1.30, "level": 0.9}},
+ {"name": "Fumerolle", "on": 2696.40, "span": 1.0, "snap": false, "why": "phase 32 : coup fort 44:56,8, une poche de lave des Résidus crache une colonne de bulles vers le sommet pile sur le coup (moment clé = jet, 0,4 s après le début ; position = poche de Résidus, taille qui grandit dans la montée)", "ov": {"th": 0.61, "rs": 0.185, "size": 1.40, "level": 0.9}},
+ {"name": "Rouleau", "on": 2703.00, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 45:03,9 (crash + kick + caisse claire), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 0.61, "rb": 0.70, "size": 0.80, "level": 0.75}},
+ {"name": "Rouleau", "on": 2710.80, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 45:11,7 (crash + caisse claire), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 3.01, "rb": 0.68, "size": 0.85, "level": 0.77}},
+ {"name": "Rouleau", "on": 2718.70, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 45:19,6 (crash + kick), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 5.41, "rb": 0.65, "size": 0.89, "level": 0.79}},
+ {"name": "Rouleau", "on": 2745.30, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 45:46,2 (crash + kick), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 1.53, "rb": 0.63, "size": 0.94, "level": 0.80}},
+ {"name": "Rouleau", "on": 2752.50, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 45:53,4 (crash + kick + caisse claire), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 3.93, "rb": 0.61, "size": 0.98, "level": 0.82}},
+ {"name": "Rouleau", "on": 2760.00, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 46:00,9 (crash + kick), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 0.04, "rb": 0.59, "size": 1.03, "level": 0.84}},
+ {"name": "Rouleau", "on": 2768.90, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 46:09,8 (crash + kick), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 2.44, "rb": 0.56, "size": 1.07, "level": 0.86}},
+ {"name": "Rouleau", "on": 2784.60, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 46:25,5 (crash + kick), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 4.84, "rb": 0.54, "size": 1.12, "level": 0.88}},
+ {"name": "Rouleau", "on": 2793.50, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 46:34,4 (crash + caisse claire, juste avant le passage sans basse), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 0.96, "rb": 0.52, "size": 1.16, "level": 0.90}},
+ {"name": "Rouleau", "on": 2800.70, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 46:41,6 (crash + kick + caisse claire, sans basse), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 3.36, "rb": 0.50, "size": 1.21, "level": 0.91}},
+ {"name": "Rouleau", "on": 2822.00, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 47:02,9 (crash + kick + caisse claire), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 5.76, "rb": 0.47, "size": 1.25, "level": 0.93}},
+ {"name": "Rouleau", "on": 2825.30, "span": 2.2, "snap": false, "why": "phase 33 : coup fort 47:06,2 (crash + kick + caisse claire, dernier coup fort), une vague monte du bord et se brise en écume pile sur le coup, la lave sous la brisure se fond dans le bleu (moment clé = brisure, 0,9 s après le début ; angle qui fait le tour du dôme depuis la dernière Fumerolle, vague qui va plus loin à mesure que les aigus reviennent)", "ov": {"th": 1.88, "rb": 0.45, "size": 1.30, "level": 0.95}},
+ {"name": "Exhalaison", "on": 2849.70, "span": 6, "snap": false, "why": "phase 34 : la basse arrive pleinement (gonflement 47:30,2), une braise sous l eau lâche une file de bulles pile sur le gonflement (moment clé = 0,5 s après le début)", "ov": {"rk": 12, "size": 1.0, "level": 0.9}},
+ {"name": "Exhalaison", "on": 2906.20, "span": 6, "snap": false, "why": "phase 34 : retour de la basse pleine après le passage plus creux (gonflement 48:26,7), bulles pile sur le gonflement (moment clé = 0,5 s après le début)", "ov": {"rk": 3, "size": 1.1, "level": 0.85}},
+ {"name": "Exhalaison", "on": 2933.50, "span": 6, "snap": false, "why": "phase 34 : gonflement de la basse 48:54,0, une des dernières braises lâche ses bulles, plus faibles car on est au fond (moment clé = 0,5 s après le début)", "ov": {"rk": 1, "size": 0.9, "level": 0.7}},
+ {"name": "DernierFeu", "on": 2955.70, "span": 8.5, "snap": false, "why": "phase 34, fin du mix : la dernière braise se ranime sur le dernier gonflement de la basse (49:18,0, 2,3 s après le début), fonce et s éteint pendant que le son s éteint ; la dernière bulle crève au sommet à 49:23,5, juste avant le silence de 49:24", "ov": {"rk": 0}}
 ]

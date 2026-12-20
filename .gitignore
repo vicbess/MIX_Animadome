@@ -8,6 +8,7 @@ audio/
 # Local à chaque utilisateur
 prompts.jsonl
 prompts-done.json
+anim-a-jour.json
 **/clean/backups/
 *.bak.txt
 Thumbs.db
