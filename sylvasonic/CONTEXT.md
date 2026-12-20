@@ -1,6 +1,6 @@
 # Contexte du mix SYLVASONIC
 
-Mix en préparation : une heure de musique, des oiseaux très spatialisés, une forêt tropicale, de la techno tribale. L'audio actuel est une **version de test de 23:17** ; le vrai mix durera environ 1 h, avec un descriptif complet plus tard.
+Mix en préparation : une heure de musique, des oiseaux très spatialisés, une forêt tropicale, de la techno tribale. L'audio actuel dure **45:10** (18 déc. 2026) ; version en lecture : `0003` (19 déc. 2026), identique à `0002` sauf de 33:46 à 36:26 ; l'analyse du son vient de `BIODOME_Sylvasonic_0003.wav` (passage 33:46-36:27 refait seul et recollé le 19 déc. 2026). Le MP3 lu a été refait depuis ce WAV (320 kb/s), calé à l'échantillon près : l'export `0003_small` de 03_Exports, lui, est en retard de 47 ms, ne pas le remettre. L'auteur a redécoupé les phases lui-même (25 phases, le 19 déc.) : ses textes dans le descriptif font foi. Le MP3 de lecture `0003` avait 47 ms de retard : recalé le 19 déc. 2026 ; l'outil le fait désormais à chaque analyse.
 
 Lis ce fichier au début de chaque session et mets-le à jour dès qu'une consigne durable apparaît (il est publié avec « publish phases »). Voir `../pyrobeats/CONTEXT.md` pour les conventions communes (règles sur les events) ; les couleurs et les effets de Pyrobeats ne se transposent pas ici.
 
@@ -8,8 +8,10 @@ Lis ce fichier au début de chaque session et mets-le à jour dès qu'une consig
 - **Un texte d'inspiration rédigé par une IA n'est qu'une piste, pas une consigne.** Il nourrit les idées (couleurs, ambiances) ; seules les demandes de l'auteur font foi.
 - Modifier ce mix seulement à la demande de l'auteur.
 - **Cinematic : aucune Pénombre** (règle de l'auteur, 23 nov. 2026) : le mode Cinematic ignore la variation « Pénombre » (le flou et les halos de la vidéo font déjà le contraste ; elle y faisait disparaître des barres entières). Elle reste active en 2D et 3D.
+- **Global et local séparés** (19 déc. 2026) : un effet local (un oiseau qui chante, une fleur qui éclôt) et un effet global (feuillage, nuit qui tombe) peuvent se marier mais sont toujours deux effets distincts, désactivables séparément. Éviter les effets trop localisés et trop de « points » allumés, tout en gardant du contraste.
+- **Un effet qui existe dans la réalité doit se reconnaître** (19 déc. 2026) : chercher des références visuelles ; un feuillage doit donner l'illusion nette de feuilles qui bougent au vent, par un motif d'allumage logique.
 
-## Déroulé prévu (descriptif : `descriptif-sylvasonic.txt`)
+## Déroulé d'origine, version de test, dépassé (descriptif : `descriptif-sylvasonic.txt`)
 1. Début zen, puis uniquement des oiseaux.
 2. Passage expérimental : électro, puis trap avec de grosses basses et des oiseaux.
 3. Plusieurs morceaux de techno tribale : beaucoup de percussions, oiseaux bizarroïdes ou nocturnes, insectes et grenouilles de nuit.
@@ -62,6 +64,37 @@ Trois nouveaux types (banque Sky) : **Parade** (oiseau de paradis : éventail de
 32 events dans `events-plan.json` (tous `snap:false`, calés sur les chants détectés par `sylCalls` : chants les plus forts → Parade / CriAra, deux espèces différentes à moins d'une seconde → Duo, rafales de chants → Colibri, ruptures de l'analyse et entrées de phase → Envol). Couleurs par `ov.set`, celles du groupe de la phase. `layers.js` régénéré par `auto-layers.py mixes/sylvasonic --no-events` (pas d'events automatiques : EvilPenta / Ruée sont des effets de lave) ; il ajoute 7 variations automatiques d'intensité (Feuillage, Plumage). Les instants dépendent de la version de test : à recalculer sur le vrai mix.
 
 À revoir quand le vrai mix arrive : la détection des chants se fait sur la bande `FEATURES.high` du mélange ; si des pistes séparées d'oiseaux (ou leur placement dans l'espace) sont fournies, les analyser à part et s'en servir pour les territoires.
+
+## Refonte « forêt, seconde génération » (19 déc. 2026, phases 1, 1b, 2, 2b, 3, 3b, 7, 16, 20 ; **validée par l'auteur le 19 déc. 2026**, les cris d'oiseaux (Chants) en particulier)
+### Règles validées, à suivre pour les phases suivantes
+1. **Dessiner avec les barres et les nœuds du dôme**, jamais une image peinte par-dessus (elle se réduit à des points épars).
+2. **Donner autant que possible à chaque effet global ses propres barres** (rayons, couronnes ou bord), pour que les couches se lisent séparément.
+3. **1 à 3 éléments locaux à la fois**, chacun posé sur un nœud et ses barres.
+4. **Un instrument = un geste lumineux**, toujours le même dans tout le mix.
+5. **Environ 40 % du dôme en noir.**
+6. **Utiliser les stems à fond, en croisant avec le descriptif** (19 déc. 2026) : pour chaque instrument ou son cité dans le descriptif, partir du stem qui le contient (saxophone, flûte → Vents ; synthé, orgue → Guitare / Piano / Médiums ; percussions → Batterie ; voix → Voix) ; le mix complet ne sert qu'à défaut.
+7. **Utiliser la stéréo au maximum** (19 déc. 2026) : la position d'un effet suit la direction gauche / droite mesurée dans le son (stem de préférence). Les sons placés précisément le sont par l'auteur dans l'onglet AMBISONIE : cette position l'emporte alors sur la stéréo.
+   Appliqué (19 déc. 2026) : Chants, Coassée et Volute suivent le son (`son:1`), la Volute suit le stem Vents là où il joue (`vents:1`). Les oiseaux de paradis (piste séparée, 0:00 à 3:13) sont centrés dans la stéréo : pour les répartir, placer leur piste dans AMBISONIE.
+
+Constat : une image peinte sur le dôme (feuille, frise) se réduit à des points épars, car il n'y a des LEDs que sur 120 barres. Les nouveaux effets dessinent **avec les barres et les nœuds** (`svG()` dans le template : couronnes, rayons, 5 axes, touffes du bord), et dans une phase chaque effet global a ses barres à lui.
+| Effet | Type | Barres |
+|---|---|---|
+| Canopée | global : palmier vu d'en dessous, rafales de vent (remplace Feuillage) | rayons + touffes du bord |
+| Didgé, Chœur | global : didgeridoo ; voix cristallines | couronnes |
+| Volute | global : saxophone ou flûte, hauteur de note = hauteur sur le dôme | une ligne qui court |
+| Stridule, Marais | global discret : insectes ; eau noire | bord |
+| Arpège | global : synthétiseur, cascades (3b) | couronnes et zigzags |
+| Transe | global : ronde tribale (7) | zigzags |
+| Géants | global : troncs millénaires (16) | 5 axes |
+| Fontaine | global : eau (20) | rayons |
+| Chants, Éclosion, Coassée | **locaux** : oiseaux, fleurs, grenouilles | un nœud et ses barres |
+Son : `voix.js` (écrit par `tools/voix.py <mix>`, 1 min 20) suit la mélodie, le bourdon, les insectes et les chants d'oiseaux ; **à relancer si l'audio change**. Dans ces phases, les 21 events et les variations automatiques calés sur l'ancien audio ont été retirés ; sauvegarde : `clean/backups/avant-refonte-foret-20261219/`. Les autres phases gardent les anciens effets. Ne pas relancer `auto-layers.py` sans vérifier qu'il n'y remet rien.
+
+## Les 16 phases restantes (20 déc. 2026, **à juger par l'auteur**)
+Phases 3b1, 4, 4b, 4b1, 5, 6, 6b, 10, 11, 12, 13, 14, 15, 17, 18, 19 dessinées selon l'ensemble de règles (`docs/moteur-effets.md`, « Dessiner avec les barres »). Onze effets nouveaux, détail dans le descriptif : Saccade, Infra, Ouh, Claves, Sève, Peaux, Vertige, Bricole, Infini, Orgue, Clarines. Feuillage, Plumage, Ramage, Lucioles et Grenouilles (ancienne génération) ne servent plus dans aucune phase.
+- **Fil de la nuit tribale** : la ronde (Transe) se resserre de la phase 6 à la phase 11 et change de couleurs à chaque morceau (violet glacé, puis magenta et or, puis vert et jaune) ; la phase 12 passe à l'hypnose (Vertige).
+- Les 11 events et 7 variations automatiques qui restaient étaient calés sur l'ancien audio : retirés. Sauvegarde : `clean/backups/avant-barres-20261220/`.
+- Les phases déjà validées n'ont pas été touchées.
 
 ### Notes de collaborateurs
 (à ajouter sous un titre `### Notes de <utilisateur>`)

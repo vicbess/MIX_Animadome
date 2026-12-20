@@ -2,35 +2,96 @@
  "format": 1,
  "mix": "sylvasonic",
  "user": "vicbess",
- "publishedAt": "2026-11-23T00:38:37.506Z",
- "toolVersion": "2.6.0",
+ "publishedAt": "2026-12-20T00:19:18.245Z",
+ "toolVersion": "2.9.0",
  "audio": "audio.mp3",
- "duration": 1397,
+ "duration": 2711,
  "phases": [
   {
    "id": "p00000",
    "num": "1",
-   "version": 2,
-   "hash": "2b2g6te2ura",
+   "version": 3,
+   "hash": "ueelbjcc9t",
    "start": 0,
-   "end": 210,
+   "end": 91,
    "title": "Aube dans la canopée",
-   "descriptif": "[00:00 => 03:30] Aube dans la canopée\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLe jour se lève sous la canopée : feuillage sombre, un puits de lumière au sommet, les premiers oiseaux s'éveillent.\n**▸ Feuillage**\n**• Des feuilles séparées, réparties sur tout le dôme, qui se balancent dans le vent (plus fort sur les rafales d'aigus) ; le noir est l'espace entre les feuilles ; trouée de ciel turquoise pâle au sommet.**\n**▸ Plumage**\n**• Trois territoires d'oiseaux (groupe « aube » : turquoise, émeraude, magenta) à peine éveillés, qui s'allument quand leurs oiseaux chantent.**\n**▸ Ramage**\n**• Chaque chant de la bande des oiseaux (aigus) allume une courte trille de perles dans le territoire de son espèce.**\n_Son : à noter (ambiance zen, premiers chants, instruments)._",
+   "descriptif": "[00:00 => 01:31] Aube dans la canopée\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLe jour se lève sous la canopée : feuillage sombre, un puits de lumière au sommet, les premiers oiseaux s'éveillent.\n**Les oiseaux émettent des bruits épars, comme si la forêt se réveillait. Il y a n petit fond d'insectes aigu, permanent.**\n**Dans cette phase il n'y a aucune musique, seulement des chants d'oiseaux**\n**▸ Canopée**\n**• Le palmier s'éveille : la lumière gagne ses feuilles une à une, d'un côté du dôme à l'autre, en 1 min 25 ; brise légère, trouée de ciel turquoise au sommet.**\n**▸ Stridule**\n**• Le petit fond d'insectes permanent : un frémissement discret au bord du dôme.**\n**▸ Chants**\n**• Deux oiseaux visibles au plus, chacun sur son perchoir (turquoise, émeraude, magenta).**\n_Son : à noter (ambiance zen, premiers chants, instruments)._",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
-      "level": 0.8
+      "n": "Canopée",
+      "look": "aube",
+      "level": 1.1,
+      "wind": 0.45,
+      "rise": [
+       0,
+       85,
+       2.6
+      ],
+      "sky": 0.6,
+      "herb": 0.55
      },
      {
-      "n": "Plumage",
-      "set": "aube",
-      "floor": 0.15
+      "n": "Stridule",
+      "level": 0.45
      },
      {
-      "n": "Ramage",
+      "n": "Chants",
+      "son": 1,
       "set": "aube",
-      "size": 0.9
+      "poly": 2,
+      "minS": 0.12,
+      "level": 1.1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00091",
+   "num": "1b",
+   "version": 1,
+   "hash": "18jc9mz9hkc",
+   "start": 91,
+   "end": 210,
+   "title": "Matinée dans la forêt",
+   "descriptif": "[01:31 => 03:30] {1b} Matinée dans la forêt\n**La forêt est maintenant éveillée et entame sa matinée. Les oiseaux sont un peu plus nombreux. Le feuillage s'anime doucement. Les instruments se joignent progressivement à l'ambiance sonore : d'abord un fond diffus légèrement vibrant, accompagné de percussions très lentes (bongos, cajons, djembés). Puis le saxophone se joint à la musique à 1mn56, il fait des envolées lentes et progressives.**\n**Clairière au petit jour**\n**▸ Canopée**\n**• Plein jour, vent plus vif ; les percussions lentes secouent un peu les feuilles.**\n**▸ Volute**\n**• Le saxophone, à partir de 1:56 : deux lignes d'or qui montent quand la note monte.**\n**▸ Éclosion**\n**• Une fleur magenta s'ouvre de temps en temps, plus vive sur les envolées du saxophone.**\n**▸ Chants**\n**• Deux oiseaux au plus (groupe « clairière » : indigo, émeraude, or).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "jour",
+      "level": 0.95,
+      "wind": 0.8,
+      "hit": 0.25,
+      "herb": 0.5
+     },
+     {
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 2,
+      "win": [
+       [
+        113,
+        210,
+        4
+       ]
+      ]
+     },
+     {
+      "n": "Éclosion",
+      "every": 6,
+      "life": 11,
+      "mel": 1,
+      "level": 0.9
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "clairiere",
+      "poly": 2,
+      "minS": 0.3
      }
     ]
    },
@@ -39,27 +100,88 @@
   {
    "id": "p00210",
    "num": "2",
-   "version": 1,
-   "hash": "1ku6okqzmzl",
+   "version": 2,
+   "hash": "rgrrpzr6ne",
    "start": 210,
-   "end": 390,
-   "title": "Les oiseaux seuls",
-   "descriptif": "[03:30 => 06:30] Les oiseaux seuls\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nPlus rien que les oiseaux : tout le dôme devient une volière, chaque espèce à sa place.\n**▸ Plumage**\n**• Dix territoires (groupe « tous ») : chaque couleur reste dans son secteur.**\n**▸ Ramage**\n**• Trilles de perles sur chaque chant, plus grandes ; un halo qui retombe lentement.**\n**▸ Lianes**\n**• Quelques lianes poussent du bord vers le sommet et fleurissent au bout.**\n_Son : à noter (espèces entendues, placement dans l'espace, densité des chants)._",
+   "end": 305,
+   "title": "Matinée avancée dans la forêt",
+   "descriptif": "[03:30 => 05:05] Matinée avancée dans la forêt\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nPlus rien que les oiseaux : tout le dôme devient une volière, chaque espèce à sa place.\n**Pareil que la phase précédente sauf que tous les instruments sont bien installés, ils prennent le pas sur les oiseaux (on les entend plus que les sons de la forêt). Le didgeridoo arrive lentement, pour devenir de plus en plus présent (il est très présent à partir de 4mn01). Le saxophone fait des envolées parfois un peu plus rapides. A partir de 4mn 30 le saxophone répète la même phase, de plus en plus espacée, avec un son qui se fade.**\n**▸ Canopée**\n**• En retrait, plus secouée par les percussions.**\n**▸ Didgé**\n**• Arrive en fondu dès 3:38 et prend toute sa force vers 4:01 : vagues de terre cuite sur les couronnes.**\n**▸ Volute**\n**• Le saxophone au premier plan, plus rapide ; s'efface avec lui à partir de 4:30.**\n**▸ Chants**\n**• Un seul oiseau à la fois, seulement les chants forts.**\n_Son : à noter (espèces entendues, placement dans l'espace, densité des chants)._",
    "fx": {
     "fx": [
      {
-      "n": "Plumage",
-      "set": "tous",
-      "floor": 0.35
+      "n": "Canopée",
+      "look": "jour",
+      "level": 0.6,
+      "wind": 1,
+      "hit": 0.5,
+      "herb": 0
      },
      {
-      "n": "Ramage",
-      "set": "tous",
-      "size": 1.1
+      "n": "Didgé",
+      "win": [
+       [
+        218,
+        305,
+        14
+       ]
+      ],
+      "level": 0.85
      },
      {
-      "n": "Lianes",
-      "count": 8,
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 2,
+      "speed": 0.8
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "clairiere",
+      "poly": 1,
+      "minS": 0.5,
+      "level": 0.8
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00305",
+   "num": "2b",
+   "version": 1,
+   "hash": "quw6qiii4b",
+   "start": 305,
+   "end": 390,
+   "title": "Accalmie dans la forêt profonde",
+   "descriptif": "[05:05 => 06:30] {2b} Accalmie dans la forêt profonde\n**Il n'y a plus de percussions. Même chose que la phase 1b saus qu'on entend uniquement des cordes dans le fond, les insectes sont plus présents que le cri des oiseaux, et le didgeridoo est très présent aussi. La flute feutrée et le digeridoo donnent l'impression d'une forêt plus ancienne, plus profonde et plus dense**\n**▸ Canopée**\n**• Version « forêt dense » : vert profond, presque sans vent.**\n**▸ Didgé**\n**• Très présent, sur les couronnes intérieures.**\n**▸ Stridule**\n**• Les insectes passent devant les oiseaux.**\n**▸ Volute**\n**• La flûte feutrée : une seule ligne pâle, lente.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "dense",
+      "level": 1.15,
+      "wind": 0.45,
+      "herb": 0
+     },
+     {
+      "n": "Didgé",
+      "level": 0.8,
+      "from": 3
+     },
+     {
+      "n": "Stridule",
+      "level": 1.1
+     },
+     {
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 1,
+      "col": "#D6F5DC",
+      "col2": "#2A9D8F",
+      "mem": 5,
+      "speed": 0.5,
       "level": 0.8
      }
     ]
@@ -69,28 +191,162 @@
   {
    "id": "p00390",
    "num": "3",
-   "version": 1,
-   "hash": "1n1v6esrh2l",
+   "version": 2,
+   "hash": "12ji1ksdyji",
    "start": 390,
-   "end": 600,
-   "title": "Expérimental : électro puis trap",
-   "descriptif": "[06:30 => 10:00] Expérimental : électro puis trap\n⏱ Timing : début __:__ → fin __:__ · électro : __:__ → __:__ · trap : __:__ → __:__ · repères : ____________________\nChœur solaire : les grands perroquets prennent la place, sur des basses lourdes.\n**▸ Plumage**\n**• Groupe « solaire » (écarlate, orange feu, jaune) : territoires éveillés par les chants.**\n**▸ Ramage**\n**• Chants en trilles, avec une force minimale pour ne garder que les cris marqués.**\n**▸ Feuillage**\n**• Feuillage très bas en fond.**\n**▸ CriAra (event)**\n**• Posé sur les cris les plus marqués : éclat net sur l'attaque, répété deux ou trois fois.**\n_Son : à noter (entrée de l'électro, bascule en trap, grosses basses, oiseaux)._\n  - [06:30 => 08:00] Électro.\n  - [08:00 => 10:00] Trap, grosses basses et oiseaux.",
+   "end": 504,
+   "title": "Comme la phase 2b",
+   "descriptif": "[06:30 => 08:24] Comme la phase 2b\n⏱ Timing : début __:__ → fin __:__ · électro : __:__ → __:__ · trap : __:__ → __:__ · repères : ____________________\nChœur solaire : les grands perroquets prennent la place, sur des basses lourdes.\n**Comme la phase 2B, on est dans le fond de la forêt, les flûtes se multiplient. A partir de 8:10, les oiseaux reprennent le pas et les instruments laissent progressivement place à du synthétiseur annonçant la phase suivante.**\n**▸ Canopée**\n**• Version « forêt dense ».**\n**▸ Didgé**\n**• Se retire vers 8:10.**\n**▸ Volute**\n**• Les flûtes se multiplient : deux lignes pâles.**\n**▸ Chants**\n**• Les oiseaux reviennent à partir de 8:06 (groupe « solaire »).**\n**▸ Arpège**\n**• Les premières notes de synthétiseur, en annonce, à partir de 8:10.**\n_Son : à noter (entrée de l'électro, bascule en trap, grosses basses, oiseaux)._\n  - [06:30 => 08:00] Électro.\n  - [08:00 => 10:00] Trap, grosses basses et oiseaux.",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
-      "level": 0.35
+      "n": "Canopée",
+      "look": "dense",
+      "level": 1.1,
+      "wind": 0.55,
+      "herb": 0
      },
      {
-      "n": "Plumage",
-      "set": "solaire",
-      "floor": 0.12
+      "n": "Didgé",
+      "level": 0.7,
+      "win": [
+       [
+        390,
+        496,
+        10
+       ]
+      ]
      },
      {
-      "n": "Ramage",
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 2,
+      "col": "#D6F5DC",
+      "col2": "#2A9D8F",
+      "mem": 4,
+      "speed": 0.55,
+      "level": 0.85,
+      "win": [
+       [
+        390,
+        498,
+        8
+       ]
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
       "set": "solaire",
-      "size": 1.2,
-      "minS": 0.45
+      "poly": 3,
+      "minS": 0.1,
+      "win": [
+       [
+        486,
+        504,
+        5
+       ]
+      ]
+     },
+     {
+      "n": "Arpège",
+      "level": 0.5,
+      "win": [
+       [
+        490,
+        504,
+        8
+       ]
+      ]
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00504",
+   "num": "3b",
+   "version": 1,
+   "hash": "76b0rz7my0",
+   "start": 504,
+   "end": 581,
+   "title": "Oiseaux-synthés",
+   "descriptif": "[08:24 => 09:41] {3b} Oiseaux-synthés\n**Des chants d'oiseaux se mêlent à des notes de synthétiseur. A partir de 9:26, le synthétiseur part en cascades de notes descendantes successives.**\n**▸ Canopée**\n**• La forêt s'efface peu à peu devant la machine.**\n**▸ Arpège**\n**• Une note = un pan de couronne allumé ; à partir de 9:26, les cascades descendent du sommet au bord.**\n**▸ Chants**\n**• Trois oiseaux au plus (écarlate, orange, jaune) contre le bleu froid du synthétiseur.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "dense",
+      "level": 0.85,
+      "wind": 0.4,
+      "herb": 0.5,
+      "fade": [
+       510,
+       566,
+       0.3
+      ]
+     },
+     {
+      "n": "Arpège",
+      "casc": [
+       566,
+       581
+      ],
+      "level": 1.1
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "solaire",
+      "poly": 3,
+      "minS": 0.08,
+      "gap": 0.45
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00581",
+   "num": "3b1",
+   "version": 1,
+   "hash": "dm3egmi4zv",
+   "start": 581,
+   "end": 600,
+   "title": "Caisse claire et synthé et voix",
+   "descriptif": "[09:41 => 10:00] {3b1} Caisse claire et synthé et voix\n**Pareil que la phase précédente. Vers 9:40, les percussions entrent en scène (caisse claire tres saccadée). Une voix arrive par-dessus, annonçant la \"bird machine\"**\n**▸ Saccade**\n**• La caisse claire saccadée : chaque frappe claque sur un pan de zigzag, qui saute d'un côté à l'autre du dôme.**\n**▸ Nimbe**\n**• La voix qui annonce la « bird machine » allume une étoile or et orange au sommet.**\n**▸ Arpège**\n**• Le synthétiseur de la phase précédente continue, couronne par couronne.**\n**▸ Canopée**\n**• Le feuillage passe en retrait.**\n**▸ Chants**\n**• Deux oiseaux au plus (écarlate, orange, jaune).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "dense",
+      "level": 0.4,
+      "wind": 0.5,
+      "herb": 0.4
+     },
+     {
+      "n": "Arpège",
+      "level": 0.9
+     },
+     {
+      "n": "Saccade",
+      "level": 1.1,
+      "gap": 0.1
+     },
+     {
+      "n": "Nimbe",
+      "col": "#FFD60A",
+      "col2": "#FF5400",
+      "level": 1
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "solaire",
+      "poly": 2,
+      "minS": 0.2,
+      "gap": 0.6
      }
     ]
    },
@@ -99,28 +355,165 @@
   {
    "id": "p00600",
    "num": "4",
-   "version": 1,
-   "hash": "xnewmaf95r",
+   "version": 2,
+   "hash": "l4irnnmt7w",
    "start": 600,
-   "end": 870,
-   "title": "Techno tribale I : la forêt de nuit",
-   "descriptif": "[10:00 => 14:30] Techno tribale I : la forêt de nuit\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa nuit tombe sur la forêt : feuillage bleu-vert sombre, lucioles, oiseaux nocturnes.\n**▸ Feuillage**\n**• Version nuit : bleu-vert, plus sombre.**\n**▸ Lucioles**\n**• Insectes lumineux qui errent et clignotent, plus nombreux quand les aigus sont denses.**\n**▸ Ramage**\n**• Groupe « nuit » (violet, bleu glacier, blanc lunaire) : chants rares et ponctuels.**\n_Son : à noter (percussions, oiseaux étranges, insectes)._",
+   "end": 761,
+   "title": "TRAP-music tribale avec bruits d'oiseaux :",
+   "descriptif": "[10:00 => 12:41] TRAP-music tribale avec bruits d'oiseaux :\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa nuit tombe sur la forêt : feuillage bleu-vert sombre, lucioles, oiseaux nocturnes.\n**Il y a beaucoup de basses, de coeurs rapides criant \"ouh\", et le chant des oiseaux est ici utilisé à 100% comme intrument rythmique.**\n**▸ Infra**\n**• Les grosses basses font gonfler le sol : une nappe indigo monte du bord et sa crête violette tremble ; sans basse, elle se retire.**\n**▸ Ouh**\n**• Chaque « ouh » du chœur ouvre deux bouches rondes sur le dôme, en O.**\n**▸ Chants**\n**• Les oiseaux servent d'instrument rythmique : trois au plus, chant haché (violet, bleu glacier, blanc lunaire).**\n**▸ Saccade**\n**• Les caisses claires marquées claquent près du sommet, en bleu glacier.**\n**▸ Canopée**\n**• Feuillage de nuit bleu-vert, en fond.**\n_Son : à noter (percussions, oiseaux étranges, insectes)._",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
-      "night": 1,
-      "level": 0.7
+      "n": "Canopée",
+      "look": "nuit",
+      "level": 0.6,
+      "wind": 0.5,
+      "herb": 0
      },
      {
-      "n": "Lucioles",
-      "count": 36
+      "n": "Infra",
+      "level": 1.2
      },
      {
-      "n": "Ramage",
+      "n": "Ouh",
+      "level": 1.1,
+      "copies": 2
+     },
+     {
+      "n": "Saccade",
+      "level": 0.55,
+      "gap": 0.28,
+      "minS": 3,
+      "lv": [
+       2
+      ],
+      "col": "#CAF0F8",
+      "col2": "#4CC9F0"
+     },
+     {
+      "n": "Chants",
+      "son": 1,
       "set": "nuit",
-      "minS": 0.5,
-      "rate": 0.7
+      "poly": 3,
+      "minS": 0.15,
+      "gap": 0.3,
+      "strange": 0.5
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00761",
+   "num": "4b",
+   "version": 1,
+   "hash": "10in2mpc20l",
+   "start": 761,
+   "end": 785,
+   "title": "Transition vers la volière des tourterelles",
+   "descriptif": "[12:41 => 13:05] {4b} Transition vers la volière des tourterelles\n**Une transition avec flute et voix de femme qui dit \"Tourterelle\" annonçant la phase suivante**\n**▸ Volute**\n**• La flûte trace une seule ligne pâle, aux reflets rosés.**\n**▸ Nimbe**\n**• La voix de femme allume une étoile rose tourterelle au sommet.**\n**▸ Canopée**\n**• Feuillage de nuit, presque immobile.**\n**▸ Chants**\n**• Une première tourterelle, seule (rose, beige).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "nuit",
+      "level": 0.85,
+      "wind": 0.35,
+      "herb": 0.4
+     },
+     {
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 1,
+      "speed": 0.6,
+      "mem": 5,
+      "col": "#FFF1E6",
+      "col2": "#B76E79",
+      "level": 1.4
+     },
+     {
+      "n": "Nimbe",
+      "col": "#FFD9E0",
+      "col2": "#B76E79",
+      "level": 1.1
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#E8C4B8",
+       "#B76E79"
+      ],
+      "poly": 1,
+      "minS": 0.15
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p00785",
+   "num": "4b1",
+   "version": 1,
+   "hash": "egqyahdqyu",
+   "start": 785,
+   "end": 870,
+   "title": "Tourterelle",
+   "descriptif": "[13:05 => 14:30] {4b1} Tourterelle\n**Musique très rythmique avec des petits claves qui ont de l'écho, des chants d'oiseaux, des symbales claires dans les phases plus calmes, une voix qui dit \"tourterelle\", et surtout des chants de tourterelles calés en rythme (le chant de la tourterelle et du rossignol est utilisé comme un instrument ici).**\n**▸ Claves**\n**• Chaque claves allume une barre, puis son écho saute de barre en barre, du côté d'où vient le son.**\n**▸ Chants**\n**• Les tourterelles, deux au plus, calées sur le rythme (rose, beige, blanc lunaire).**\n**▸ Nimbe**\n**• La voix qui dit « tourterelle » rallume l'étoile du sommet.**\n**▸ Peaux**\n**• Chaque temps frappe une peau de tambour dorée.**\n**▸ Stridule**\n**• Les cymbales claires font scintiller le bord, en doré.**\n**▸ Canopée**\n**• Feuillage doré, secoué par les percussions.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "dore",
+      "level": 0.6,
+      "wind": 0.5,
+      "herb": 0,
+      "hit": 0.4
+     },
+     {
+      "n": "Stridule",
+      "level": 0.7,
+      "col": "#FFE08A"
+     },
+     {
+      "n": "Claves",
+      "level": 1.5,
+      "gap": 0.5,
+      "poly": 4,
+      "echo": 0.25,
+      "son": "drums"
+     },
+     {
+      "n": "Peaux",
+      "level": 1.3,
+      "gap": 0.5,
+      "poly": 2,
+      "lv": [
+       3
+      ],
+      "set": [
+       "#FFB703",
+       "#B5651D"
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "col": "#FFD9E0",
+      "col2": "#B76E79",
+      "level": 1
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#E8C4B8",
+       "#B76E79",
+       "#CAF0F8"
+      ],
+      "poly": 2,
+      "minS": 0.2,
+      "level": 1.1
      }
     ]
    },
@@ -129,32 +522,72 @@
   {
    "id": "p00870",
    "num": "5",
-   "version": 1,
-   "hash": "ra7phdn7kl",
+   "version": 2,
+   "hash": "1x96lnp90sq",
    "start": 870,
    "end": 1110,
-   "title": "Techno tribale II : les grenouilles",
-   "descriptif": "[14:30 => 18:30] Techno tribale II : les grenouilles\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLes grenouilles se répondent au ras du sol, sous les percussions.\n**▸ Feuillage**\n**• Version nuit.**\n**▸ Grenouilles**\n**• Grenouilles posées près du bord : chaque coassement (bas-médiums) gonfle le sac vocal de l'une d'elles.**\n**▸ Lucioles**\n**• Moins nombreuses.**\n**▸ Ramage**\n**• Groupe « nuit ».**\n_Son : à noter (grenouilles, percussions, morceau suivant)._",
+   "title": "Techno expérimentale : le bois et les arbres sont vivants",
+   "descriptif": "[14:30 => 18:30] Techno expérimentale : le bois et les arbres sont vivants\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLes grenouilles se répondent au ras du sol, sous les percussions.\n**Bruits de grincements de bois, petits bruits de percussions bois distantes, augmentant en intensité et rapidité avec le temps. Le beat arrive à 15:18, puis du synthé imitant des cordes, rapide, arrive par-dessus le beat à partir de 16:00 avant de monter en puissance très progressivement.**\n**▸ Sève**\n**• Les arbres sont vivants : cinq troncs d'écorce se tordent et tremblent quand le bois grince ; dès que le beat arrive (15:18), la sève vert clair monte des racines à la cime, et les branches s'allongent jusqu'à la fin de la phase.**\n**▸ Claves**\n**• Les petites percussions de bois, rares au début, de plus en plus serrées.**\n**▸ Arpège**\n**• Le synthé qui imite des cordes arrive vers 16:00 et monte en puissance, or et terre cuite.**\n**▸ Coassée**\n**• Cinq grenouilles au ras du sol.**\n**▸ Stridule**\n**• Frémissement d'insectes au bord, discret.**\n_Son : à noter (grenouilles, percussions, morceau suivant)._",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
-      "night": 1,
-      "level": 0.6
+      "n": "Sève",
+      "level": 1.75,
+      "col": "#B5561A",
+      "beat": [
+       914,
+       0.12,
+       920,
+       1
+      ],
+      "grow": [
+       870,
+       0.45,
+       1105,
+       1
+      ]
      },
      {
-      "n": "Grenouilles",
-      "count": 6
+      "n": "Stridule",
+      "level": 0.6,
+      "col": "#8FBF6A"
      },
      {
-      "n": "Lucioles",
-      "count": 20
+      "n": "Claves",
+      "level": 1.5,
+      "poly": 4,
+      "gap": [
+       870,
+       0.9,
+       1105,
+       0.25
+      ],
+      "echo": 0.22,
+      "lv": [
+       3,
+       4
+      ],
+      "son": "drums"
      },
      {
-      "n": "Ramage",
-      "set": "nuit",
-      "minS": 0.55,
-      "rate": 0.6
+      "n": "Coassée",
+      "son": 1,
+      "count": 5,
+      "minS": 0.5,
+      "level": 0.8
+     },
+     {
+      "n": "Arpège",
+      "level": 1.2,
+      "col": "#FFE08A",
+      "col2": "#C1440E",
+      "win": [
+       [
+        955,
+        1190,
+        80
+       ]
+      ]
      }
     ]
    },
@@ -163,28 +596,116 @@
   {
    "id": "p01110",
    "num": "6",
-   "version": 1,
-   "hash": "1rrt82wulfx",
+   "version": 2,
+   "hash": "kt7l2tdkn5",
    "start": 1110,
-   "end": 1290,
-   "title": "Techno tribale III",
-   "descriptif": "[18:30 => 21:30] Techno tribale III\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nÀ décrire.\n**▸ Feuillage**\n**• Version nuit.**\n**▸ Grenouilles**\n**▸ Ramage**\n**• Groupe « nuit ».**\n_Son : à noter._",
+   "end": 1231,
+   "title": "Techno tribale I",
+   "descriptif": "[18:30 => 20:31] Techno tribale I\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nÀ décrire.\n**La nuit tombe sur la forêt, laissant place au ballet endiablé des animaux nocturnes et de leurs chants. Beaucoup de percus, insectes dans le fond, bruitages d'oiseaux étranges.**\n**▸ Transe**\n**• La ronde tribale démarre, encore large : chevrons violet, bleu glacier et blanc lunaire.**\n**▸ Peaux**\n**• Un gros tambour par mesure frappe une peau sur un nœud du dôme.**\n**▸ Stridule**\n**• Les insectes, dans le fond, au bord.**\n**▸ Chants**\n**• Un oiseau étrange à la fois, au chant haché.**\n_Son : à noter._",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
-      "night": 1,
-      "level": 0.6
-     },
-     {
-      "n": "Grenouilles",
-      "count": 7,
-      "minS": 0.5
-     },
-     {
-      "n": "Ramage",
+      "n": "Transe",
       "set": "nuit",
-      "minS": 0.5
+      "t0v": 1105,
+      "t1v": 1420,
+      "level": 0.95
+     },
+     {
+      "n": "Stridule",
+      "level": 0.9
+     },
+     {
+      "n": "Peaux",
+      "level": 0.9,
+      "gap": 1.72,
+      "poly": 2,
+      "minS": 3,
+      "set": [
+       "#B14CFF",
+       "#4CC9F0",
+       "#CAF0F8"
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "nuit",
+      "poly": 1,
+      "minS": 0.1,
+      "gap": 0.8,
+      "strange": 1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01231",
+   "num": "6b",
+   "version": 1,
+   "hash": "qbvr8qngdj",
+   "start": 1231,
+   "end": 1290,
+   "title": "Partie calme de la phase 6",
+   "descriptif": "[20:31 => 21:30] {6b} Partie calme de la phase 6\n**Ici on a une partie calme, ou on entend plus les bruits d'animaux (et surtout d'insectes stridents) en fond, et le beat revient à partir de  20mn58 puis les percus à partir de 21:11**\n**▸ Stridule**\n**• Les insectes stridents passent devant : le bord vibre.**\n**▸ Canopée**\n**• Feuillage de nuit calme, qui s'efface au retour du beat.**\n**▸ Chants**\n**• Les oiseaux de nuit, trois au plus.**\n**▸ Transe**\n**• La ronde reprend avec le beat (20:58).**\n**▸ Peaux**\n**• Les tambours reviennent avec les percussions (21:11).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "nuit",
+      "level": 1,
+      "wind": 0.35,
+      "herb": 0,
+      "fade": [
+       1254,
+       1260,
+       0.3
+      ]
+     },
+     {
+      "n": "Stridule",
+      "level": 1.3
+     },
+     {
+      "n": "Transe",
+      "set": "nuit",
+      "t0v": 1240,
+      "t1v": 1380,
+      "level": 0.9,
+      "win": [
+       [
+        1258,
+        1300,
+        2
+       ]
+      ]
+     },
+     {
+      "n": "Peaux",
+      "level": 0.9,
+      "gap": 0.86,
+      "poly": 2,
+      "win": [
+       [
+        1271,
+        1300,
+        1
+       ]
+      ],
+      "set": [
+       "#B14CFF",
+       "#4CC9F0",
+       "#CAF0F8"
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "nuit",
+      "poly": 3,
+      "minS": 0.1,
+      "gap": 0.6
      }
     ]
    },
@@ -193,30 +714,652 @@
   {
    "id": "p01290",
    "num": "7",
-   "version": 1,
-   "hash": "1qu9uwojla2",
+   "version": 2,
+   "hash": "4gm5k83bqx",
    "start": 1290,
    "end": 1397,
-   "title": "Clairière au petit jour",
-   "descriptif": "[21:30 => 23:17] Clairière au petit jour\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa forêt se réveille dans une clairière : lianes en fleurs, feuillage vert, derniers chants.\n**▸ Feuillage**\n**• Version jour, puits de lumière au sommet.**\n**▸ Lianes**\n**• Les lianes poussent et fleurissent.**\n**▸ Plumage**\n**• Groupe « clairière » (indigo, émeraude, or).**\n**▸ Ramage**\n**• Groupe « clairière ».**\n**▸ Parade, Colibri, Envol (events)**\n**• Posés sur les chants forts et la rafale de chants du début de phase ; une dernière volée s'envole sur les derniers chants.**\n_Son : à noter (sortie des basses, derniers oiseaux, fin)._",
+   "title": "Techno tribale II",
+   "descriptif": "[21:30 => 23:17] Techno tribale II\n⏱ Timing : début __:__ → fin __:__ · repères : ____________________\nLa forêt se réveille dans une clairière : lianes en fleurs, feuillage vert, derniers chants.\n**On est dans la nuit avancée, les oiseaux deviennent bizarres mais leur danse endiablée continue. On entend le cri des grenouilles en rythme répétitif en plus du rythme de la techno tribale. Les percussions tribales deviennent envoutantes.**\n**▸ Transe**\n**• La ronde tribale se resserre au fil de la phase ; chevrons violet, bleu glacier et blanc lunaire.**\n**▸ Coassée**\n**• Cinq grenouilles au bord, qui répondent en rythme.**\n**▸ Chants**\n**• Un oiseau bizarre à la fois, au chant haché.**\n_Son : à noter (sortie des basses, derniers oiseaux, fin)._",
    "fx": {
     "fx": [
      {
-      "n": "Feuillage",
+      "n": "Transe",
+      "set": "nuit",
+      "t0v": 1290,
+      "t1v": 1380
+     },
+     {
+      "n": "Coassée",
+      "son": 1,
+      "count": 5,
+      "minS": 0.45
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#4CC9F0",
+       "#CAF0F8"
+      ],
+      "poly": 1,
+      "minS": 0.2,
+      "strange": 1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01397",
+   "num": "10",
+   "version": 1,
+   "hash": "233rxaawxtn",
+   "start": 1397,
+   "end": 1567,
+   "title": "Techno tribale III",
+   "descriptif": "[23:17 => 26:07] Techno tribale III\n**La danse folle des animaux de nuit s'accélère. Les percussions tribales deviennent plus présentes.**\n**▸ Transe**\n**• La danse s'accélère : la ronde se resserre ; violet, magenta et or.**\n**▸ Peaux**\n**• Les tambours, de plus en plus serrés au fil de la phase.**\n**▸ Chants**\n**• Un oiseau étrange à la fois (turquoise, blanc lunaire).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Transe",
+      "set": [
+       "#7209B7",
+       "#E0409F",
+       "#FFC94A"
+      ],
+      "t0v": 1330,
+      "t1v": 1540
+     },
+     {
+      "n": "Peaux",
+      "level": 1,
+      "gap": [
+       1397,
+       1.3,
+       1560,
+       0.43
+      ],
+      "poly": 3,
+      "set": [
+       "#E0409F",
+       "#FF7A1A",
+       "#B14CFF"
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#00E0C6",
+       "#CAF0F8"
+      ],
+      "poly": 1,
+      "minS": 0.2,
+      "gap": 0.5,
+      "strange": 1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01567",
+   "num": "11",
+   "version": 1,
+   "hash": "1fnv1ou4ki6",
+   "start": 1567,
+   "end": 1793,
+   "title": "Techno tribale IV",
+   "descriptif": "[26:07 => 29:53] Techno tribale IV\n**Continuité de la phase précédente, musique endiablée techno tribale, mais avec des variations différentes et cris d'animaux différents**\n**▸ Transe**\n**• La même ronde, encore plus serrée, change de peau : vert profond, émeraude et jaune.**\n**▸ Claves**\n**• Des coups de bois et leurs échos remplacent les gros tambours.**\n**▸ Coassée**\n**• Cinq grenouilles jaunes et vertes répondent au bord.**\n**▸ Chants**\n**• D'autres animaux : deux au plus (orange, rose vif).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Transe",
+      "set": [
+       "#0E7C7B",
+       "#19C37D",
+       "#FFD60A"
+      ],
+      "t0v": 1480,
+      "t1v": 1700,
+      "level": 0.95
+     },
+     {
+      "n": "Claves",
+      "level": 1,
+      "gap": 0.44,
+      "echo": 0.22,
+      "poly": 3,
+      "lv": [
+       2,
+       3
+      ],
+      "col": "#FFF6D0",
+      "col2": "#FF7A1A",
+      "son": "drums"
+     },
+     {
+      "n": "Coassée",
+      "son": 1,
+      "count": 5,
+      "minS": 0.4,
+      "set": [
+       "#FFD60A",
+       "#19C37D"
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#FF5400",
+       "#FF2E9A"
+      ],
+      "poly": 2,
+      "minS": 0.25,
+      "gap": 0.5,
+      "strange": 1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01793",
+   "num": "12",
+   "version": 1,
+   "hash": "191pd58nxj6",
+   "start": 1793,
+   "end": 1965,
+   "title": "Techno tribale V",
+   "descriptif": "[29:53 => 32:45] Techno tribale V\n**Techno plus hypnotique et répétitive, moins de percussions endiablées mais on reste dans la techno tribale, mais avec des variations différentes et cris d'animaux différents se faisant un peu plus rares.**\n**▸ Vertige**\n**• L'hypnose : une spirale à trois bras, violette et glacée, tourne sans fin autour du sommet et respire avec le kick.**\n**▸ Peaux**\n**• Un seul tambour par mesure.**\n**▸ Nimbe**\n**• La voix, en blanc et violet, au sommet.**\n**▸ Chants**\n**• Des cris rares, un animal à la fois.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Vertige",
+      "level": 1.1,
+      "speed": 0.085
+     },
+     {
+      "n": "Peaux",
+      "level": 0.8,
+      "gap": 1.72,
+      "poly": 1,
+      "minS": 3,
+      "lv": [
+       3
+      ],
+      "set": [
+       "#B14CFF",
+       "#4CC9F0"
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "col": "#FFFFFF",
+      "col2": "#B14CFF",
       "level": 0.8
      },
      {
-      "n": "Lianes",
-      "count": 12
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#FFD60A",
+       "#00E0C6"
+      ],
+      "poly": 1,
+      "minS": 0.1,
+      "gap": 2,
+      "strange": 1
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01965",
+   "num": "13",
+   "version": 1,
+   "hash": "1voq3lbc0dl",
+   "start": 1965,
+   "end": 1979,
+   "title": "Ralentissement",
+   "descriptif": "[32:45 => 32:59] Ralentissement\n**La techno tribale ralentit progressivement pour laisser place aux animaux du matin, annonçant la phase suivante.**\n**▸ Vertige**\n**• La spirale s'efface avec le rythme.**\n**▸ Canopée**\n**• L'aube gagne les feuilles une à une.**\n**▸ Chants**\n**• Les oiseaux du matin, deux au plus.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Vertige",
+      "level": 0.9,
+      "speed": 0.085,
+      "win": [
+       [
+        1955,
+        1974,
+        7
+       ]
+      ]
      },
      {
-      "n": "Plumage",
-      "set": "clairiere",
-      "floor": 0.3
+      "n": "Canopée",
+      "look": "aube",
+      "level": 1,
+      "wind": 0.4,
+      "herb": 0.5,
+      "rise": [
+       1965,
+       1980,
+       2.6
+      ]
      },
      {
-      "n": "Ramage",
-      "set": "clairiere"
+      "n": "Chants",
+      "son": 1,
+      "set": "aube",
+      "poly": 2,
+      "minS": 0.15
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p01979",
+   "num": "14",
+   "version": 1,
+   "hash": "2babd3zwlvt",
+   "start": 1979,
+   "end": 2156,
+   "title": "Electro expérimentale",
+   "descriptif": "[32:59 => 35:56] Electro expérimentale\n**Des bruits d'oiseaux, d'objets variés s'ajoutent les uns aux autres en rythme. C'est la phase la plus \"variée\" et différente du mix, puisqu'il n'y a pas tout le temps des oiseaux. Mais il y en a quand même à certains passages de la chanson, calés en rythme, assez aigus, qui pépient et parfois poussent des cris rythmés.**\n**▸ Bricole**\n**• Un orchestre d'objets : chaque bruit a sa forme (triangle, étoile, anneau, trait) et sa couleur ; elles s'ajoutent les unes aux autres, de plus en plus nombreuses.**\n**▸ Infra**\n**• La batterie gonfle un liseré turquoise au bord.**\n**▸ Chants**\n**• Des oiseaux aigus, en rythme, deux au plus.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Infra",
+      "level": 1.3,
+      "top": 1.9,
+      "ring": 0,
+      "col": "#063B4F",
+      "col2": "#00C2A8",
+      "src": "drums"
+     },
+     {
+      "n": "Bricole",
+      "level": 1.8,
+      "life": 3,
+      "poly": [
+       1979,
+       4,
+       2130,
+       10
+      ],
+      "son": "other"
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "solaire",
+      "poly": 2,
+      "minS": 0.4,
+      "gap": 0.5,
+      "strange": 0.4
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02156",
+   "num": "15",
+   "version": 1,
+   "hash": "1083wx974ac",
+   "start": 2156,
+   "end": 2183,
+   "title": "Transition",
+   "descriptif": "[35:56 => 36:23] Transition\n**Même phase que la précédente mais le saxophone vient ajouter un côté éthéré et envoûtant**\n**▸ Volute**\n**• Le saxophone entre : une ligne de vieil or, lente.**\n**▸ Bricole**\n**• Les objets s'espacent et prennent les teintes du saxophone.**\n**▸ Infra**\n**• La basse au bord, turquoise.**\n**▸ Chants**\n**• Un oiseau à la fois.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Infra",
+      "level": 1.2,
+      "top": 2,
+      "ring": 0,
+      "col": "#063B4F",
+      "col2": "#00C2A8"
+     },
+     {
+      "n": "Bricole",
+      "level": 1.3,
+      "life": 3,
+      "poly": 6,
+      "son": "other",
+      "set": [
+       "#F2B34A",
+       "#C1440E",
+       "#00C2A8",
+       "#7209B7"
+      ]
+     },
+     {
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 1,
+      "speed": 0.4,
+      "mem": 6,
+      "col": "#F2B34A",
+      "col2": "#7A3E12",
+      "level": 1.3
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": "solaire",
+      "poly": 1,
+      "minS": 0.4,
+      "gap": 0.8
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02183",
+   "num": "16",
+   "version": 1,
+   "hash": "snwp0kgbbt",
+   "start": 2183,
+   "end": 2326,
+   "title": "Entrée dans la forêt millénaire",
+   "descriptif": "[36:23 => 38:46] Entrée dans la forêt millénaire\n**On passe le seuil d'une grande forêt aux arbres millénaires. Des marais et des oiseaux inconnus. Le saxophone mystérieux et inquiétant symbolise la grandeur et l'âge avancé de cette forêt qui se dresse devant le spectateur. Le saxophone est grave, lent, il vient ajouter un côté éthéré et envoûtant**\n**▸ Géants**\n**• On passe le seuil : les cinq troncs sortent de l'ombre l'un après l'autre en 40 s ; le saxophone grave les éclaire de la racine à la cime.**\n**▸ Marais**\n**• Reflets lents sur l'eau noire, au bord du dôme.**\n**▸ Volute**\n**• Une seule ligne de vieil or, très lente.**\n**▸ Chants**\n**• Un oiseau inconnu, rare, bleu glacier ou blanc.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Géants",
+      "enter": [
+       2183,
+       2222
+      ],
+      "level": 1.1
+     },
+     {
+      "n": "Marais",
+      "level": 0.9
+     },
+     {
+      "n": "Volute",
+      "son": 1,
+      "vents": 1,
+      "copies": 1,
+      "speed": 0.34,
+      "mem": 6.5,
+      "col": "#F2B34A",
+      "col2": "#7A3E12",
+      "level": 0.8,
+      "win": [
+       [
+        2200,
+        2326,
+        8
+       ]
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#4CC9F0",
+       "#CAF0F8"
+      ],
+      "poly": 1,
+      "minS": 0.45,
+      "gap": 1.2,
+      "level": 0.8
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02326",
+   "num": "17",
+   "version": 1,
+   "hash": "10m3vto608t",
+   "start": 2326,
+   "end": 2376,
+   "title": "Phase expérimentale : oiseau répétitif",
+   "descriptif": "[38:46 => 39:36] Phase expérimentale : oiseau répétitif\n**Bruitages et sons composés pour faire de la psychoaccoustique : Illusions de progression infinie, continuité perceptive, glissando / gamme de shepard, progression frequentielle.**\n**▸ Infini**\n**• La montée sans fin : des bandes de lumière en hélice montent toujours du bord vers le sommet, sans qu'on les voie commencer ni finir.**\n**▸ Chants**\n**• L'oiseau répétitif, toujours au même endroit, blanc et or pâle.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Infini",
+      "level": 1,
+      "speed": 0.22
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#FFFFFF",
+       "#FFD9A0"
+      ],
+      "poly": 1,
+      "minS": 0.05,
+      "gap": 0.4,
+      "hold": 30
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02376",
+   "num": "18",
+   "version": 1,
+   "hash": "d8arc4e7ho",
+   "start": 2376,
+   "end": 2603,
+   "title": "Forêt mystérieuse.",
+   "descriptif": "[39:36 => 43:23] Forêt mystérieuse.\n**On commence par des bruits d'oiseaux, puis l'orgue monte jusqu'à atteindre son paroxysme à 39mn50. On est au coeur d'une forêt moins tropicale, plus européenne désormais, ou plus nordique. Les sons des oiseaux dans le fond. Une ambiance lourde, inquiétante presque tellement la forêt est épaisse. On sent le poids des montagnes environnantes, l'âge avancé de cette forêt et de ses arbres millénaires, des sources secrètes. Des clochettes au son grave se multiplient, comme des troupeaux d'animaux sacrés qui seraient là dans les entrailles de la forêt, paisibles mais étranges.**\n**▸ Orgue**\n**• Des tuyaux de lumière se dressent tout autour du dôme avec l'orgue, se rejoignent au paroxysme (39:50), puis redescendent à mi-hauteur.**\n**▸ Géants**\n**• Cinq grands arbres du Nord, vert sapin, sortent de l'ombre.**\n**▸ Clarines**\n**• Des cloches graves se balancent sur les nœuds du dôme : rares au début, puis tout un troupeau.**\n**▸ Marais**\n**• Les sources secrètes : des reflets lents au bord.**\n**▸ Chants**\n**• Un oiseau rare, pâle.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Géants",
+      "enter": [
+       2376,
+       2400
+      ],
+      "level": 1.25,
+      "col": "#0A5A4E",
+      "col2": "#2FA37A",
+      "lux": "#8FE8C4"
+     },
+     {
+      "n": "Orgue",
+      "level": 1.4,
+      "col": "#1B4E8C",
+      "col2": "#FFE2A0",
+      "free": 1,
+      "pts": [
+       [
+        2376,
+        0
+       ],
+       [
+        2380,
+        0.25
+       ],
+       [
+        2390,
+        1
+       ],
+       [
+        2402,
+        0.95
+       ],
+       [
+        2430,
+        0.55
+       ],
+       [
+        2500,
+        0.62
+       ],
+       [
+        2570,
+        0.5
+       ],
+       [
+        2600,
+        0.12
+       ]
+      ]
+     },
+     {
+      "n": "Clarines",
+      "level": 1.5,
+      "gap": [
+       2400,
+       3.2,
+       2560,
+       0.9
+      ],
+      "poly": 5,
+      "win": [
+       [
+        2399,
+        2606,
+        4
+       ]
+      ]
+     },
+     {
+      "n": "Marais",
+      "level": 0.7,
+      "col": "#0B4F6C",
+      "col2": "#8FD3E8"
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#CAF0F8",
+       "#9BE7C4"
+      ],
+      "poly": 1,
+      "minS": 0.35,
+      "gap": 1,
+      "level": 0.8
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02603",
+   "num": "19",
+   "version": 1,
+   "hash": "24uwn3cor1j",
+   "start": 2603,
+   "end": 2616,
+   "title": "Transition vers la phase suivante",
+   "descriptif": "[43:23 => 43:36] Transition vers la phase suivante\n**Les instruments s'atténuent pour laisser place a du chant d'oiseaux européens, simples.**\n**▸ Chants**\n**• Des oiseaux d'Europe, simples : orange, bleu et jaune.**\n**▸ Canopée**\n**• Le jour revient dans les feuilles.**\n**▸ Clarines**\n**• Les dernières cloches s'éteignent.**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "aube",
+      "level": 0.7,
+      "wind": 0.35,
+      "herb": 0.6,
+      "rise": [
+       2603,
+       2614,
+       2.6
+      ]
+     },
+     {
+      "n": "Clarines",
+      "level": 0.7,
+      "gap": 2,
+      "poly": 2,
+      "win": [
+       [
+        2590,
+        2609,
+        4
+       ]
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#FF8C42",
+       "#5BB9F0",
+       "#FFE066"
+      ],
+      "poly": 3,
+      "minS": 0.2,
+      "gap": 0.4
+     }
+    ]
+   },
+   "events": []
+  },
+  {
+   "id": "p02616",
+   "num": "20",
+   "version": 1,
+   "hash": "1sxild94511",
+   "start": 2616,
+   "end": 2711,
+   "title": "Fontaines et oiseaux, chants magiques",
+   "descriptif": "[43:36 => 45:11] Fontaines et oiseaux, chants magiques\n**Retour dans une forêt tropicale presque magique. Bruits d'eaux, chorales cristallines magiques, la forêt est ensoleillée et rayonne de beauté, les oiseaux au chants clairs s'entendent en arriere plan. Harmonie.**\n**▸ Canopée**\n**• Les herbes du bord, baignées de soleil.**\n**▸ Fontaine**\n**• L'eau jaillit au sommet et ruisselle jusqu'au bord.**\n**▸ Chœur**\n**• Les voix cristallines ouvrent des halos dorés sur les couronnes.**\n**▸ Chants**\n**• Deux oiseaux clairs au plus, en arrière-plan (or, rose).**",
+   "fx": {
+    "fx": [
+     {
+      "n": "Canopée",
+      "look": "dore",
+      "level": 1,
+      "wind": 0.5,
+      "rise": [
+       2612,
+       2630,
+       2.6
+      ],
+      "palm": 0,
+      "herb": 1
+     },
+     {
+      "n": "Fontaine",
+      "win": [
+       [
+        2622,
+        2711,
+        6
+       ]
+      ]
+     },
+     {
+      "n": "Chœur",
+      "level": 0.9,
+      "win": [
+       [
+        2622,
+        2711,
+        5
+       ]
+      ]
+     },
+     {
+      "n": "Chants",
+      "son": 1,
+      "set": [
+       "#FFB703",
+       "#FF7BAC"
+      ],
+      "poly": 2,
+      "minS": 0.3
      }
     ]
    },
