@@ -9,7 +9,7 @@ Les **mix** de l'outil [ANIMADÔME](https://github.com/vicbess/ANIMADOME) : pour
 | Mix | Durée | État |
 |---|---|---|
 | `pyrobeats/` | 49:37 | scénario complet : 35 phases, 113 events |
-| `sylvasonic/` | 45:10 | 25 phases animées, 18 events (leurs effets demandent une version de l'outil **postérieure à la 2.9.1**) |
+| `sylvasonic/` | 45:10 | 25 phases animées, 18 events (leurs effets demandent l'outil en version **2.9.2** ou plus récente) |
 
 Le bouton « publish phases » n'envoie que `<mix>/publish/` et `CONTEXT.md` : c'est là qu'est la version la plus récente des phases. Les autres fichiers d'un mix (descriptif, réglages, analyse du son) sont envoyés à part ; dernier envoi : 2026-12-20.
 
