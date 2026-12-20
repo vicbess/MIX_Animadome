@@ -157,5 +157,12 @@ Un mix de 49:37 qui raconte une éruption volcanique : terre aride, braises qui 
 - Pas d'animations « globales » sans raison musicale.
 - Le mix Sylvasonic est en attente : ne rien y modifier sans demande.
 
+## Phases dessinées avec les barres (décembre 2026)
+- **16, 21 et 31 validées par l'auteur et en place** (20 déc.). 16 et 21 : tous les effets d'origine gardés, gestes locaux par-dessus. 31 : redessinée (Océane, Chenaux, Embruns, Filantes) ; l'auteur tenait surtout à la **progression lente des canaux de lave**. Sauvegarde : `clean/backups/avant-barres-16-21-31-20261220/`.
+- **5, 6, 7, 13, 15, 17 à 20, 22 à 25, 28, 30, 32, 33 et 34 validées par l'auteur et en place** (20 déc.). Sauvegarde : `clean/backups/avant-barres-18-phases-20261220/`.
+- **Phase 14 validée et en place** (20 déc.), après un retour de l'auteur : « lave rouge un peu trop présente ». Canaux rouges rares, éteints en 2,5 s, coulées orange au premier plan. Règle : dans une phase rapide, régler `fall` de Chenaux (12 s par défaut), sinon les canaux rouges s'accumulent. Sauvegarde : `clean/backups/avant-barres-14-20261220/`.
+- Non touchées volontairement : 1 à 4, 8 à 12, 26, 27, 29.
+- `lag: .047` dans les nouveaux effets : retard connu du MP3 ; à enlever s'il est recalé.
+
 ## Notes de collaborateurs
 Chaque collaborateur ajoute ses propres notes durables sous un titre `### Notes de <utilisateur>` pour éviter les conflits d'édition ; la partie ci-dessus est tenue par le propriétaire du mix.

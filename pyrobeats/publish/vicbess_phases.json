@@ -2,10 +2,10 @@
  "format": 1,
  "mix": "pyrobeats",
  "user": "vicbess",
- "publishedAt": "2026-11-25T18:40:08.426Z",
- "toolVersion": "2.6.0",
+ "publishedAt": "2026-12-20T00:19:40.563Z",
+ "toolVersion": "2.9.0",
  "audio": "audio/pyrobeats_128k.mp3",
- "duration": 2977,
+ "duration": 2978,
  "phases": [
   {
    "id": "p00000",
@@ -1208,12 +1208,12 @@
   {
    "id": "p00339",
    "num": "5",
-   "version": 3,
-   "hash": "1axwddj8q38",
+   "version": 4,
+   "hash": "13i4sgwzbm9",
    "start": 339,
    "end": 432,
    "title": "Remontée rapide : la lave envahit conduits et bassins",
-   "descriptif": "[05:39 => 07:12] Remontée rapide : la lave envahit conduits et bassins\nLa lave remonte bien plus rapidement. Elle envahit les conduits souterrains, les tunnels, les bassins du volcan.\n**Tous les tunnels s'embrasent ensemble, pulsations orange vif calées sur les graves ; la lave remonte du bas vers le haut du dôme (du bord vers le centre), plus vite qu'avant.**\n**• Rythme (recalé sur l'analyse du son) : les pulsations suivent plus nettement la batterie (kicks), avec un léger battement général sur les gros kicks.**\n**▸ Bassins**\n**• Relais de Bouillon (phase 4) : la nappe de lave arrivée près du sommet à 5:45 se retire dans des bassins pendant le passage sans basse (5:45 → 5:53). Les bassins, répartis uniformément sur tout le dôme et posés sur des flocons (les barres qui se croisent en étoile), dont la lave remplit les branches : un au flocon central du sommet, quatre à mi-hauteur, cinq sur les flocons les plus proches du bord et cinq sur les demi-flocons du cercle extérieur, entre ces derniers, s'ouvrent l'un après l'autre (de 2 à 10 jusqu'à 6:37 environ), se remplissent au fil de la phase, bondissent sur les grands roulements de kicks et se vident à la fin (7:03 → 7:12) dans les tunnels de la phase 6.**\n**• Chaque bassin est relié au bord par deux conduits. Chaque kick lance une poussée de lave du bord vers les bassins (de plus en plus rapide au fil de la phase ; tous les conduits sur les gros kicks et les coups forts, la moitié sur les petits) et fait luire le cœur des bassins en jaune. La basse fait respirer les bassins et le fond des conduits (à partir de 5:53) ; chaque caisse claire fait courir une ride jaune sur un bassin ; les aigus font scintiller leur bord ; la voix (6:10 → 6:15) les cerne d'un halo violet. Léger creux de lumière entre deux kicks rapprochés (réglage `dip`).**\n**▸ Débord**\n**• Sur dix coups forts (5:58 → 7:00,9), un bassin déborde pile sur le coup : éclat jaune-blanc qui s'ouvre en anneau, puis langues de lave qui dévalent ses conduits jusqu'au bord ; les débords font le tour du dôme et grandissent au fil de la phase.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : les graves reviennent fort, les aigus et la densité rythmique remontent._",
+   "descriptif": "[05:39 => 07:12] Remontée rapide : la lave envahit conduits et bassins\nLa lave remonte bien plus rapidement. Elle envahit les conduits souterrains, les tunnels, les bassins du volcan.\n**Tous les tunnels s'embrasent ensemble, pulsations orange vif calées sur les graves ; la lave remonte du bas vers le haut du dôme (du bord vers le centre), plus vite qu'avant.**\n**• Rythme (recalé sur l'analyse du son) : les pulsations suivent plus nettement la batterie (kicks), avec un léger battement général sur les gros kicks.**\n**▸ Bassins**\n**• Relais de Bouillon (phase 4) : la nappe de lave arrivée près du sommet à 5:45 se retire dans des bassins pendant le passage sans basse (5:45 → 5:53). Les bassins, répartis uniformément sur tout le dôme et posés sur des flocons (les barres qui se croisent en étoile), dont la lave remplit les branches : un au flocon central du sommet, quatre à mi-hauteur, cinq sur les flocons les plus proches du bord et cinq sur les demi-flocons du cercle extérieur, entre ces derniers, s'ouvrent l'un après l'autre (de 2 à 10 jusqu'à 6:37 environ), se remplissent au fil de la phase, bondissent sur les grands roulements de kicks et se vident à la fin (7:03 → 7:12) dans les tunnels de la phase 6.**\n**• Chaque bassin est relié au bord par deux conduits. Chaque kick lance une poussée de lave du bord vers les bassins (de plus en plus rapide au fil de la phase ; tous les conduits sur les gros kicks et les coups forts, la moitié sur les petits) et fait luire le cœur des bassins en jaune. La basse fait respirer les bassins et le fond des conduits (à partir de 5:53) ; chaque caisse claire fait courir une ride jaune sur un bassin ; les aigus font scintiller leur bord ; la voix (6:10 → 6:15) les cerne d'un halo violet. Léger creux de lumière entre deux kicks rapprochés (réglage `dip`).**\n**▸ Débord**\n**• Sur dix coups forts (5:58 → 7:00,9), un bassin déborde pile sur le coup : éclat jaune-blanc qui s'ouvre en anneau, puis langues de lave qui dévalent ses conduits jusqu'au bord ; les débords font le tour du dôme et grandissent au fil de la phase.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Magma**\n**• À chaque kick, la lave s'élance du bord vers le sommet par les cinq grandes arêtes, un peu plus haut au fil de la phase.**\n**▸ Nimbe**\n**• La voix (vers 6:10) allume une étoile violette au sommet.**\n_Son : les graves reviennent fort, les aigus et la densité rythmique remontent._",
    "fx": {
     "palette": "lava",
     "fx": [
@@ -1234,7 +1234,7 @@
       "ct": 0.6,
       "dir": "up",
       "pal": "lava",
-      "level": 0.85,
+      "level": 0.5,
       "beat": 0.6
      },
      {
@@ -1346,6 +1346,36 @@
       "cover": 0.5,
       "cmin": 0.28,
       "dip": 0.25
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.3,
+      "hot": 0.85,
+      "top": [
+       353,
+       3,
+       420,
+       1
+      ],
+      "win": [
+       [
+        353,
+        428,
+        3
+       ]
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047,
+      "win": [
+       [
+        369,
+        376,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -1565,12 +1595,12 @@
   {
    "id": "p00432",
    "num": "6",
-   "version": 5,
-   "hash": "i9g90sdypa",
+   "version": 6,
+   "hash": "2akpyvwt2ma",
    "start": 432,
    "end": 484,
    "title": "Ruée : la pression se prépare",
-   "descriptif": "[07:12 => 08:04] Ruée : la pression se prépare\nLa lave continue de remplir les conduits, la pression se prépare.\n**Même réseau de tunnels ; la lave remonte du bas vers le haut du dôme. Les graves disparaissent dès 7:12 : la luminosité retombe, puis elle ne suit plus les graves mais la batterie et les synthés, qui se densifient et la font monter jusqu'à un bref creux vers 7:56 ; le retour des graves à 8:00 donne un nouvel éclat.**\n**• Rythme : pulsations calées sur batterie et synthés (pas sur les graves, absents ici), plus marquées que avant ; léger battement général sur les gros kicks.**\n**▸ Pression**\n**• Relais de Bassins (phase 5) : la lave des bassins vidés se dilue dans les tunnels (7:12 → 7:17). Un front de pression monte ensuite du bord vers le sommet, de plus en plus haut avec la batterie qui se densifie : il avance par crans sur les roulements de kicks et arrive près du sommet juste avant le noir de 7:46 (à partir de 7:47, SlowLava reste seul à l'image).**\n**• Chaque kick gonfle la lave déjà allumée derrière le front (léger creux de lumière entre deux kicks rapprochés, réglage `dip`) ; chaque caisse claire fait gicler un jet jaune du front vers le sommet ; les synthés épaississent le front, les aigus le font scintiller ; sur les cinq coups forts (7:12,9 → 7:39,8), le front s'embrase d'un anneau jaune-blanc qui monte vers le sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : les graves disparaissent dès 7:12 et ne reviennent qu'à 8:00 ; entre-temps la batterie se densifie (de plus en plus forte jusqu'à 7:52) et les synthés montent, avec un bref creux vers 7:56._",
+   "descriptif": "[07:12 => 08:04] Ruée : la pression se prépare\nLa lave continue de remplir les conduits, la pression se prépare.\n**Même réseau de tunnels ; la lave remonte du bas vers le haut du dôme. Les graves disparaissent dès 7:12 : la luminosité retombe, puis elle ne suit plus les graves mais la batterie et les synthés, qui se densifient et la font monter jusqu'à un bref creux vers 7:56 ; le retour des graves à 8:00 donne un nouvel éclat.**\n**• Rythme : pulsations calées sur batterie et synthés (pas sur les graves, absents ici), plus marquées que avant ; léger battement général sur les gros kicks.**\n**▸ Pression**\n**• Relais de Bassins (phase 5) : la lave des bassins vidés se dilue dans les tunnels (7:12 → 7:17). Un front de pression monte ensuite du bord vers le sommet, de plus en plus haut avec la batterie qui se densifie : il avance par crans sur les roulements de kicks et arrive près du sommet juste avant le noir de 7:46 (à partir de 7:47, SlowLava reste seul à l'image).**\n**• Chaque kick gonfle la lave déjà allumée derrière le front (léger creux de lumière entre deux kicks rapprochés, réglage `dip`) ; chaque caisse claire fait gicler un jet jaune du front vers le sommet ; les synthés épaississent le front, les aigus le font scintiller ; sur les cinq coups forts (7:12,9 → 7:39,8), le front s'embrase d'un anneau jaune-blanc qui monte vers le sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Magma**\n**• La pression pousse la lave du bord jusqu'au sommet, avant le noir de 7:46.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : les graves disparaissent dès 7:12 et ne reviennent qu'à 8:00 ; entre-temps la batterie se densifie (de plus en plus forte jusqu'à 7:52) et les synthés montent, avec un bref creux vers 7:56._",
    "fx": {
     "palette": "lava",
     "fx": [
@@ -1585,7 +1615,7 @@
       "ct": 0.6,
       "dir": "up",
       "pal": "lava",
-      "level": 0.9,
+      "level": 0.5,
       "beat": 0.7,
       "src": "drums+other"
      },
@@ -1681,6 +1711,32 @@
       "on": "Tunnels de lave",
       "cover": 0.3,
       "cmin": 0.12
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "zigzag",
+      "min": 0.38
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.25,
+      "hot": 0.8,
+      "top": [
+       432,
+       3,
+       465,
+       1
+      ],
+      "win": [
+       [
+        433,
+        466.5,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -1754,12 +1810,12 @@
   {
    "id": "p00484",
    "num": "7",
-   "version": 6,
-   "hash": "162hmkwywlh",
+   "version": 7,
+   "hash": "q3678tx8yf",
    "start": 484,
    "end": 545,
    "title": "Fuite vers la surface, geysers et première fumée",
-   "descriptif": "[08:04 => 09:05] Fuite vers la surface, geysers et première fumée\nLa lave fuse vers la surface à toute vitesse, émergeant par endroits, déclenchant des geysers. De la fumée commence à sortir du volcan.\n**Gerbes jaune-orange qui montent du bord vers le centre sur les attaques rythmiques (geysers) ; lueur grise-rouge faible vers le haut du dôme pour la fumée.**\n**• Rythme : pulsations calées sur la batterie ; léger battement général sur les gros kicks. À 8:20,4, un event Gerbes (2 jaillissements) souligne les geysers. Les étincelles sont retirées de cette phase ; des montées de lave lentes (event SlowLava) traversent le début de la phase (7:58,5 à 8:19,3).**\n**▸ Geysers**\n**• Quand la retombée du SlowLava libère l'image (8:22), la lave perce au bord par trois évents ; leur nombre grandit avec la densité rythmique (onze vers 9:00) et ils font le tour du dôme. Chaque kick lance un jet d'un évent vers le sommet, de plus en plus haut au fil de la phase et sur les roulements de kicks (léger creux de lumière entre deux kicks rapprochés, réglage `dip`) ; chaque caisse claire fait gicler une goutte jaune au-dessus d'un évent ; les aigus font scintiller les jets ; la basse fait respirer les flaques au pied des évents (au calme de 8:24 à 8:32, batterie sans basse).**\n**• Sur les coups forts (8:23 → 9:04,3), un grand geyser monte jusqu'au sommet et y gonfle la fumée : lueur grise-rouge faible au sommet, qui s'épaissit au fil de la phase. Après le roulement final (9:00,5 → 9:03), les jets retombent et refroidissent en braises orangées pour la phase 8.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : densité rythmique en hausse constante jusqu'à 9:00, aigus plus présents._",
+   "descriptif": "[08:04 => 09:05] Fuite vers la surface, geysers et première fumée\nLa lave fuse vers la surface à toute vitesse, émergeant par endroits, déclenchant des geysers. De la fumée commence à sortir du volcan.\n**Gerbes jaune-orange qui montent du bord vers le centre sur les attaques rythmiques (geysers) ; lueur grise-rouge faible vers le haut du dôme pour la fumée.**\n**• Rythme : pulsations calées sur la batterie ; léger battement général sur les gros kicks. À 8:20,4, un event Gerbes (2 jaillissements) souligne les geysers. Les étincelles sont retirées de cette phase ; des montées de lave lentes (event SlowLava) traversent le début de la phase (7:58,5 à 8:19,3).**\n**▸ Geysers**\n**• Quand la retombée du SlowLava libère l'image (8:22), la lave perce au bord par trois évents ; leur nombre grandit avec la densité rythmique (onze vers 9:00) et ils font le tour du dôme. Chaque kick lance un jet d'un évent vers le sommet, de plus en plus haut au fil de la phase et sur les roulements de kicks (léger creux de lumière entre deux kicks rapprochés, réglage `dip`) ; chaque caisse claire fait gicler une goutte jaune au-dessus d'un évent ; les aigus font scintiller les jets ; la basse fait respirer les flaques au pied des évents (au calme de 8:24 à 8:32, batterie sans basse).**\n**• Sur les coups forts (8:23 → 9:04,3), un grand geyser monte jusqu'au sommet et y gonfle la fumée : lueur grise-rouge faible au sommet, qui s'épaissit au fil de la phase. Après le roulement final (9:00,5 → 9:03), les jets retombent et refroidissent en braises orangées pour la phase 8.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Magma**\n**• Des jets de lave partent du bord et atteignent le sommet à la fin.**\n**▸ Embruns**\n**• La caisse claire fait éclater des gouttes jaunes et orange.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : densité rythmique en hausse constante jusqu'à 9:00, aigus plus présents._",
    "fx": {
     "palette": "fire",
     "fx": [
@@ -1768,7 +1824,7 @@
       "ct": 0.6,
       "dir": "up",
       "pal": "fire",
-      "level": 0.9,
+      "level": 0.5,
       "beat": 0.8,
       "src": "drums"
      },
@@ -1901,6 +1957,55 @@
       "on": "Pulsation audio",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "axes",
+      "min": 0.42
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.8,
+      "hot": 0.95,
+      "jets": 1.6,
+      "top": [
+       502,
+       3,
+       540,
+       1
+      ],
+      "win": [
+       [
+        502,
+        543.4,
+        1
+       ]
+      ]
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 0.8,
+      "poly": 2,
+      "lv": [
+       502,
+       4,
+       540,
+       2
+      ],
+      "level": 1.3,
+      "col": "#FFE9A0",
+      "col2": "#FF5A00",
+      "win": [
+       [
+        502,
+        543.4,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -2661,12 +2766,12 @@
   {
    "id": "p00909",
    "num": "13",
-   "version": 3,
-   "hash": "f3j87q4gw1",
+   "version": 4,
+   "hash": "w2h98jhsnx",
    "start": 909,
    "end": 940,
    "title": "Majesté calme : lueur sombre, presque noire",
-   "descriptif": "[15:09 => 15:40] Majesté calme : lueur sombre, presque noire\nPhase calme : recul sur la montagne.\n**Lueur rouge sombre, presque noir ; un éclair éventuel.**\n**▸ Veilleuse**\n**La montagne au loin, presque noire. Le liseré rouge laissé au bord par la phase précédente s'éteint jusqu'au creux de 15:15. Le cratère garde une braise qui bat à chaque kick : un anneau bref s'en échappe et tout le dôme se gonfle très légèrement, avec un petit creux entre deux kicks. À partir de 15:15 le cratère se réchauffe peu à peu et respire lentement, toutes les deux mesures ; ses bords scintillent sur les aigus. Chaque frappe de caisse claire ou de cymbale allume une escarbille sur un flanc. De 15:33 à 15:40, des filets de lave serpentent du cratère vers le bas, plus nombreux et plus longs, un cran à chaque kick : ils annoncent les coulées de la phase suivante.**\n**▸ Rougeoie**\n**Sur les trois coups forts (crash avec kick : 15:16, 15:31, 15:38), le cratère rougeoie de l'intérieur et enfle, puis libère pile sur le coup un anneau de chaleur qui descend sur les flancs en ralentissant ; chaque anneau va plus loin et le dernier, plus orangé, atteint presque le bord.**\n**• Éclairs : réglage minS 6 → 4 (les frappes de la phase ne dépassent pas 4, l'éclair ne partait jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : le creux le plus marqué (vers 15:15), énergie minimale._",
+   "descriptif": "[15:09 => 15:40] Majesté calme : lueur sombre, presque noire\nPhase calme : recul sur la montagne.\n**Lueur rouge sombre, presque noir ; un éclair éventuel.**\n**▸ Veilleuse**\n**La montagne au loin, presque noire. Le liseré rouge laissé au bord par la phase précédente s'éteint jusqu'au creux de 15:15. Le cratère garde une braise qui bat à chaque kick : un anneau bref s'en échappe et tout le dôme se gonfle très légèrement, avec un petit creux entre deux kicks. À partir de 15:15 le cratère se réchauffe peu à peu et respire lentement, toutes les deux mesures ; ses bords scintillent sur les aigus. Chaque frappe de caisse claire ou de cymbale allume une escarbille sur un flanc. De 15:33 à 15:40, des filets de lave serpentent du cratère vers le bas, plus nombreux et plus longs, un cran à chaque kick : ils annoncent les coulées de la phase suivante.**\n**▸ Rougeoie**\n**Sur les trois coups forts (crash avec kick : 15:16, 15:31, 15:38), le cratère rougeoie de l'intérieur et enfle, puis libère pile sur le coup un anneau de chaleur qui descend sur les flancs en ralentissant ; chaque anneau va plus loin et le dernier, plus orangé, atteint presque le bord.**\n**• Éclairs : réglage minS 6 → 4 (les frappes de la phase ne dépassent pas 4, l'éclair ne partait jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Chenaux**\n**• À la toute fin, quelques filets de lave rouge quittent le sommet dans le noir.**\n_Son : le creux le plus marqué (vers 15:15), énergie minimale._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -2700,6 +2805,30 @@
       "cover": 0.2,
       "cmin": 0.1,
       "lo": 0.02
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "from": 930,
+      "to": 939,
+      "every": 1.3,
+      "speed": 0.75,
+      "feed": 9,
+      "gap": 0.6,
+      "pts": [
+       [
+        0,
+        9
+       ]
+      ],
+      "level": 0.8,
+      "win": [
+       [
+        931,
+        943,
+        2
+       ]
+      ]
      }
     ]
    },
@@ -2708,12 +2837,12 @@
   {
    "id": "p00940",
    "num": "14",
-   "version": 5,
-   "hash": "1i0f90tgu7b",
+   "version": 6,
+   "hash": "1o4k66m4ngp",
    "start": 940,
    "end": 1007,
    "title": "Coulées rapides : la lave déferle à nouveau",
-   "descriptif": "[15:40 => 16:47] Coulées rapides : la lave déferle à nouveau\nPhase rapide : la lave déferle à nouveau du haut vers le bas.\n**Coulées du haut vers le bas, comme en 13:21.**\n**• Rythme : très léger battement général sur les gros kicks.**\n**▸ Ravines**\n**Les filets de lave laissés par la phase précédente s'allongent jusqu'au bord pendant la remontée de 15:40 à 15:45, et la lumière du dôme remonte avec eux. D'autres ravines naissent ensuite du cratère, de 7 à 14 au fil de la phase. Chaque kick lance une coulée qui dévale une ravine sur trois en accélérant, avec un petit creux entre deux kicks ; pendant les roulements les coulées vont plus vite et chauffent. Les ravines respirent avec la basse et s'amincissent de 16:00 à 16:08 (batterie sans basse) ; chaque frappe de caisse claire fait gicler une éclaboussure sur une ravine ; les têtes scintillent sur les aigus ; la voix allume un halo violet autour du cratère (15:43-16:04, 16:23-16:27). À partir de 16:44 la lave refroidit et se retire du cratère vers le bas pour la lueur calme de la phase suivante.**\n**▸ Crue**\n**Sur les neuf coups forts (15:54, 15:58, 16:05, 16:08, 16:14, 16:18, 16:22, 16:33, 16:43), le cratère se gonfle puis déborde pile sur le coup : la lave dévale plusieurs ravines à la fois en accélérant et s'élargit ; les crues sont de plus en plus nombreuses et chaudes, et à partir de 16:08 elles s'écrasent en gerbes au pied du dôme.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : remontée franche à partir de 15:45, rythme dense._",
+   "descriptif": "[15:40 => 16:47] Coulées rapides : la lave déferle à nouveau\nPhase rapide : la lave déferle à nouveau du haut vers le bas.\n**Coulées du haut vers le bas, comme en 13:21.**\n**• Rythme : très léger battement général sur les gros kicks.**\n**▸ Ravines**\n**Les filets de lave laissés par la phase précédente s'allongent jusqu'au bord pendant la remontée de 15:40 à 15:45, et la lumière du dôme remonte avec eux. D'autres ravines naissent ensuite du cratère, de 7 à 14 au fil de la phase. Chaque kick lance une coulée qui dévale une ravine sur trois en accélérant, avec un petit creux entre deux kicks ; pendant les roulements les coulées vont plus vite et chauffent. Les ravines respirent avec la basse et s'amincissent de 16:00 à 16:08 (batterie sans basse) ; chaque frappe de caisse claire fait gicler une éclaboussure sur une ravine ; les têtes scintillent sur les aigus ; la voix allume un halo violet autour du cratère (15:43-16:04, 16:23-16:27). À partir de 16:44 la lave refroidit et se retire du cratère vers le bas pour la lueur calme de la phase suivante.**\n**▸ Crue**\n**Sur les neuf coups forts (15:54, 15:58, 16:05, 16:08, 16:14, 16:18, 16:22, 16:33, 16:43), le cratère se gonfle puis déborde pile sur le coup : la lave dévale plusieurs ravines à la fois en accélérant et s'élargit ; les crues sont de plus en plus nombreuses et chaudes, et à partir de 16:08 elles s'écrasent en gerbes au pied du dôme.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Chenaux**\n**• Un ou deux canaux de lave rouge à la fois dévalent du sommet au bord, de plus en plus vite, et s'éteignent aussitôt ; la lave orange reste au premier plan.**\n**▸ Embruns**\n**• À partir de 16:08, des gerbes jaunes et orange éclatent au pied du dôme.**\n**▸ Nimbe**\n**• La voix (15:43, puis 16:23) allume une étoile violette au sommet.**\n**▸ Veines**\n**• Les pentes restent claires, les couronnes s'assombrissent un peu ; chaque kick les fait rougeoyer.**\n_Son : remontée franche à partir de 15:45, rythme dense._",
    "fx": {
     "palette": "fire",
     "fx": [
@@ -2822,6 +2951,70 @@
       "on": "Coulées",
       "cover": 0.3,
       "cmin": 0.12
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "zigzag",
+      "min": 0.65
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "from": 943,
+      "to": 1003,
+      "every": 1.7,
+      "speed": [
+       943,
+       1.1,
+       1000,
+       2.3
+      ],
+      "feed": 2.2,
+      "fall": 2.5,
+      "gap": 0.45,
+      "pts": [
+       [
+        0,
+        9
+       ]
+      ],
+      "level": 1
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 2,
+      "minS": 3,
+      "poly": 2,
+      "lv": 4,
+      "level": 1,
+      "col": "#FFE9A0",
+      "col2": "#FF4A00",
+      "win": [
+       [
+        968,
+        1004,
+        1
+       ]
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047,
+      "win": [
+       [
+        943,
+        964,
+        1
+       ],
+       [
+        983,
+        987,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -2968,12 +3161,12 @@
   {
    "id": "p01007",
    "num": "15",
-   "version": 5,
-   "hash": "1dfp2hqhvsi",
+   "version": 6,
+   "hash": "i0nqfj6cr3",
    "start": 1007,
    "end": 1040,
    "title": "Calme avant que la croûte ne se brise",
-   "descriptif": "[16:47 => 17:20] Calme avant que la croûte ne se brise\nPhase calme avant que la croûte ne se brise.\n**Lueur calme et sombre ; la lumière se retire.**\n**▸ Figée**\n**La lave des ravines refroidit et se fige en croûte : le reste de chaleur au bord s'éteint pendant que les graves s'effacent, et les joints sombres des plaques (les mêmes que celles de la croûte qui se brisera ensuite) se dessinent peu à peu du bord vers le sommet. Chaque kick fait battre les joints et lance une onde du bord vers le centre, avec un léger creux du dôme juste après ; chaque frappe de caisse claire ou de cymbale fait craquer un point d'un joint, qui luit puis rougeoit. Les joints frémissent sur les aigus ; la voix laisse une lueur violette entre les plaques. Quand la batterie revient (17:11), la chaleur quitte le centre et se concentre dans les joints du bord, qui montent en pression sur les roulements de 17:15 et 17:18 : c'est là que la croûte se brise à 17:20.**\n**▸ Fêlure**\n**Sur les quatre coups forts (17:00, 17:10, 17:13, 17:18), un point du bord rougeoit puis craque pile sur le coup : une fêlure court le long des joints de la croûte et retombe en braise sombre ; elles font le tour du dôme, chacune va plus loin et plus chaude, la dernière annonce la brisure.**\n**• Éclairs : réglage minS 6 → 4 (les frappes de la phase ne dépassent pas 4, l'éclair ne partait jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : les graves s'effacent, le son devient aérien._",
+   "descriptif": "[16:47 => 17:20] Calme avant que la croûte ne se brise\nPhase calme avant que la croûte ne se brise.\n**Lueur calme et sombre ; la lumière se retire.**\n**▸ Figée**\n**La lave des ravines refroidit et se fige en croûte : le reste de chaleur au bord s'éteint pendant que les graves s'effacent, et les joints sombres des plaques (les mêmes que celles de la croûte qui se brisera ensuite) se dessinent peu à peu du bord vers le sommet. Chaque kick fait battre les joints et lance une onde du bord vers le centre, avec un léger creux du dôme juste après ; chaque frappe de caisse claire ou de cymbale fait craquer un point d'un joint, qui luit puis rougeoit. Les joints frémissent sur les aigus ; la voix laisse une lueur violette entre les plaques. Quand la batterie revient (17:11), la chaleur quitte le centre et se concentre dans les joints du bord, qui montent en pression sur les roulements de 17:15 et 17:18 : c'est là que la croûte se brise à 17:20.**\n**▸ Fêlure**\n**Sur les quatre coups forts (17:00, 17:10, 17:13, 17:18), un point du bord rougeoit puis craque pile sur le coup : une fêlure court le long des joints de la croûte et retombe en braise sombre ; elles font le tour du dôme, chacune va plus loin et plus chaude, la dernière annonce la brisure.**\n**• Éclairs : réglage minS 6 → 4 (les frappes de la phase ne dépassent pas 4, l'éclair ne partait jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Nimbe**\n**• La voix allume une étoile violette au sommet.**\n**▸ Lézardes**\n**• À partir de 17:11, les premières fissures, courtes et sombres.**\n_Son : les graves s'effacent, le son devient aérien._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -3026,6 +3219,30 @@
       "cover": 0.2,
       "cmin": 0.1,
       "lo": 0.02
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047,
+      "level": 0.8
+     },
+     {
+      "n": "Lézardes",
+      "lag": 0.047,
+      "level": 1,
+      "poly": 2,
+      "gap": 0.9,
+      "len": 2,
+      "cool": [
+       990,
+       1000
+      ],
+      "win": [
+       [
+        1031,
+        1041,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -3034,12 +3251,12 @@
   {
    "id": "p01040",
    "num": "16",
-   "version": 5,
-   "hash": "127rkbvh2u5",
+   "version": 6,
+   "hash": "32ilek33x4",
    "start": 1040,
    "end": 1136,
    "title": "La croûte se brise : failles et résurgences de lave",
-   "descriptif": "[17:20 => 18:56] La croûte se brise : failles et résurgences de lave\nLa croûte terrestre se brise, parfois sous l'effet sismique, laissant apparaître des résurgences de lave émergeant du sol. Parfois de grandes failles de lave craquent le sol.\n**Lignes de lumière orange-jaune qui craquent le long des barres à partir du bord ; résurgences = points lumineux qui s'ouvrent puis rougeoient ; étincelles sur les aigus.**\n**• Rythme : pulsations calées sur la batterie.**\n**▸ Croûte**\n**Le sol est une croûte sombre faite de grandes plaques dont les joints suivent les barres. Pendant l'intro sans basse (17:20 → 17:28), seuls quelques liserés rougeoient au bord, la voix laisse une lueur violette entre les plaques et chaque frappe de caisse claire ouvre une petite résurgence ; le roulement de 17:26 met les joints sous pression. Au drop de 17:28, les joints s'ouvrent du bord vers le centre. Ensuite : chaque kick fait flasher les joints et lance une onde qui les remonte du bord vers le centre, avec un léger creux du dôme entre deux kicks ; la basse fait respirer la lave des joints ; chaque frappe de caisse claire ouvre une résurgence blanc-jaune sur un joint, qui rougeoit en se refermant (plus large sur les coups forts) ; les aigus font scintiller les joints ; pendant les roulements de kicks (17:46, 18:07, 18:31, 18:53) la pression monte, les joints jaunissent et les plaques rougeoient par en dessous. Au fil de la phase, la lave chauffe (rouge vers orange) et des fissures fines de plus en plus nombreuses découpent les plaques. À partir de 18:46, la croûte refroidit : les fissures fines se referment, les joints redeviennent rouge sombre, pour la phase suivante.**\n**▸ Secousse**\n**Sur les coups forts de 17:30 à 18:55 (crash avec kick ou caisse claire), l'épicentre s'allume d'un éclat au bord, pile sur le coup, et une onde sismique traverse le dôme en allumant les joints de la croûte, qui restent incandescents derrière elle. Les secousses font le tour du dôme et portent de plus en plus loin ; la plus grande tombe à la fin du grand roulement (18:12), la dernière (18:55) est plus faible.**\n**• Failles : se déclenchent sur les kicks de force 3 (le maximum dans cette phase ; avec 4, elles ne se déclenchaient jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : graves très puissants (le niveau le plus fort du mix), rythme régulier et dense._",
+   "descriptif": "[17:20 => 18:56] La croûte se brise : failles et résurgences de lave\nLa croûte terrestre se brise, parfois sous l'effet sismique, laissant apparaître des résurgences de lave émergeant du sol. Parfois de grandes failles de lave craquent le sol.\n**Lignes de lumière orange-jaune qui craquent le long des barres à partir du bord ; résurgences = points lumineux qui s'ouvrent puis rougeoient ; étincelles sur les aigus.**\n**• Rythme : pulsations calées sur la batterie.**\n**▸ Croûte**\n**Le sol est une croûte sombre faite de grandes plaques dont les joints suivent les barres. Pendant l'intro sans basse (17:20 → 17:28), seuls quelques liserés rougeoient au bord, la voix laisse une lueur violette entre les plaques et chaque frappe de caisse claire ouvre une petite résurgence ; le roulement de 17:26 met les joints sous pression. Au drop de 17:28, les joints s'ouvrent du bord vers le centre. Ensuite : chaque kick fait flasher les joints et lance une onde qui les remonte du bord vers le centre, avec un léger creux du dôme entre deux kicks ; la basse fait respirer la lave des joints ; chaque frappe de caisse claire ouvre une résurgence blanc-jaune sur un joint, qui rougeoit en se refermant (plus large sur les coups forts) ; les aigus font scintiller les joints ; pendant les roulements de kicks (17:46, 18:07, 18:31, 18:53) la pression monte, les joints jaunissent et les plaques rougeoient par en dessous. Au fil de la phase, la lave chauffe (rouge vers orange) et des fissures fines de plus en plus nombreuses découpent les plaques. À partir de 18:46, la croûte refroidit : les fissures fines se referment, les joints redeviennent rouge sombre, pour la phase suivante.**\n**▸ Secousse**\n**Sur les coups forts de 17:30 à 18:55 (crash avec kick ou caisse claire), l'épicentre s'allume d'un éclat au bord, pile sur le coup, et une onde sismique traverse le dôme en allumant les joints de la croûte, qui restent incandescents derrière elle. Les secousses font le tour du dôme et portent de plus en plus loin ; la plus grande tombe à la fin du grand roulement (18:12), la dernière (18:55) est plus faible.**\n**• Failles : se déclenchent sur les kicks de force 3 (le maximum dans cette phase ; avec 4, elles ne se déclenchaient jamais).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Magma**\n**• À chaque kick, la lave s'élance du bord vers le sommet par les cinq grandes arêtes du dôme ; le bord respire avec la basse.**\n**▸ Lézardes**\n**• Sur la caisse claire, la croûte se fend : une fissure blanche court vers le sommet en se ramifiant, puis refroidit ; de plus en plus longues.**\n_Son : graves très puissants (le niveau le plus fort du mix), rythme régulier et dense._",
    "fx": {
     "palette": "fire",
     "fx": [
@@ -3105,14 +3322,15 @@
        1126.5,
        1130.8,
        1134.9
-      ]
+      ],
+      "level": 0.7
      },
      {
       "n": "Pulsation audio",
       "ct": 0.6,
       "dir": "up",
       "pal": "ember",
-      "level": 0.4,
+      "level": 0.22,
       "beat": 0.75,
       "src": "drums"
      },
@@ -3127,6 +3345,42 @@
       "on": "Failles",
       "cover": 0.35,
       "cmin": 0.15
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.6,
+      "hot": 0.85,
+      "top": 1,
+      "win": [
+       [
+        1047.6,
+        1136,
+        1
+       ]
+      ],
+      "cool": [
+       1126,
+       1136
+      ]
+     },
+     {
+      "n": "Lézardes",
+      "lag": 0.047,
+      "son": "other",
+      "poly": 3,
+      "gap": 0.66,
+      "level": 1.7,
+      "len": [
+       1040,
+       3,
+       1100,
+       6
+      ],
+      "cool": [
+       1126,
+       1136
+      ]
      }
     ]
    },
@@ -3467,12 +3721,12 @@
   {
    "id": "p01136",
    "num": "17",
-   "version": 5,
-   "hash": "2auq34uz83f",
+   "version": 6,
+   "hash": "12zejqdw5g1",
    "start": 1136,
    "end": 1160,
    "title": "Apaisement : les failles s'éteignent",
-   "descriptif": "[18:56 => 19:20] Apaisement : les failles s'éteignent\nÇa se calme un peu à la fin.\n**Les failles s'éteignent peu à peu, lueur rouge sombre.**\n**▸ Extinction**\n**Les joints rouge sombre laissés par la croûte s'éteignent du sommet vers le bord tout au long de la phase ; derrière le front ne restent que des cendres à peine rouges. Chaque kick fait battre les joints encore vivants et lance une onde du bord vers le front, avec un léger creux du dôme juste après ; chaque frappe de caisse claire fait craquer un point de joint au bord du front, qui luit puis rougeoit ; les aigus font scintiller les joints ; pendant les roulements (surtout le long roulement de 19:02 à 19:08) la pression réchauffe les joints. Léger creux de lumière vers 19:00. Quand la basse revient (19:08), les joints du bord respirent avec elle ; à partir de 19:12 une nappe rouge se rassemble au bord et commence à monter pour la lave de la phase suivante.**\n**▸ Réplique**\n**Sur les cinq coups forts (19:00, 19:04, 19:09, 19:15, 19:19), un point du bord s'éclaire et un frisson remonte les joints pile sur le coup, puis la lave se retire vers le bord ; les répliques font le tour du dôme, s'essoufflent puis se réchauffent avec le retour de la basse, et la dernière ne se retire plus : elle annonce la remontée.**\n**• Failles : réglage minS 6 → 3 (les kicks de la phase ne dépassent pas 3, les failles ne partaient jamais) ; elles s'éteignent de 19:02 à 19:16 (fenêtre win).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : léger creux vers 19:00._",
+   "descriptif": "[18:56 => 19:20] Apaisement : les failles s'éteignent\nÇa se calme un peu à la fin.\n**Les failles s'éteignent peu à peu, lueur rouge sombre.**\n**▸ Extinction**\n**Les joints rouge sombre laissés par la croûte s'éteignent du sommet vers le bord tout au long de la phase ; derrière le front ne restent que des cendres à peine rouges. Chaque kick fait battre les joints encore vivants et lance une onde du bord vers le front, avec un léger creux du dôme juste après ; chaque frappe de caisse claire fait craquer un point de joint au bord du front, qui luit puis rougeoit ; les aigus font scintiller les joints ; pendant les roulements (surtout le long roulement de 19:02 à 19:08) la pression réchauffe les joints. Léger creux de lumière vers 19:00. Quand la basse revient (19:08), les joints du bord respirent avec elle ; à partir de 19:12 une nappe rouge se rassemble au bord et commence à monter pour la lave de la phase suivante.**\n**▸ Réplique**\n**Sur les cinq coups forts (19:00, 19:04, 19:09, 19:15, 19:19), un point du bord s'éclaire et un frisson remonte les joints pile sur le coup, puis la lave se retire vers le bord ; les répliques font le tour du dôme, s'essoufflent puis se réchauffent avec le retour de la basse, et la dernière ne se retire plus : elle annonce la remontée.**\n**• Failles : réglage minS 6 → 3 (les kicks de la phase ne dépassent pas 3, les failles ne partaient jamais) ; elles s'éteignent de 19:02 à 19:16 (fenêtre win).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Lézardes**\n**• Les fissures s'espacent, raccourcissent et refroidissent.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : léger creux vers 19:00._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -3549,6 +3803,47 @@
       "on": "Failles",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "axes",
+      "min": [
+       1136,
+       0.85,
+       1156,
+       0.55
+      ]
+     },
+     {
+      "n": "Lézardes",
+      "lag": 0.047,
+      "level": 1.25,
+      "poly": 2,
+      "gap": [
+       1136,
+       0.8,
+       1156,
+       2
+      ],
+      "len": [
+       1136,
+       4,
+       1156,
+       1
+      ],
+      "cool": [
+       1134,
+       1154
+      ],
+      "win": [
+       [
+        1130,
+        1157,
+        3
+       ]
+      ]
      }
     ]
    },
@@ -3573,12 +3868,12 @@
   {
    "id": "p01160",
    "num": "18",
-   "version": 5,
-   "hash": "osa5gm1jjw",
+   "version": 6,
+   "hash": "y33caopuni",
    "start": 1160,
    "end": 1234,
    "title": "Montée lente : la lave remonte et s'accumule",
-   "descriptif": "[19:20 => 20:34] Montée lente : la lave remonte et s'accumule\nMontée lente. La lave remonte du sol et s'accumule, parfois ralentit.\n**La lave remonte du bord vers le centre en nappes lentes qui s'accumulent et ralentissent par moments ; réutilise tunnels et pulsations selon le rythme.**\n**• Rythme : les pulsations suivent un peu la batterie et les synthés en plus des graves.**\n**▸ Remontée**\n**La nappe rouge rassemblée au bord à la fin de la phase précédente remonte vers le sommet par paliers : elle s'accumule, s'arrête, repart. Chaque kick fait lécher son front vers le centre et l'éclaire, avec un léger creux du dôme juste après ; les roulements la poussent plus haut ; la basse fait respirer la nappe. Quand la basse se retire (19:52 à 20:16), la nappe se couvre d'une croûte sombre et ralentit, puis elle repart plus vite avec le retour de la basse. Chaque frappe de caisse claire fait crever une bulle dans la nappe, les aigus font scintiller sa crête, la voix (19:50) laisse une lueur violette au-dessus du front. À partir de 20:30 la lave a atteint le haut du dôme : elle stagne et refroidit en rouge sombre pour la phase suivante.**\n**▸ Intrusion**\n**Sur onze coups forts (de 19:20,7 à 20:29,6), la nappe se gonfle en un point puis un doigt de lave jaillit de son front vers le sommet et redescend dans la nappe ; les jets font le tour du dôme, plus courts quand la basse se retire, de plus en plus hauts et chauds ensuite ; le premier part du point où la dernière Réplique est restée, le dernier touche le sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n_Son : rythme régulier, densité moyenne à forte._",
+   "descriptif": "[19:20 => 20:34] Montée lente : la lave remonte et s'accumule\nMontée lente. La lave remonte du sol et s'accumule, parfois ralentit.\n**La lave remonte du bord vers le centre en nappes lentes qui s'accumulent et ralentissent par moments ; réutilise tunnels et pulsations selon le rythme.**\n**• Rythme : les pulsations suivent un peu la batterie et les synthés en plus des graves.**\n**▸ Remontée**\n**La nappe rouge rassemblée au bord à la fin de la phase précédente remonte vers le sommet par paliers : elle s'accumule, s'arrête, repart. Chaque kick fait lécher son front vers le centre et l'éclaire, avec un léger creux du dôme juste après ; les roulements la poussent plus haut ; la basse fait respirer la nappe. Quand la basse se retire (19:52 à 20:16), la nappe se couvre d'une croûte sombre et ralentit, puis elle repart plus vite avec le retour de la basse. Chaque frappe de caisse claire fait crever une bulle dans la nappe, les aigus font scintiller sa crête, la voix (19:50) laisse une lueur violette au-dessus du front. À partir de 20:30 la lave a atteint le haut du dôme : elle stagne et refroidit en rouge sombre pour la phase suivante.**\n**▸ Intrusion**\n**Sur onze coups forts (de 19:20,7 à 20:29,6), la nappe se gonfle en un point puis un doigt de lave jaillit de son front vers le sommet et redescend dans la nappe ; les jets font le tour du dôme, plus courts quand la basse se retire, de plus en plus hauts et chauds ensuite ; le premier part du point où la dernière Réplique est restée, le dernier touche le sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n**▸ Magma**\n**• La lave remonte peu à peu du bord vers le sommet, et s'accumule.**\n**▸ Nimbe**\n**• La voix (vers 19:50) en violet, au sommet.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : rythme régulier, densité moyenne à forte._",
    "fx": {
     "palette": "lava",
     "fx": [
@@ -3592,7 +3887,7 @@
       "ct": 1,
       "dir": "up",
       "pal": "lava",
-      "level": 0.7,
+      "level": 0.4,
       "beat": 0.4,
       "src": "drums+other"
      },
@@ -3708,6 +4003,45 @@
       "cover": 0.4,
       "cmin": 0.18,
       "dip": 0.2
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "axes",
+      "min": [
+       1160,
+       0.45,
+       1230,
+       0.6
+      ]
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.8,
+      "hot": 0.65,
+      "top": [
+       1160,
+       3,
+       1229,
+       1
+      ],
+      "cool": [
+       1228,
+       1236
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047,
+      "win": [
+       [
+        1189,
+        1198,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -3758,12 +4092,12 @@
   {
    "id": "p01234",
    "num": "19",
-   "version": 4,
-   "hash": "20i4d71tzd4",
+   "version": 5,
+   "hash": "1rav44k37t3",
    "start": 1234,
    "end": 1281,
    "title": "Ralentissement : la lave stagne",
-   "descriptif": "[20:34 => 21:21] Ralentissement : la lave stagne\nLa lave ralentit et s'accumule.\n**La lave stagne, rouge sombre, avec de rares éclats violets.**\n**▸ Stagne**\n**La nappe rouge sombre de la Remontée s'arrête après la dernière poussée du roulement d'entrée, puis s'accumule lentement vers le sommet ; une croûte se forme (plaques plus sombres, joints qui gardent la chaleur). Chaque kick soulève lourdement la nappe (joints et crête), avec un léger creux entre les kicks ; chaque frappe de caisse claire ou de cymbale fait sauter une escarbille ; les aigus font scintiller les joints, de plus en plus à mesure qu'ils montent. Sans basse (dès 20:54) la nappe s'assombrit. Sur les coups forts (20:57,7, 21:01,2, 21:05,7, 21:08,8) une bulle de gaz gonfle puis crève en anneau orange au halo violet ; dès 21:13 la chaleur revient du bord, et la dernière bulle crève au bord sur le coup fort de 21:20,8 pour lancer la Reprise.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : chute des graves, il ne reste que les aigus._",
+   "descriptif": "[20:34 => 21:21] Ralentissement : la lave stagne\nLa lave ralentit et s'accumule.\n**La lave stagne, rouge sombre, avec de rares éclats violets.**\n**▸ Stagne**\n**La nappe rouge sombre de la Remontée s'arrête après la dernière poussée du roulement d'entrée, puis s'accumule lentement vers le sommet ; une croûte se forme (plaques plus sombres, joints qui gardent la chaleur). Chaque kick soulève lourdement la nappe (joints et crête), avec un léger creux entre les kicks ; chaque frappe de caisse claire ou de cymbale fait sauter une escarbille ; les aigus font scintiller les joints, de plus en plus à mesure qu'ils montent. Sans basse (dès 20:54) la nappe s'assombrit. Sur les coups forts (20:57,7, 21:01,2, 21:05,7, 21:08,8) une bulle de gaz gonfle puis crève en anneau orange au halo violet ; dès 21:13 la chaleur revient du bord, et la dernière bulle crève au bord sur le coup fort de 21:20,8 pour lancer la Reprise.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Embruns**\n**• De grosses bulles de gaz crèvent, orange puis violettes, de plus en plus vers le bord.**\n**▸ Filantes**\n**• De rares traits violets.**\n_Son : chute des graves, il ne reste que les aigus._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -3772,7 +4106,7 @@
       "ct": 0.6,
       "dir": "up",
       "pal": "ember",
-      "level": 0.5
+      "level": 0.3
      },
      {
       "n": "Étincelles",
@@ -3830,6 +4164,34 @@
       "cover": 0.45,
       "cmin": 0.15,
       "lo": 0.02
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 3.2,
+      "minS": 3,
+      "poly": 2,
+      "life": 2.4,
+      "lv": [
+       1234,
+       3,
+       1281,
+       4
+      ],
+      "level": 1,
+      "col": "#FF9A3C",
+      "col2": "#8A1FE0"
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "gap": 4.5,
+      "poly": 1,
+      "speed": 1.8,
+      "tail": 2.4,
+      "level": 0.9,
+      "col": "#E6C2FF",
+      "col2": "#7A1FD0"
      }
     ]
    },
@@ -4031,12 +4393,12 @@
   {
    "id": "p01281",
    "num": "20",
-   "version": 4,
-   "hash": "j8ex53if2e",
+   "version": 5,
+   "hash": "6qqjunizpq",
    "start": 1281,
    "end": 1322,
    "title": "Reprise : la montée repart, puissante",
-   "descriptif": "[21:21 => 22:02] Reprise : la montée repart, puissante\nLa lave remonte à nouveau.\n**La montée repart avec la puissance des graves.**\n**• Rythme : pulsations calées sur la batterie ; léger battement général sur les gros kicks.**\n**▸ Relance**\n**La lave repart du bord, là où la Stagne a ramené la chaleur, et remonte vers le sommet par crans sur chaque roulement de kicks, à travers la vieille croûte qui s'efface peu à peu (ses joints craquent sur les kicks). Chaque kick gonfle la nappe et envoie une onde du bord jusqu'au front, avec un léger creux entre les kicks ; la basse fait respirer la nappe ; chaque frappe de caisse claire ou de cymbale projette une goutte de lave au-dessus du front ; les aigus font scintiller la crête. La nappe gagne en éclat à mesure qu'elle monte et atteint le sommet au bout du grand roulement de 21:48,8 → 21:51,9 ; dès 21:58,6 elle refroidit et les gouttes deviennent des escarbilles dorées, pour le recul magique.**\n**▸ Colonne**\n**Sur chaque coup fort (21:21,2, 21:27,6, 21:33,1, 21:37,7, 21:41,2, 21:44,8, 21:48,3, 21:51,5, 21:58,6), la lave se gonfle au bord puis jaillit en colonne vers le sommet, sa tête éclate en couronne de gouttes, puis elle retombe. La première part de l'endroit où la dernière bulle de la Stagne a crevé ; les suivantes font le tour du dôme, de plus en plus hautes et chaudes jusqu'à celle de 21:51,5 qui touche le sommet ; la dernière, plus basse, annonce le refroidissement.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir.**\n_Son : retour de la puissance, graves à plein volume._",
+   "descriptif": "[21:21 => 22:02] Reprise : la montée repart, puissante\nLa lave remonte à nouveau.\n**La montée repart avec la puissance des graves.**\n**• Rythme : pulsations calées sur la batterie ; léger battement général sur les gros kicks.**\n**▸ Relance**\n**La lave repart du bord, là où la Stagne a ramené la chaleur, et remonte vers le sommet par crans sur chaque roulement de kicks, à travers la vieille croûte qui s'efface peu à peu (ses joints craquent sur les kicks). Chaque kick gonfle la nappe et envoie une onde du bord jusqu'au front, avec un léger creux entre les kicks ; la basse fait respirer la nappe ; chaque frappe de caisse claire ou de cymbale projette une goutte de lave au-dessus du front ; les aigus font scintiller la crête. La nappe gagne en éclat à mesure qu'elle monte et atteint le sommet au bout du grand roulement de 21:48,8 → 21:51,9 ; dès 21:58,6 elle refroidit et les gouttes deviennent des escarbilles dorées, pour le recul magique.**\n**▸ Colonne**\n**Sur chaque coup fort (21:21,2, 21:27,6, 21:33,1, 21:37,7, 21:41,2, 21:44,8, 21:48,3, 21:51,5, 21:58,6), la lave se gonfle au bord puis jaillit en colonne vers le sommet, sa tête éclate en couronne de gouttes, puis elle retombe. La première part de l'endroit où la dernière bulle de la Stagne a crevé ; les suivantes font le tour du dôme, de plus en plus hautes et chaudes jusqu'à celle de 21:51,5 qui touche le sommet ; la dernière, plus basse, annonce le refroidissement.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir.**\n**▸ Magma**\n**• La lave repart avec force et atteint le sommet.**\n**▸ Lézardes**\n**• Au début, la vieille croûte se fend sous la poussée.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : retour de la puissance, graves à plein volume._",
    "fx": {
     "palette": "lava",
     "fx": [
@@ -4045,7 +4407,7 @@
       "ct": 1,
       "dir": "up",
       "pal": "lava",
-      "level": 0.9,
+      "level": 0.5,
       "beat": 0.8,
       "src": "drums"
      },
@@ -4182,6 +4544,44 @@
       "on": "Pulsation audio",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "zigzag",
+      "min": 0.32
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.9,
+      "hot": 0.9,
+      "top": [
+       1283,
+       3,
+       1312,
+       0
+      ],
+      "cool": [
+       1318,
+       1322
+      ]
+     },
+     {
+      "n": "Lézardes",
+      "lag": 0.047,
+      "level": 1.2,
+      "poly": 2,
+      "gap": 0.9,
+      "len": 3,
+      "win": [
+       [
+        1281,
+        1304,
+        4
+       ]
+      ]
      }
     ]
    },
@@ -4190,12 +4590,12 @@
   {
    "id": "p01322",
    "num": "21",
-   "version": 3,
-   "hash": "1b8l76s63y9",
+   "version": 4,
+   "hash": "176bn8eaox9",
    "start": 1322,
    "end": 1414,
    "title": "Recul magique : étincelles dorées",
-   "descriptif": "[22:02 => 23:34] Recul magique : étincelles dorées\nPrise de recul comme dans les phases calmes du chapitre de 11:10, avec en plus des traînées d'étincelles magiques.\n**Fond calme rouge sombre et orange comme en 11:10 ; en plus, traînées d'étincelles dorées nombreuses dont la quantité suit certaines fréquences (médiums).**\n**▸ Sillages**\n**La nappe refroidie de la Relance se retire du sommet vers le bord pendant les 8 premières secondes (le recul) et y reste en anneau rouge sombre qui respire avec la basse. Des traînées d'étincelles dorées tournent lentement sur le dôme : leur nombre suit les médiums, leurs traînes scintillent avec les aigus et prennent des reflets violets pendant la voix ; chaque frappe de caisse claire ou de cymbale allume une étoile sur une tête de traînée. Au retour de la batterie (23:02,4) les traînées se multiplient et accélèrent ; chaque kick fait briller leurs têtes et l'anneau du bord, avec un léger creux entre les kicks ; le roulement 23:20,8 → 23:25,8 les pousse au maximum et fait monter l'anneau. Dès 23:25 elles s'alignent sur les trois bras du Tourbillon qui arrive et se réchauffent vers l'orange. Les éclairs blancs-bleutés partent sur les frappes les plus fortes.**\n**▸ Saule**\n**Sur chaque coup fort (22:02,1, 23:06,5, 23:10,7, 23:13,8, 23:19,4, 23:22,5), une graine d'or monte du bord puis éclate en gerbe d'étincelles qui s'écartent, ralentissent et retombent vers le bord en saule pleureur. Le premier naît à l'angle de la dernière Colonne ; les suivants font le tour du dôme, de plus en plus haut et larges jusqu'à celui du roulement, près du sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : groove à dominante médiums, moins dense._",
+   "descriptif": "[22:02 => 23:34] Recul magique : étincelles dorées\nPrise de recul comme dans les phases calmes du chapitre de 11:10, avec en plus des traînées d'étincelles magiques.\n**Fond calme rouge sombre et orange comme en 11:10 ; en plus, traînées d'étincelles dorées nombreuses dont la quantité suit certaines fréquences (médiums).**\n**▸ Sillages**\n**La nappe refroidie de la Relance se retire du sommet vers le bord pendant les 8 premières secondes (le recul) et y reste en anneau rouge sombre qui respire avec la basse. Des traînées d'étincelles dorées tournent lentement sur le dôme : leur nombre suit les médiums, leurs traînes scintillent avec les aigus et prennent des reflets violets pendant la voix ; chaque frappe de caisse claire ou de cymbale allume une étoile sur une tête de traînée. Au retour de la batterie (23:02,4) les traînées se multiplient et accélèrent ; chaque kick fait briller leurs têtes et l'anneau du bord, avec un léger creux entre les kicks ; le roulement 23:20,8 → 23:25,8 les pousse au maximum et fait monter l'anneau. Dès 23:25 elles s'alignent sur les trois bras du Tourbillon qui arrive et se réchauffent vers l'orange. Les éclairs blancs-bleutés partent sur les frappes les plus fortes.**\n**▸ Saule**\n**Sur chaque coup fort (22:02,1, 23:06,5, 23:10,7, 23:13,8, 23:19,4, 23:22,5), une graine d'or monte du bord puis éclate en gerbe d'étincelles qui s'écartent, ralentissent et retombent vers le bord en saule pleureur. Le premier naît à l'angle de la dernière Colonne ; les suivants font le tour du dôme, de plus en plus haut et larges jusqu'à celui du roulement, près du sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Filantes**\n**• Chaque note lance un trait d'or qui file du sommet au bord, de plus en plus vite.**\n**▸ Nimbe**\n**• La voix allume une étoile violette au sommet.**\n**▸ Magma**\n**• Un peu de lave remonte au retour de la batterie.**\n_Son : groove à dominante médiums, moins dense._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -4208,7 +4608,7 @@
      {
       "n": "Étincelles",
       "pal": "fire",
-      "amount": 1.4,
+      "amount": 0.85,
       "band": "mid",
       "trail": 8
      },
@@ -4261,6 +4661,45 @@
       "on": "Pulsation audio",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "son": "guitar",
+      "poly": 5,
+      "gap": [
+       1322,
+       0.8,
+       1404,
+       0.3
+      ],
+      "speed": [
+       1322,
+       2.6,
+       1404,
+       6
+      ],
+      "tail": 2.6,
+      "level": 1.7,
+      "rim": 1
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "hot": 0.6,
+      "level": 0.9,
+      "top": 1,
+      "win": [
+       [
+        1382,
+        1414,
+        2
+       ]
+      ]
      }
     ]
    },
@@ -4269,12 +4708,12 @@
   {
    "id": "p01414",
    "num": "22",
-   "version": 3,
-   "hash": "6kik7knaa6",
+   "version": 4,
+   "hash": "2cdklle591f",
    "start": 1414,
    "end": 1529,
    "title": "Tourbillon de lave autour du dôme",
-   "descriptif": "[23:34 => 25:29] Tourbillon de lave autour du dôme\nTourbillon de lave. On est pris dans la lave qui tourne autour du dôme, parfois ralentie. Quand c'est moins saturé, le tourbillon se calme et l'effet va vers la brûlure d'un papier qui se consume.\n**Une bande de lave orange-jaune tourne autour du dôme, vitesse liée au rythme, parfois ralentie. Dans les moments moins saturés : « brûlure » qui se consume du bord vers le centre comme du papier.**\n**• Diversité : le tourbillon domine au début (jusqu'à 23:58) et à la fin (dès 25:06) et reste présent plus discrètement entre les deux ; entre-temps alternent de larges coulées lisses (vers 23:57-24:24), des flammes (vers 24:20-24:47) et des failles sur les gros kicks (vers 24:43-25:10), qui s'enchaînent en fondu.**\n**▸ Remous**\n**Les traînées d'étincelles des Sillages, déjà alignées sur les trois bras du tourbillon, deviennent des flammèches qui filent du centre vers le bord le long des bras ; chaque frappe de caisse claire en lance une de plus, chaque kick fait briller les bras (avec un léger creux entre les kicks) et un courant de lave tourne au bord en respirant avec la basse ; les aigus font scintiller les crêtes. Nombreuses et rapides au début, plus rares pendant les coulées, les flammes et les failles, elles ralentissent pendant la brûlure (25:02 → 25:12) où les frappes font jaillir des escarbilles du front qui se consume ; reflets violets pendant la voix (25:04). Les roulements les accélèrent ; le grand roulement final (25:10 → 25:29) les multiplie, puis les bras se redressent et les flammèches remontent du bord vers le centre pour annoncer les tunnels de la phase suivante.**\n**▸ Siphon**\n**Sur les coups forts (23:34,7, 23:50,9, 23:57,9, 24:08,2, 24:20,8, 24:36,1, 24:48,1, 24:56,0, 25:04,0, 25:12,9, 25:25,9), la lave jaillit au bord puis est aspirée en accélérant le long d'un bras du tourbillon ; le premier part à l'angle du dernier Saule, les suivants font le tour du dôme et vont de plus en plus près du centre, celui de 25:04 plus lent et moins chaud, le dernier jusqu'au sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : le plus dense et le plus brillant du mix (rythme très rapide, aigus maximum) jusqu'à 25:06._",
+   "descriptif": "[23:34 => 25:29] Tourbillon de lave autour du dôme\nTourbillon de lave. On est pris dans la lave qui tourne autour du dôme, parfois ralentie. Quand c'est moins saturé, le tourbillon se calme et l'effet va vers la brûlure d'un papier qui se consume.\n**Une bande de lave orange-jaune tourne autour du dôme, vitesse liée au rythme, parfois ralentie. Dans les moments moins saturés : « brûlure » qui se consume du bord vers le centre comme du papier.**\n**• Diversité : le tourbillon domine au début (jusqu'à 23:58) et à la fin (dès 25:06) et reste présent plus discrètement entre les deux ; entre-temps alternent de larges coulées lisses (vers 23:57-24:24), des flammes (vers 24:20-24:47) et des failles sur les gros kicks (vers 24:43-25:10), qui s'enchaînent en fondu.**\n**▸ Remous**\n**Les traînées d'étincelles des Sillages, déjà alignées sur les trois bras du tourbillon, deviennent des flammèches qui filent du centre vers le bord le long des bras ; chaque frappe de caisse claire en lance une de plus, chaque kick fait briller les bras (avec un léger creux entre les kicks) et un courant de lave tourne au bord en respirant avec la basse ; les aigus font scintiller les crêtes. Nombreuses et rapides au début, plus rares pendant les coulées, les flammes et les failles, elles ralentissent pendant la brûlure (25:02 → 25:12) où les frappes font jaillir des escarbilles du front qui se consume ; reflets violets pendant la voix (25:04). Les roulements les accélèrent ; le grand roulement final (25:10 → 25:29) les multiplie, puis les bras se redressent et les flammèches remontent du bord vers le centre pour annoncer les tunnels de la phase suivante.**\n**▸ Siphon**\n**Sur les coups forts (23:34,7, 23:50,9, 23:57,9, 24:08,2, 24:20,8, 24:36,1, 24:48,1, 24:56,0, 25:04,0, 25:12,9, 25:25,9), la lave jaillit au bord puis est aspirée en accélérant le long d'un bras du tourbillon ; le premier part à l'angle du dernier Saule, les suivants font le tour du dôme et vont de plus en plus près du centre, celui de 25:04 plus lent et moins chaud, le dernier jusqu'au sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Filantes**\n**• Des flammèches happées par le tourbillon tournent autour du dôme, de plus en plus vite.**\n**▸ Veines**\n**• Les barres penchées d'un seul côté restent claires : le réseau entier paraît tourner.**\n_Son : le plus dense et le plus brillant du mix (rythme très rapide, aigus maximum) jusqu'à 25:06._",
    "fx": {
     "palette": "fire",
     "fx": [
@@ -4321,7 +4760,7 @@
      },
      {
       "n": "Flammes",
-      "level": 0.7,
+      "level": 0.5,
       "speed": 0.9,
       "debrisMinS": 6,
       "win": [
@@ -4522,6 +4961,47 @@
       "on": "Tourbillon",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "helice",
+      "min": 0.55
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "gap": [
+       1414,
+       0.28,
+       1529,
+       0.2
+      ],
+      "poly": 6,
+      "speed": [
+       1414,
+       4,
+       1529,
+       6
+      ],
+      "tail": 1.5,
+      "swirl": 1.35,
+      "level": 1.9,
+      "col": "#FFE9A0",
+      "col2": "#FF5A00",
+      "win": [
+       [
+        1414,
+        1501,
+        2
+       ],
+       [
+        1511,
+        1529,
+        2
+       ]
+      ]
      }
     ]
    },
@@ -4530,12 +5010,12 @@
   {
    "id": "p01529",
    "num": "23",
-   "version": 4,
-   "hash": "gdwht0pp5",
+   "version": 5,
+   "hash": "20dw9b494ao",
    "start": 1529,
    "end": 1752,
    "title": "L'éruption se prépare : la lave remonte les tunnels",
-   "descriptif": "[25:29 => 29:12] L'éruption se prépare : la lave remonte les tunnels\nPhases rapides : l'éruption se prépare, la lave remonte les tunnels.\n**Réseau de tunnels orange qui s'allument sur le rythme, comme dans les premiers chapitres, avec remontée de la lumière du bord vers le centre. Les tunnels se remplissent du bas vers le haut du dôme (la lave remonte).**\n**• Rythme : pulsations plus calées sur les kicks ; battement général sur les gros kicks qui monte progressivement jusqu'à la fin de la phase.**\n**▸ Ascension**\n**Les flammèches du Remous, remontées vers le centre, deviennent des colonnes de lave qui remontent du bord vers le sommet : d'abord quelques colonnes le long des trois bras du tourbillon, puis de plus en plus (6 à 36) tout autour du dôme. Le niveau de la lave monte au fil de la phase, poussé par crans sur les roulements ; chaque kick envoie une pulsation qui file du bord jusqu'à la tête des colonnes (avec un léger creux entre les kicks), la basse épaissit le remplissage, chaque frappe de caisse claire fait éclater une bulle dans une colonne, les aigus font scintiller les têtes, reflets violets sur la voix (27:20 → 27:40, 27:57 → 28:04). Pendant le passage sans basse de 27:13 la lave recule et s'amincit ; à partir de 28:58 elle se refroidit en rouge sombre, le dernier roulement (29:03 → 29:08) la pousse jusqu'au sommet, puis elle se fige pour la limace de la phase suivante.**\n**▸ Afflux**\n**Sur 17 coups forts (25:29,3, 25:39,9, 25:44,7, 26:02,8, 26:24,6, 26:47,4, 26:56,9, 27:06,1, 27:13,1, 27:22,8, 27:27,0, 27:39,6, 27:59,4, 28:05,4, 28:38,5, 28:43,4, 28:58,2), un éclat jaillit au bord puis la lave gicle dans une colonne dont la tête s'embrase ; le premier repart de l'angle du dernier Siphon, les suivants font le tour du dôme et montent de plus en plus haut, celui de 27:13 plus petit et moins chaud, le dernier jusqu'au sommet en refroidissant.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : plateau d'intensité, baisse brève vers 27:00–27:30 puis graves à nouveau très forts._",
+   "descriptif": "[25:29 => 29:12] L'éruption se prépare : la lave remonte les tunnels\nPhases rapides : l'éruption se prépare, la lave remonte les tunnels.\n**Réseau de tunnels orange qui s'allument sur le rythme, comme dans les premiers chapitres, avec remontée de la lumière du bord vers le centre. Les tunnels se remplissent du bas vers le haut du dôme (la lave remonte).**\n**• Rythme : pulsations plus calées sur les kicks ; battement général sur les gros kicks qui monte progressivement jusqu'à la fin de la phase.**\n**▸ Ascension**\n**Les flammèches du Remous, remontées vers le centre, deviennent des colonnes de lave qui remontent du bord vers le sommet : d'abord quelques colonnes le long des trois bras du tourbillon, puis de plus en plus (6 à 36) tout autour du dôme. Le niveau de la lave monte au fil de la phase, poussé par crans sur les roulements ; chaque kick envoie une pulsation qui file du bord jusqu'à la tête des colonnes (avec un léger creux entre les kicks), la basse épaissit le remplissage, chaque frappe de caisse claire fait éclater une bulle dans une colonne, les aigus font scintiller les têtes, reflets violets sur la voix (27:20 → 27:40, 27:57 → 28:04). Pendant le passage sans basse de 27:13 la lave recule et s'amincit ; à partir de 28:58 elle se refroidit en rouge sombre, le dernier roulement (29:03 → 29:08) la pousse jusqu'au sommet, puis elle se fige pour la limace de la phase suivante.**\n**▸ Afflux**\n**Sur 17 coups forts (25:29,3, 25:39,9, 25:44,7, 26:02,8, 26:24,6, 26:47,4, 26:56,9, 27:06,1, 27:13,1, 27:22,8, 27:27,0, 27:39,6, 27:59,4, 28:05,4, 28:38,5, 28:43,4, 28:58,2), un éclat jaillit au bord puis la lave gicle dans une colonne dont la tête s'embrase ; le premier repart de l'angle du dernier Siphon, les suivants font le tour du dôme et montent de plus en plus haut, celui de 27:13 plus petit et moins chaud, le dernier jusqu'au sommet en refroidissant.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Magma**\n**• La lave gagne couronne après couronne, du bord jusqu'au sommet, sur toute la phase.**\n**▸ Nimbe**\n**• La voix en violet, au sommet.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : plateau d'intensité, baisse brève vers 27:00–27:30 puis graves à nouveau très forts._",
    "fx": {
     "palette": "lava",
     "fx": [
@@ -4554,7 +5034,7 @@
       "ct": 0.6,
       "dir": "up",
       "pal": "lava",
-      "level": 0.9,
+      "level": 0.65,
       "beat": 0.7
      },
      {
@@ -4760,6 +5240,56 @@
       "cover": 0.4,
       "cmin": 0.18,
       "dip": 0.2
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "axes",
+      "min": [
+       1529,
+       0.4,
+       1745,
+       0.65
+      ]
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.3,
+      "hot": 0.8,
+      "top": [
+       1540,
+       3,
+       1745,
+       0
+      ],
+      "bass": 1.2,
+      "cool": [
+       1738,
+       1752
+      ]
+     },
+     {
+      "n": "Nimbe",
+      "lag": 0.047,
+      "win": [
+       [
+        1640,
+        1651,
+        1
+       ],
+       [
+        1652,
+        1660,
+        1
+       ],
+       [
+        1677,
+        1684,
+        1
+       ]
+      ]
      }
     ]
    },
@@ -4768,12 +5298,12 @@
   {
    "id": "p01752",
    "num": "24",
-   "version": 3,
-   "hash": "1xeb4b38yau",
+   "version": 4,
+   "hash": "1ok3yg9t0hn",
    "start": 1752,
    "end": 1932,
    "title": "Limace : un front rouge sombre qui brûle les pierres",
-   "descriptif": "[29:12 => 32:12] Limace : un front rouge sombre qui brûle les pierres\nPhases lentes : la lave rouge sombre progresse doucement en brûlant des pierres, comme une limace un peu plus rapide.\n**Front rouge sombre qui avance lentement le long des barres en laissant de petites braises ; rythme porté par les graves seuls.**\n**• Rythme : un peu plus de suivi des kicks dans les pulsations.**\n**▸ Limace**\n**Les colonnes figées de l'Ascension s'éteignent en braises, et du sommet part un front rouge sombre en plusieurs langues qui rampe le long des barres jusqu'au bord (atteint à 31:58), en laissant derrière lui de petites braises et des pierres qui couvent. Chaque kick le fait avancer d'un cran (une contraction parcourt son corps, avec un léger creux entre les kicks), les roulements le poussent plus vite et il accélère au fil de la phase ; la basse épaissit son corps, il ralentit et s'amincit quand les graves se coupent (29:28 → 29:36, 30:36 → 31:04) ; chaque frappe de caisse claire fait éclater une pierre sur le front ; reflets violets sur la voix (30:39 → 31:01). À partir de 31:52 la lave s'accumule au bord et chauffe pour l'éboulement de la phase suivante.**\n**▸ Calcine**\n**Sur 15 coups forts (29:14,6, 29:29,4, 29:41,8, 30:01,5, 30:06,7, 30:19,9, 30:31,0, 30:53,1, 31:02,6, 31:09,6, 31:15,1, 31:38,5, 31:42,7, 31:53,2, 31:57,0), une pierre atteinte par le front de la Limace s'embrase : contour qui flambe, éclats projetés, puis braise ; elles font le tour du dôme et grandissent au fil de la phase, plus petites et moins chaudes sans basse, la dernière au bord.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n_Son : médiums et aigus presque absents (son filtré), seuls graves et rythme restent ; coupure des graves vers 30:40._",
+   "descriptif": "[29:12 => 32:12] Limace : un front rouge sombre qui brûle les pierres\nPhases lentes : la lave rouge sombre progresse doucement en brûlant des pierres, comme une limace un peu plus rapide.\n**Front rouge sombre qui avance lentement le long des barres en laissant de petites braises ; rythme porté par les graves seuls.**\n**• Rythme : un peu plus de suivi des kicks dans les pulsations.**\n**▸ Limace**\n**Les colonnes figées de l'Ascension s'éteignent en braises, et du sommet part un front rouge sombre en plusieurs langues qui rampe le long des barres jusqu'au bord (atteint à 31:58), en laissant derrière lui de petites braises et des pierres qui couvent. Chaque kick le fait avancer d'un cran (une contraction parcourt son corps, avec un léger creux entre les kicks), les roulements le poussent plus vite et il accélère au fil de la phase ; la basse épaissit son corps, il ralentit et s'amincit quand les graves se coupent (29:28 → 29:36, 30:36 → 31:04) ; chaque frappe de caisse claire fait éclater une pierre sur le front ; reflets violets sur la voix (30:39 → 31:01). À partir de 31:52 la lave s'accumule au bord et chauffe pour l'éboulement de la phase suivante.**\n**▸ Calcine**\n**Sur 15 coups forts (29:14,6, 29:29,4, 29:41,8, 30:01,5, 30:06,7, 30:19,9, 30:31,0, 30:53,1, 31:02,6, 31:09,6, 31:15,1, 31:38,5, 31:42,7, 31:53,2, 31:57,0), une pierre atteinte par le front de la Limace s'embrase : contour qui flambe, éclats projetés, puis braise ; elles font le tour du dôme et grandissent au fil de la phase, plus petites et moins chaudes sans basse, la dernière au bord.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n**▸ Chenaux**\n**• Des langues de lave rouge sombre rampent du sommet au bord, en près de trois minutes.**\n**▸ Embruns**\n**• Des pierres éclatent en braises, de plus en plus près du bord.**\n_Son : médiums et aigus presque absents (son filtré), seuls graves et rythme restent ; coupure des graves vers 30:40._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -4786,7 +5316,7 @@
       "n": "Pulsation audio",
       "ct": 1,
       "pal": "ember",
-      "level": 0.8,
+      "level": 0.45,
       "beat": 0.5
      },
      {
@@ -4888,6 +5418,44 @@
       "on": "Braises",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "from": 1738,
+      "to": 1800,
+      "every": 9,
+      "speed": [
+       1738,
+       0.031,
+       1800,
+       0.044
+      ],
+      "feed": 230,
+      "gap": 2,
+      "pts": [
+       [
+        0,
+        9
+       ]
+      ],
+      "level": 1.25
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 2.4,
+      "minS": 2,
+      "poly": 1,
+      "lv": [
+       1752,
+       1,
+       1918,
+       4
+      ],
+      "level": 0.8,
+      "col": "#FFB45A",
+      "col2": "#8A1500"
      }
     ]
    },
@@ -4896,12 +5464,12 @@
   {
    "id": "p01932",
    "num": "25",
-   "version": 4,
-   "hash": "1siyg4m3wm1",
+   "version": 5,
+   "hash": "wcvs9ybjh0",
    "start": 1932,
    "end": 1960,
    "title": "Éboulement puis éruption",
-   "descriptif": "[32:12 => 32:40] Éboulement puis éruption\nÉboulement puis éruption.\n**Coups de lumière sombres qui descendent du centre vers le bord ; puis éruption : front jaune-blanc du bord vers le centre.**\n**• Rythme : pulsations calées sur batterie et synthés ; battement général sur les gros kicks, plus marqué.**\n**▸ Éboulis**\n**La lave que la Limace a accumulée au bord forme une nappe qui monte par crans sur les trois roulements de kicks (32:13,6 → 32:20,8) et chauffe. Chaque kick détache un bloc sombre près du sommet, qui dévale vers le bord en accélérant (bord d'attaque plus chaud) et éclabousse la nappe à l'impact ; chaque kick fait aussi gonfler la nappe (avec un léger creux entre les kicks), la basse la fait respirer, les aigus font scintiller sa surface et chaque frappe de caisse claire soulève un peu de poussière sur les pentes. Quand les kicks s'espacent (32:25,9 → 32:30), la montée de caisse claire pousse la nappe vers le sommet : des veines de lave s'allument devant elle et chaque frappe en fait jaillir un éclat vers le centre, jusqu'à l'éruption de 32:30. Ensuite la nappe redescend au bord, des braises retombent du sommet et des langues de flammes naissent au bord, de plus en plus hautes, pour la forêt qui brûle.**\n**▸ Écroulement**\n**Sur les 4 coups forts (32:12,2, 32:15,8, 32:20,5, 32:23,6), un pan de croûte se fissure près du sommet, dévale un secteur du dôme et s'écrase dans la nappe du bord pile sur le coup : éclair et éclaboussure de lave qui remonte. Le premier part de l'angle de la dernière Calcine, les suivants font le tour du dôme, de plus en plus larges et partis de plus haut, le dernier du sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir.**\n_Son : bref pic d'énergie (graves puissants) vers 32:30._",
+   "descriptif": "[32:12 => 32:40] Éboulement puis éruption\nÉboulement puis éruption.\n**Coups de lumière sombres qui descendent du centre vers le bord ; puis éruption : front jaune-blanc du bord vers le centre.**\n**• Rythme : pulsations calées sur batterie et synthés ; battement général sur les gros kicks, plus marqué.**\n**▸ Éboulis**\n**La lave que la Limace a accumulée au bord forme une nappe qui monte par crans sur les trois roulements de kicks (32:13,6 → 32:20,8) et chauffe. Chaque kick détache un bloc sombre près du sommet, qui dévale vers le bord en accélérant (bord d'attaque plus chaud) et éclabousse la nappe à l'impact ; chaque kick fait aussi gonfler la nappe (avec un léger creux entre les kicks), la basse la fait respirer, les aigus font scintiller sa surface et chaque frappe de caisse claire soulève un peu de poussière sur les pentes. Quand les kicks s'espacent (32:25,9 → 32:30), la montée de caisse claire pousse la nappe vers le sommet : des veines de lave s'allument devant elle et chaque frappe en fait jaillir un éclat vers le centre, jusqu'à l'éruption de 32:30. Ensuite la nappe redescend au bord, des braises retombent du sommet et des langues de flammes naissent au bord, de plus en plus hautes, pour la forêt qui brûle.**\n**▸ Écroulement**\n**Sur les 4 coups forts (32:12,2, 32:15,8, 32:20,5, 32:23,6), un pan de croûte se fissure près du sommet, dévale un secteur du dôme et s'écrase dans la nappe du bord pile sur le coup : éclair et éclaboussure de lave qui remonte. Le premier part de l'angle de la dernière Calcine, les suivants font le tour du dôme, de plus en plus larges et partis de plus haut, le dernier du sommet.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir.**\n**▸ Chenaux**\n**• L'éboulement : des coulées rouges dévalent du sommet au bord.**\n**▸ Magma**\n**• À 32:30, l'éruption : la lave remonte d'un coup jusqu'au sommet.**\n_Son : bref pic d'énergie (graves puissants) vers 32:30._",
    "fx": {
     "palette": "fire",
     "fx": [
@@ -4967,6 +5535,45 @@
       "on": "Jaillissement de lave",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "from": 1931,
+      "to": 1944,
+      "every": 1.1,
+      "speed": 3.2,
+      "feed": 1.2,
+      "gap": 0.4,
+      "pts": [
+       [
+        0,
+        9
+       ]
+      ],
+      "level": 1.3,
+      "win": [
+       [
+        1932,
+        1946,
+        1
+       ]
+      ]
+     },
+     {
+      "n": "Magma",
+      "lag": 0.047,
+      "level": 1.7,
+      "hot": 1,
+      "jets": 1.6,
+      "top": 0,
+      "win": [
+       [
+        1950,
+        1960,
+        0.4
+       ]
+      ]
      }
     ]
    },
@@ -5093,12 +5700,12 @@
   {
    "id": "p02210",
    "num": "28",
-   "version": 3,
-   "hash": "2ar6qxu6v1c",
+   "version": 4,
+   "hash": "29tg16rgehl",
    "start": 2210,
    "end": 2268,
    "title": "La lave ralentit et rougit, l'océan approche",
-   "descriptif": "[36:50 => 37:48] La lave ralentit et rougit, l'océan approche\nLa lave ralentit, devient plus rouge qu'orangée, forme des coulées qui commencent lentement à atteindre l'océan, embrasant parfois un arbre ou deux de la côte.\n**Coulées plus rouges qu'orange vers le bord du dôme ; un ou deux arbres qui s'embrasent (flash local jaune).**\n**• Rythme : un peu de suivi des kicks dans les pulsations.**\n**▸ Épanche**\n**La lave ralentit et rougit : six coulées partent du sommet l'une après l'autre sur les coups forts et descendent vers le bord d'un cran à chaque kick, de plus en plus lentement ; la tête passe de l'orange au rouge, une frappe de caisse claire fait éclater une tête, les graves ponctuels gonflent la traîne, les roulements poussent et réchauffent. Chaque coulée touche la côte sur un coup fort et s'y étale ; à la fin elles s'assombrissent en traînes sur les lignes où partent les premiers torrents de la phase suivante.**\n**▸ Embrase**\n**Quand une coulée touche la côte, un arbre du bord s'embrase : une lueur monte le long du tronc, il s'enflamme d'un coup (flash local jaune) pile sur le coup fort, puis brûle et s'éteint (deux arbres).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n_Son : le son s'allège, graves ponctuels, peu d'aigus._",
+   "descriptif": "[36:50 => 37:48] La lave ralentit et rougit, l'océan approche\nLa lave ralentit, devient plus rouge qu'orangée, forme des coulées qui commencent lentement à atteindre l'océan, embrasant parfois un arbre ou deux de la côte.\n**Coulées plus rouges qu'orange vers le bord du dôme ; un ou deux arbres qui s'embrasent (flash local jaune).**\n**• Rythme : un peu de suivi des kicks dans les pulsations.**\n**▸ Épanche**\n**La lave ralentit et rougit : six coulées partent du sommet l'une après l'autre sur les coups forts et descendent vers le bord d'un cran à chaque kick, de plus en plus lentement ; la tête passe de l'orange au rouge, une frappe de caisse claire fait éclater une tête, les graves ponctuels gonflent la traîne, les roulements poussent et réchauffent. Chaque coulée touche la côte sur un coup fort et s'y étale ; à la fin elles s'assombrissent en traînes sur les lignes où partent les premiers torrents de la phase suivante.**\n**▸ Embrase**\n**Quand une coulée touche la côte, un arbre du bord s'embrase : une lueur monte le long du tronc, il s'enflamme d'un coup (flash local jaune) pile sur le coup fort, puis brûle et s'éteint (deux arbres).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations.**\n**▸ Chenaux**\n**• Des coulées rouges, de plus en plus lentes, s'arrêtent là où la mer approche.**\n**▸ Veines**\n**• Un réseau de veines reste clair et la croûte s'assombrit entre elles ; chaque kick la fait rougeoyer.**\n_Son : le son s'allège, graves ponctuels, peu d'aigus._",
    "fx": {
     "palette": "ember",
     "fx": [
@@ -5117,7 +5724,7 @@
       "n": "Pulsation audio",
       "ct": 1,
       "pal": "ember",
-      "level": 0.5,
+      "level": 0.3,
       "beat": 0.25
      },
      {
@@ -5231,6 +5838,43 @@
       "cover": 0.4,
       "cmin": 0.18,
       "dip": 0.2
+     },
+     {
+      "n": "Veines",
+      "lag": 0.047,
+      "layer": "mod",
+      "net": "axes",
+      "min": 0.35
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "from": 2200,
+      "to": 2262,
+      "every": 5,
+      "speed": [
+       2200,
+       0.42,
+       2262,
+       0.13
+      ],
+      "feed": 30,
+      "sink": 1,
+      "pts": [
+       [
+        2210,
+        5.5
+       ],
+       [
+        2245,
+        4.6
+       ],
+       [
+        2268,
+        4.2
+       ]
+      ],
+      "level": 1.4
      }
     ]
    },
@@ -5293,12 +5937,12 @@
   {
    "id": "p02340",
    "num": "30",
-   "version": 3,
-   "hash": "20gyqkpvdu7",
+   "version": 4,
+   "hash": "w3nwbzdji3",
    "start": 2340,
    "end": 2485,
    "title": "Lave et océan : le chaud rencontre le froid",
-   "descriptif": "[39:00 => 41:25] Lave et océan : le chaud rencontre le froid\nLa lave rouge sombre s'écoule dans l'océan. Elle rencontre le bleu, des touches violettes, se fige, repart, bulle, comme dans la réalité. Impacts du froid et du chaud.\n**Rouge sombre qui s'écoule vers le bord et rencontre bleus et touches violettes : zones qui se figent (gris-bleu) puis repartent, petites bulles blanc-bleu ; contraste chaud / froid.**\n**• Rythme : les pulsations bleutées suivent un peu plus les kicks.**\n**▸ Trempe**\n**Les torrents de la phase précédente continuent de descendre, d'un cran à chaque kick, jusqu'à la côte ; la mer gagne du bord vers le sommet au fil de la phase et la lave qui y plonge passe du rouge au violet puis au gris-bleu. Au-delà de la côte, une croûte se fige et s'épaissit ; ses fissures se rallument quand la batterie roule (la lave repart, la côte recule un instant) et flambent sur les coups forts. Chaque kick envoie une houle bleue du bord jusqu'à la côte (avec un léger creux entre les kicks), chaque frappe fait éclater une petite bulle claire à la côte, la basse réchauffe la lave, la voix pose des touches violettes sur la ligne de contact, les aigus font scintiller la croûte. Certains torrents se figent puis repartent, de plus en plus figés vers la fin ; au retour de la basse (41:12), le sommet se réchauffe pour la collision de la phase suivante.**\n**▸ Coussin**\n**Sur les coups forts, un lobe de lave enfle à la côte, crève pile sur le coup en lâchant un anneau de bulles claires vers la mer, puis sa peau se trempe (orange, violet, gris-bleu) et s'efface ; les lobes font le tour du dôme et grossissent au fil de la phase (16 occurrences).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations ; les creux de la houle tombent au noir, seules les crêtes restent claires.**\n_Son : plateau calme et constant, densité rythmique la plus basse depuis le début._",
+   "descriptif": "[39:00 => 41:25] Lave et océan : le chaud rencontre le froid\nLa lave rouge sombre s'écoule dans l'océan. Elle rencontre le bleu, des touches violettes, se fige, repart, bulle, comme dans la réalité. Impacts du froid et du chaud.\n**Rouge sombre qui s'écoule vers le bord et rencontre bleus et touches violettes : zones qui se figent (gris-bleu) puis repartent, petites bulles blanc-bleu ; contraste chaud / froid.**\n**• Rythme : les pulsations bleutées suivent un peu plus les kicks.**\n**▸ Trempe**\n**Les torrents de la phase précédente continuent de descendre, d'un cran à chaque kick, jusqu'à la côte ; la mer gagne du bord vers le sommet au fil de la phase et la lave qui y plonge passe du rouge au violet puis au gris-bleu. Au-delà de la côte, une croûte se fige et s'épaissit ; ses fissures se rallument quand la batterie roule (la lave repart, la côte recule un instant) et flambent sur les coups forts. Chaque kick envoie une houle bleue du bord jusqu'à la côte (avec un léger creux entre les kicks), chaque frappe fait éclater une petite bulle claire à la côte, la basse réchauffe la lave, la voix pose des touches violettes sur la ligne de contact, les aigus font scintiller la croûte. Certains torrents se figent puis repartent, de plus en plus figés vers la fin ; au retour de la basse (41:12), le sommet se réchauffe pour la collision de la phase suivante.**\n**▸ Coussin**\n**Sur les coups forts, un lobe de lave enfle à la côte, crève pile sur le coup en lâchant un anneau de bulles claires vers la mer, puis sa peau se trempe (orange, violet, gris-bleu) et s'efface ; les lobes font le tour du dôme et grossissent au fil de la phase (16 occurrences).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux entre les anneaux de la pulsation tombent au noir ; chaque braise respire avec la basse et retombe au noir entre ses pulsations ; les creux de la houle tombent au noir, seules les crêtes restent claires.**\n**▸ Océane**\n**• La mer bleu profond borde le dôme et gagne lentement ; elle recule un instant sur les coups forts.**\n**▸ Chenaux**\n**• Des canaux de lave rouge descendent vers la côte et s'y éteignent : les mêmes que dans la phase suivante.**\n**▸ Embruns**\n**• De petites gerbes d'écume bleue sur la côte.**\n_Son : plateau calme et constant, densité rythmique la plus basse depuis le début._",
    "fx": {
     "palette": "blue",
     "fx": [
@@ -5311,20 +5955,20 @@
       "n": "Pulsation audio",
       "ct": 1,
       "pal": "ocean",
-      "level": 0.5,
+      "level": 0.22,
       "beat": 0.35
      },
      {
       "n": "Vagues",
       "ct": 0.7,
-      "level": 0.4
+      "level": 0.22
      },
      {
       "n": "Trempe",
       "layer": "mod",
       "on": "Pulsation audio",
       "pal": "ember",
-      "level": 1.2,
+      "level": 0.75,
       "dip": 0.3,
       "ktau": 0.07,
       "beat": 1,
@@ -5407,6 +6051,84 @@
       "on": "Braises",
       "cover": 0.4,
       "cmin": 0.18
+     },
+     {
+      "n": "Océane",
+      "lag": 0.047,
+      "level": 1.2,
+      "pts": [
+       [
+        2340,
+        4.35
+       ],
+       [
+        2400,
+        3.95
+       ],
+       [
+        2470,
+        3.7
+       ],
+       [
+        2485,
+        3.6
+       ]
+      ],
+      "strong": [
+       2365.7,
+       2391.2,
+       2422.7,
+       2444.9
+      ],
+      "flow": 0.12,
+      "crust": 0.04,
+      "heat": 1,
+      "resid": 0
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "level": 1.6,
+      "pts": [
+       [
+        2340,
+        4.35
+       ],
+       [
+        2400,
+        3.95
+       ],
+       [
+        2470,
+        3.7
+       ],
+       [
+        2485,
+        3.6
+       ]
+      ],
+      "strong": [
+       2365.7,
+       2391.2,
+       2422.7,
+       2444.9
+      ],
+      "from": 2315,
+      "to": 2484,
+      "every": 3.8,
+      "speed": 0.2,
+      "feed": 34,
+      "sink": 1.2
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 1.6,
+      "poly": 1,
+      "lv": 4,
+      "level": 0.8,
+      "col": "#C4D3FF",
+      "col2": "#2B3FD0"
      }
     ]
    },
@@ -5415,119 +6137,144 @@
   {
    "id": "p02485",
    "num": "31",
-   "version": 3,
-   "hash": "1mb11yvjfdg",
+   "version": 4,
+   "hash": "18qvdel5v39",
    "start": 2485,
    "end": 2595,
    "title": "L'océan absorbe la lave",
-   "descriptif": "[41:25 => 43:15] L'océan absorbe la lave\nProgressivement, le bleu de l'océan absorbe la lave.\n**Le bleu gagne du bord vers le centre et le rouge recule : même scène de collision lave-eau qu'en phase 33 (voir cette phase), avec nettement plus de lave (coulées plus fréquentes et plus étendues, plus de résidus).**\n**▸ Engloutit**\n**La côte de la phase précédente continue de gagner, du bord vers le sommet, jusqu'à recouvrir tout le dôme en fin de phase ; derrière elle, le cœur de lave du sommet se resserre et refroidit (la basse le réchauffe). Chaque kick envoie une houle bleue du bord jusqu'à la côte, plus ample quand la batterie joue, avec un léger creux entre les kicks ; chaque frappe fait éclater une bulle claire à la côte ; le roulement et les coups forts font reculer la mer un instant et rallument les fissures de la ligne de contact. Quand le son devient sourd (41:35), la côte se brouille et ne scintille plus. Après le dernier rythme plein, le rouge ne bat plus que par pulsions lentes au sommet, à chaque mesure, pour la phase sous l'eau.**\n**▸ Engouffre**\n**Sur les deux coups forts, une poche de lave gonfle à la côte pendant que l'eau se referme sur elle ; pile sur le coup, bouffée de vapeur, la poche se fige et une houle repart vers le large (la seconde, plus grande, près du sommet).**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux de la houle tombent au noir, seules les crêtes restent claires.**\n_Son : le son devient sourd, étouffé, presque sans aigus (comme sous l'eau) à partir de 41:35._",
+   "descriptif": "[41:25 => 43:15] L'océan absorbe la lave\nProgressivement, le bleu de l'océan absorbe la lave.\n**Le bleu gagne du bord vers le centre et le rouge recule : même scène de collision lave-eau qu'en phase 33 (voir cette phase), avec nettement plus de lave (coulées plus fréquentes et plus étendues, plus de résidus).**\n**▸ Engouffre**\n**Sur les deux coups forts, une poche de lave gonfle à la côte pendant que l'eau se referme sur elle ; pile sur le coup, bouffée de vapeur, la poche se fige et une houle repart vers le large (la seconde, plus grande, près du sommet).**\n**▸ Chenaux**\n**• Des canaux de lave rouge naissent au sommet et descendent lentement vers le bord, d'un cran à chaque grand kick ; là où ils plongent dans la mer, ils bouillonnent, virent au violet puis au gris-bleu et disparaissent.**\n**▸ Océane**\n**• La mer bleu profond gagne du bord vers le sommet, chaque kick y lance une houle ; elle recule un instant sur les deux coups forts ; des restes de lave rougeoient sous l'eau. À la fin, le sommet ne bat plus que par pulsions rouges lentes.**\n**▸ Embruns**\n**• Les frappes font éclater des gerbes d'écume sur la côte.**\n**▸ Filantes**\n**• Des bulles claires remontent vers le sommet.**\n_Son : le son devient sourd, étouffé, presque sans aigus (comme sous l'eau) à partir de 41:35._",
    "fx": {
     "palette": "blue",
     "fx": [
      {
-      "n": "Vagues",
-      "ct": 0.7,
-      "level": 0.9
-     },
-     {
-      "n": "Collision lave-eau",
-      "t0": 2485,
-      "repeats": 5,
-      "period": 22,
-      "spread": 20,
-      "reach": 0.78,
-      "fade": 12,
-      "seepEvery": 5,
-      "tips": 1.8,
-      "gain": 1.1
-     },
-     {
-      "n": "Pulsation audio",
-      "ct": 0.6,
-      "pal": "ocean",
-      "level": 0.4
-     },
-     {
-      "n": "Engloutit",
-      "layer": "mod",
-      "on": "Pulsation audio",
-      "pal": "ember",
-      "level": 1,
-      "dip": 0.3,
-      "ktau": 0.07,
-      "beat": 1,
-      "t0": 2485,
-      "t1": 2595,
+      "n": "Océane",
+      "lag": 0.047,
+      "level": 1.35,
       "pts": [
        [
         2485,
-        0.6
+        3.6
        ],
        [
         2497,
-        0.56
+        3.3
        ],
        [
         2509,
-        0.46
+        2.9
        ],
        [
         2549,
-        0.32
-       ],
-       [
-        2561,
-        0.24
+        2.5
        ],
        [
         2569,
-        0.16
+        1.7
        ],
        [
         2581,
-        0.06
+        1
        ],
        [
         2595,
-        0
+        0.15
        ]
       ],
-      "drums": [
-       [
-        2497,
-        2509
-       ],
-       [
-        2549,
-        2569
-       ]
-      ],
-      "bassOn": [
-       [
-        2509,
-        2549
-       ],
-       [
-        2561,
-        2569
-       ]
-      ],
-      "mute": 2495,
       "strong": [
        2504.2,
        2560.4
       ],
-      "cool": 2565,
+      "flow": 0.12,
+      "crust": 0.05,
+      "heat": [
+       2485,
+       1,
+       2595,
+       0.35
+      ],
       "pulse0": 2570,
-      "per": 3.9
+      "per": 3.9,
+      "resid": 0.35,
+      "keep": 28
      },
      {
-      "n": "Pénombre",
-      "layer": "mod",
-      "on": "Vagues",
-      "cover": 0.4,
-      "cmin": 0.2,
-      "dip": 0.25
+      "n": "Chenaux",
+      "lag": 0.047,
+      "level": 1.6,
+      "pts": [
+       [
+        2485,
+        3.6
+       ],
+       [
+        2497,
+        3.3
+       ],
+       [
+        2509,
+        2.9
+       ],
+       [
+        2549,
+        2.5
+       ],
+       [
+        2569,
+        1.7
+       ],
+       [
+        2581,
+        1
+       ],
+       [
+        2595,
+        0.15
+       ]
+      ],
+      "strong": [
+       2504.2,
+       2560.4
+      ],
+      "from": 2458,
+      "to": 2582,
+      "every": 3.8,
+      "speed": [
+       2458,
+       0.2,
+       2582,
+       0.15
+      ],
+      "feed": 34,
+      "sink": 1.5
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "son": "other",
+      "poly": 1,
+      "gap": 1.5,
+      "lv": [
+       2485,
+       4,
+       2590,
+       1
+      ],
+      "level": 0.8,
+      "col": "#C4D3FF",
+      "col2": "#2B3FD0"
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "up": 1,
+      "son": "other",
+      "poly": 2,
+      "gap": 1.9,
+      "speed": 2.8,
+      "tail": 1.1,
+      "level": 0.7,
+      "col": "#C4D3FF",
+      "col2": "#2F55FF"
      }
     ]
    },
@@ -5536,19 +6283,19 @@
   {
    "id": "p02595",
    "num": "32",
-   "version": 3,
-   "hash": "1zy7jge5n8j",
+   "version": 4,
+   "hash": "zas745lbe1",
    "start": 2595,
    "end": 2700,
    "title": "Sous l'eau : vagues lentes, restes de lave",
-   "descriptif": "[43:15 => 45:00] Sous l'eau : vagues lentes, restes de lave\nOn finit sous l'eau, le dôme joue avec la magie des vagues.\n**Ondulations bleues lentes (vagues) qui traversent le dôme ; reflets bleu-vert et violet. Même scène de collision lave-eau que dans la phase 33, avec un peu plus de lave qu'en phase 33 mais moins qu'en phase 31.**\n**• Ajout très léger : pulsation bleutée discrète calée sur la batterie.**\n**▸ Résidus**\n**Sous l'eau, des poches de lave (restes) apparaissent une à une autour du dôme (jusqu'à 9) et battent par pulsions lentes, une par mesure, dans la continuité de la phase précédente puis pile sur les coups forts : la pulsion part du cœur rouge du sommet et descend en anneau lent jusqu'aux poches, cerclées de violet. La basse fait respirer les poches, les roulements les rallument ; chaque kick envoie une houle bleue discrète du bord vers le centre (avec un léger creux entre les kicks), chaque frappe pose un reflet bleu-vert. Dans la grande montée (44:29), les poches remontent vers le sommet et le cœur grossit et chauffe, pour la collision de la lave par le haut du dôme à la phase suivante.**\n**▸ Fumerolle**\n**Sur sept coups forts, une poche chauffe puis crache pile sur le coup une colonne de bulles claires qui remonte vers le sommet ; la poche se trempe (violet, gris-bleu) ; les jets grandissent dans la montée.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux de la houle tombent au noir, seules les crêtes restent claires.**\n_Son : les graves reviennent, toujours peu d'aigus._",
+   "descriptif": "[43:15 => 45:00] Sous l'eau : vagues lentes, restes de lave\nOn finit sous l'eau, le dôme joue avec la magie des vagues.\n**Ondulations bleues lentes (vagues) qui traversent le dôme ; reflets bleu-vert et violet. Même scène de collision lave-eau que dans la phase 33, avec un peu plus de lave qu'en phase 33 mais moins qu'en phase 31.**\n**• Ajout très léger : pulsation bleutée discrète calée sur la batterie.**\n**▸ Résidus**\n**Sous l'eau, des poches de lave (restes) apparaissent une à une autour du dôme (jusqu'à 9) et battent par pulsions lentes, une par mesure, dans la continuité de la phase précédente puis pile sur les coups forts : la pulsion part du cœur rouge du sommet et descend en anneau lent jusqu'aux poches, cerclées de violet. La basse fait respirer les poches, les roulements les rallument ; chaque kick envoie une houle bleue discrète du bord vers le centre (avec un léger creux entre les kicks), chaque frappe pose un reflet bleu-vert. Dans la grande montée (44:29), les poches remontent vers le sommet et le cœur grossit et chauffe, pour la collision de la lave par le haut du dôme à la phase suivante.**\n**▸ Fumerolle**\n**Sur sept coups forts, une poche chauffe puis crache pile sur le coup une colonne de bulles claires qui remonte vers le sommet ; la poche se trempe (violet, gris-bleu) ; les jets grandissent dans la montée.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux de la houle tombent au noir, seules les crêtes restent claires.**\n**▸ Océane**\n**• Le bleu a tout recouvert ; des restes de lave rougeoient sous l'eau et le sommet bat en pulsions rouges lentes.**\n**▸ Filantes**\n**• Des bulles bleu clair remontent vers le sommet.**\n_Son : les graves reviennent, toujours peu d'aigus._",
    "fx": {
     "palette": "blue",
     "fx": [
      {
       "n": "Vagues",
       "ct": 0.7,
-      "level": 1
+      "level": 0.2
      },
      {
       "n": "Collision lave-eau",
@@ -5560,7 +6307,7 @@
       "fade": 12,
       "seepEvery": 6.5,
       "tips": 1.4,
-      "gain": 1
+      "gain": 0.55
      },
      {
       "n": "Pulsation audio",
@@ -5620,6 +6367,62 @@
       "cover": 0.4,
       "cmin": 0.2,
       "dip": 0.25
+     },
+     {
+      "n": "Océane",
+      "lag": 0.047,
+      "level": 1.1,
+      "pts": [
+       [
+        2485,
+        3.6
+       ],
+       [
+        2497,
+        3.3
+       ],
+       [
+        2509,
+        2.9
+       ],
+       [
+        2549,
+        2.5
+       ],
+       [
+        2569,
+        1.7
+       ],
+       [
+        2581,
+        1
+       ],
+       [
+        2595,
+        0.15
+       ],
+       [
+        2602,
+        0
+       ]
+      ],
+      "heat": 0.35,
+      "pulse0": 2570,
+      "per": 3.9,
+      "resid": 0.4,
+      "keep": 130
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "up": 1,
+      "gap": 1.9,
+      "poly": 3,
+      "speed": 2.2,
+      "tail": 1.1,
+      "level": 0.8,
+      "col": "#C4D3FF",
+      "col2": "#2F55FF"
      }
     ]
    },
@@ -5628,19 +6431,19 @@
   {
    "id": "p02700",
    "num": "33",
-   "version": 3,
-   "hash": "z16ueqb7bc",
+   "version": 4,
+   "hash": "1cws91z88sr",
    "start": 2700,
    "end": 2835,
    "title": "Magie des vagues : la lave se fond dans le bleu",
-   "descriptif": "[45:00 => 47:15] Magie des vagues : la lave se fond dans le bleu\nLe dôme joue avec la magie des vagues.\n**▸ Eau**\n**• Ajout très léger : pulsation bleutée discrète calée sur la batterie.**\n**• Bleu clair et écume blanche qui montent avec les aigus.**\n**▸ Lave**\n**• La lave rouge vif entre en collision avec l'eau par le haut du dôme (centre) : à son contact elle fonce (rouge vif, puis violet sombre) et se fond dans le bleu.**\n**• Quelques résidus de lave subsistent sous l'eau : de petits tunnels rougeoyants s'infiltrent délicatement jusqu'en bas du dôme (vers le bord).**\n**• La lave avance de façon asymétrique dans l'eau et rencontre des obstacles qu'elle contourne ; en bas du dôme il ne reste du rouge vif que des pointes aléatoires.**\n**• L'écoulement global de lave se produit plusieurs fois (4 coulées, environ toutes les 32 s).**\n**▸ Ressac**\n**Les poches de lave laissées par la phase précédente glissent vers le bas et se fondent dans le bleu (rouge, violet, bleu) pendant que la première coulée entre par le sommet. Chaque kick fait palpiter la lave encore vive et envoie une houle bleue du bord vers le centre (avec un léger creux entre les kicks), plus ample au fil de la phase et dans les roulements ; les coups forts font jaillir la lave. Chaque frappe fait grésiller la lave en écume là où elle touche l'eau, et pose un reflet bleu-vert. L'écume blanche des crêtes de vagues grandit avec le retour des aigus. La basse réchauffe la lave ; sans basse (46:36 → 46:52), la lave pâlit et l'écume domine. Dans la dernière partie, l'eau s'éclaircit et quelques braises rougeoient sous l'eau pour la phase suivante.**\n**▸ Rouleau**\n**Sur douze coups forts, une vague monte du bord vers le centre sur un côté du dôme, se creuse et se brise pile sur le coup en gerbe d'écume ; sous la brisure, une lueur de lave rouge vif fonce en violet puis se fond dans le bleu. Les vagues font le tour du dôme et vont de plus en plus loin vers le centre.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux de la houle tombent au noir, seules les crêtes restent claires.**\n_Son : les aigus reviennent peu à peu._",
+   "descriptif": "[45:00 => 47:15] Magie des vagues : la lave se fond dans le bleu\nLe dôme joue avec la magie des vagues.\n**▸ Eau**\n**• Ajout très léger : pulsation bleutée discrète calée sur la batterie.**\n**• Bleu clair et écume blanche qui montent avec les aigus.**\n**▸ Lave**\n**• La lave rouge vif entre en collision avec l'eau par le haut du dôme (centre) : à son contact elle fonce (rouge vif, puis violet sombre) et se fond dans le bleu.**\n**• Quelques résidus de lave subsistent sous l'eau : de petits tunnels rougeoyants s'infiltrent délicatement jusqu'en bas du dôme (vers le bord).**\n**• La lave avance de façon asymétrique dans l'eau et rencontre des obstacles qu'elle contourne ; en bas du dôme il ne reste du rouge vif que des pointes aléatoires.**\n**• L'écoulement global de lave se produit plusieurs fois (4 coulées, environ toutes les 32 s).**\n**▸ Ressac**\n**Les poches de lave laissées par la phase précédente glissent vers le bas et se fondent dans le bleu (rouge, violet, bleu) pendant que la première coulée entre par le sommet. Chaque kick fait palpiter la lave encore vive et envoie une houle bleue du bord vers le centre (avec un léger creux entre les kicks), plus ample au fil de la phase et dans les roulements ; les coups forts font jaillir la lave. Chaque frappe fait grésiller la lave en écume là où elle touche l'eau, et pose un reflet bleu-vert. L'écume blanche des crêtes de vagues grandit avec le retour des aigus. La basse réchauffe la lave ; sans basse (46:36 → 46:52), la lave pâlit et l'écume domine. Dans la dernière partie, l'eau s'éclaircit et quelques braises rougeoient sous l'eau pour la phase suivante.**\n**▸ Rouleau**\n**Sur douze coups forts, une vague monte du bord vers le centre sur un côté du dôme, se creuse et se brise pile sur le coup en gerbe d'écume ; sous la brisure, une lueur de lave rouge vif fonce en violet puis se fond dans le bleu. Les vagues font le tour du dôme et vont de plus en plus loin vers le centre.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. Chaque kick adoucit le contraste et relève le dôme, qui retombe lentement (environ une demi-seconde). La luminosité moyenne est plafonnée ; les events ne sont pas touchés. Le contraste est aussi dessiné dans les effets : les creux de la houle tombent au noir, seules les crêtes restent claires.**\n**▸ Océane**\n**• Quatre fois, la lave reprend le sommet, puis la mer se referme sur elle.**\n**▸ Chenaux**\n**• Des filets de lave s'infiltrent loin sous l'eau, virent au violet et fondent dans le bleu.**\n**▸ Embruns**\n**• Les frappes font éclater des gerbes d'écume.**\n_Son : les aigus reviennent peu à peu._",
    "fx": {
     "palette": "blue",
     "fx": [
      {
       "n": "Vagues",
       "ct": 0.7,
-      "level": 1
+      "level": 0.2
      },
      {
       "n": "Collision lave-eau",
@@ -5649,7 +6452,8 @@
       "period": 32,
       "spread": 26,
       "reach": 0.62,
-      "fade": 12
+      "fade": 12,
+      "gain": 0.5
      },
      {
       "n": "Étincelles",
@@ -5726,26 +6530,180 @@
       "cover": 0.4,
       "cmin": 0.2,
       "dip": 0.25
+     },
+     {
+      "n": "Océane",
+      "lag": 0.047,
+      "level": 1.1,
+      "pts": [
+       [
+        2700,
+        0.05
+       ],
+       [
+        2712,
+        1.3
+       ],
+       [
+        2728,
+        0.5
+       ],
+       [
+        2732,
+        0.3
+       ],
+       [
+        2744,
+        1.6
+       ],
+       [
+        2760,
+        0.5
+       ],
+       [
+        2764,
+        0.3
+       ],
+       [
+        2776,
+        1.7
+       ],
+       [
+        2792,
+        0.5
+       ],
+       [
+        2796,
+        0.3
+       ],
+       [
+        2808,
+        1.5
+       ],
+       [
+        2824,
+        0.2
+       ],
+       [
+        2835,
+        0
+       ]
+      ],
+      "flow": 0.2,
+      "crust": 0.06,
+      "heat": 0.9,
+      "resid": 0,
+      "col": "#0A2AD8",
+      "col2": "#2F7BFF",
+      "foam": "#DCEBFF"
+     },
+     {
+      "n": "Chenaux",
+      "lag": 0.047,
+      "level": 1.5,
+      "pts": [
+       [
+        2700,
+        0.05
+       ],
+       [
+        2712,
+        1.3
+       ],
+       [
+        2728,
+        0.5
+       ],
+       [
+        2732,
+        0.3
+       ],
+       [
+        2744,
+        1.6
+       ],
+       [
+        2760,
+        0.5
+       ],
+       [
+        2764,
+        0.3
+       ],
+       [
+        2776,
+        1.7
+       ],
+       [
+        2792,
+        0.5
+       ],
+       [
+        2796,
+        0.3
+       ],
+       [
+        2808,
+        1.5
+       ],
+       [
+        2824,
+        0.2
+       ],
+       [
+        2835,
+        0
+       ]
+      ],
+      "from": 2698,
+      "to": 2808,
+      "every": 3.4,
+      "speed": 0.26,
+      "feed": 22,
+      "sink": 2.6
+     },
+     {
+      "n": "Embruns",
+      "lag": 0.047,
+      "gap": 1.3,
+      "poly": 2,
+      "lv": [
+       2700,
+       4,
+       2835,
+       2
+      ],
+      "level": 0.9,
+      "col": "#F0F6FF",
+      "col2": "#3F7BFF"
      }
     ]
    },
-   "events": []
+   "events": [],
+   "curves": {
+    "f2700|Étincelles": [
+     [
+      2703.5,
+      1
+     ]
+    ]
+   }
   },
   {
    "id": "p02835",
    "num": "34",
-   "version": 3,
-   "hash": "9nfn4ybjx1",
+   "version": 4,
+   "hash": "rxn3zvsyy4",
    "start": 2835,
    "end": 2964,
    "title": "Abysses : les braises s'éteignent sous l'eau",
-   "descriptif": "[47:15 => 49:24] Abysses : les braises s'éteignent sous l'eau\nLa lave termine de rougeoyer comme les braises du début (phases 1 et 2), jusqu'à s'éteindre, mais cette fois sous l'eau : au début on est près de la surface, l'eau est claire et lumineuse, puis on s'enfonce de plus en plus vers le bleu sombre, jusqu'à l'extinction totale des feux.\n**▸ Braises**\n**• Les braises (avec leur cœur lumineux et les petits foyers) rougeoient comme dans les phases 1 et 2 et s'éteignent une à une, vues à travers l'eau (leur rouge se mêle au bleu).**\n**▸ Eau**\n**• L'eau bleue, claire et lumineuse au départ, s'assombrit progressivement vers le bleu sombre, puis s'éteint complètement : extinction totale des feux vers 49:15, en même temps que la fin du son.**\n**▸ Plongée**\n**On s'enfonce sous l'eau. Les braises que la phase précédente avait allumées sous l'eau glissent lentement jusqu'aux braises du début et s'y fondent. Autour de chaque braise encore vive, un halo violet puis bleu (son rouge se mêle à l'eau), qui gonfle avec la basse ; à chaque gonflement de la basse, les braises se ravivent et une onde de pression bleu sombre descend du sommet vers le bord. Au sommet, la lumière de la surface danse en reflets clairs et se retire peu à peu à mesure qu'on descend. Quand une braise s'éteint, une bulle s'en échappe et remonte vers le sommet ; chaque petit son isolé en lâche une aussi. La dernière braise garde une faible lueur jusqu'au dernier feu.**\n**▸ Exhalaison**\n**Sur trois gonflements de la basse (arrivée de la basse pleine, retour de la basse après le passage plus creux, puis au fond), une braise se gonfle et lâche pile sur le gonflement une courte file de bulles qui remontent en accélérant vers le sommet.**\n**▸ DernierFeu**\n**Fin du mix : la dernière braise se ranime une dernière fois sur l'ultime gonflement de la basse, puis fonce (rouge, violet, bleu) et s'éteint avec le son ; une dernière bulle s'en échappe, remonte jusqu'au sommet et y crève en un petit anneau pâle juste avant le silence.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n_Son : il ne reste que les graves, qui s'éteignent jusqu'au silence vers 49:15._",
+   "descriptif": "[47:15 => 49:24] Abysses : les braises s'éteignent sous l'eau\nLa lave termine de rougeoyer comme les braises du début (phases 1 et 2), jusqu'à s'éteindre, mais cette fois sous l'eau : au début on est près de la surface, l'eau est claire et lumineuse, puis on s'enfonce de plus en plus vers le bleu sombre, jusqu'à l'extinction totale des feux.\n**▸ Braises**\n**• Les braises (avec leur cœur lumineux et les petits foyers) rougeoient comme dans les phases 1 et 2 et s'éteignent une à une, vues à travers l'eau (leur rouge se mêle au bleu).**\n**▸ Eau**\n**• L'eau bleue, claire et lumineuse au départ, s'assombrit progressivement vers le bleu sombre, puis s'éteint complètement : extinction totale des feux vers 49:15, en même temps que la fin du son.**\n**▸ Plongée**\n**On s'enfonce sous l'eau. Les braises que la phase précédente avait allumées sous l'eau glissent lentement jusqu'aux braises du début et s'y fondent. Autour de chaque braise encore vive, un halo violet puis bleu (son rouge se mêle à l'eau), qui gonfle avec la basse ; à chaque gonflement de la basse, les braises se ravivent et une onde de pression bleu sombre descend du sommet vers le bord. Au sommet, la lumière de la surface danse en reflets clairs et se retire peu à peu à mesure qu'on descend. Quand une braise s'éteint, une bulle s'en échappe et remonte vers le sommet ; chaque petit son isolé en lâche une aussi. La dernière braise garde une faible lueur jusqu'au dernier feu.**\n**▸ Exhalaison**\n**Sur trois gonflements de la basse (arrivée de la basse pleine, retour de la basse après le passage plus creux, puis au fond), une braise se gonfle et lâche pile sur le gonflement une courte file de bulles qui remontent en accélérant vers le sommet.**\n**▸ DernierFeu**\n**Fin du mix : la dernière braise se ranime une dernière fois sur l'ultime gonflement de la basse, puis fonce (rouge, violet, bleu) et s'éteint avec le son ; une dernière bulle s'en échappe, remonte jusqu'au sommet et y crève en un petit anneau pâle juste avant le silence.**\n**▸ Pénombre**\n**• Le contraste suit la forme de l'animation : ses creux (entre les anneaux, les coulées, les braises) tombent au noir pur et ses parties vives restent intactes, de façon égale sur tout le dôme ; il est plus marqué dans les passages calmes et s'adoucit quand la basse et la batterie s'intensifient. La luminosité moyenne est plafonnée ; les events ne sont pas touchés.**\n**▸ Océane**\n**• La houle s'assombrit peu à peu jusqu'au noir.**\n**▸ Filantes**\n**• Des bulles de plus en plus rares remontent vers la surface.**\n_Son : il ne reste que les graves, qui s'éteignent jusqu'au silence vers 49:15._",
    "fx": {
     "palette": "blue",
     "fx": [
      {
       "n": "Vagues",
-      "level": 1,
+      "level": 0.5,
       "clear": 1,
       "dimT0": 2850,
       "dimT1": 2955
@@ -5797,6 +6755,51 @@
       "cover": 0.2,
       "cmin": 0.1,
       "dip": 0
+     },
+     {
+      "n": "Océane",
+      "lag": 0.047,
+      "level": 1,
+      "pts": [
+       [
+        0,
+        0
+       ]
+      ],
+      "heat": 0,
+      "resid": 0,
+      "fade": [
+       2845,
+       2945,
+       0
+      ],
+      "col": "#0A2AD8",
+      "col2": "#2F7BFF",
+      "foam": "#DCEBFF"
+     },
+     {
+      "n": "Filantes",
+      "lag": 0.047,
+      "up": 1,
+      "gap": [
+       2835,
+       2.5,
+       2940,
+       8
+      ],
+      "poly": 2,
+      "speed": 1.5,
+      "tail": 1.6,
+      "level": 0.8,
+      "col": "#DCEBFF",
+      "col2": "#2F55FF",
+      "win": [
+       [
+        2835,
+        2950,
+        3
+       ]
+      ]
      }
     ]
    },
