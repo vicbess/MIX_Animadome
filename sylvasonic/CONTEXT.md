@@ -67,7 +67,7 @@ Trois nouveaux types (banque Sky) : **Parade** (oiseau de paradis : éventail de
 
 ## Refonte « forêt, seconde génération » (19 déc. 2026, phases 1, 1b, 2, 2b, 3, 3b, 7, 16, 20 ; **validée par l'auteur le 19 déc. 2026**, les cris d'oiseaux (Chants) en particulier)
 ### Règles validées, à suivre pour les phases suivantes
-1. **Dessiner avec les barres et les nœuds du dôme**, jamais une image peinte par-dessus (elle se réduit à des points épars).
+1. **Dessiner avec les barres et les nœuds du dôme**, jamais une image peinte par-dessus (elle se réduit à des points épars), sauf pour un effet très organique et détaillé, comme un feuillage sous le vent (exception posée par l'auteur le 22 déc. 2026).
 2. **Donner autant que possible à chaque effet global ses propres barres** (rayons, couronnes ou bord), pour que les couches se lisent séparément.
 3. **1 à 3 éléments locaux à la fois**, chacun posé sur un nœud et ses barres.
 4. **Un instrument = un geste lumineux**, toujours le même dans tout le mix.
@@ -107,5 +107,55 @@ Demande de l'auteur : peu d'events, surtout là où l'image « fait vide ». 18 
 | Goutte | goutte depuis le sommet, ronds dans l'eau | 37:05 ; 37:47 ; 38:21 |
 Pour Goutte et Dominos, c'est l'impact (30 % et 25 % de la durée) qui tombe sur le son, pas le début. Trouver les vides : `tools/mesure-vide.js`.
 
+## Phases 1, 1b et 18 retouchées (22 déc. 2026 ; **18 validée par l'auteur**, 1 et 1b reprises deux fois, à juger)
+- **1 et 1b** : Canopée en mode `feuilles` (demande de l'auteur : « comme si de vraies petites feuilles bougeaient ») : petites feuilles en masses irrégulières qui dérivent, chaque feuille frémit à son rythme et montre son revers pâle sous les rafales, taches de soleil (`sun`). Reprise d'après une vidéo de vent dans les feuilles choisie par l'auteur (mesures image par image : 24 à 64 % de l'image bouge, 2 à 4 retournements par seconde selon le vent) : état du vent lent (calme → vent fort, 1 à 3 min), frémissement permanent dont la vitesse suit le vent, balancement des branches, bords des masses qui scintillent ; mesuré sur le dôme : 16-25 % (1) à 55 % (1b) de lumière qui bouge, 2 à 5 retournements/s. C'est l'exception « image détaillée » de la règle n° 1. Les palmes et les herbes ne sont plus dessinées dans ces phases.
+- **18** (Forêt mystérieuse, « pas assez lente et mystérieuse ») : plus sombre (lumière moyenne 0,18 → 0,10, noir 36-41 % → 40-56 %), un tiers de mouvement en moins ; Géants vert sapin sombre et or vieilli, lumière qui monte en 8 s ; orgue bleu nuit qui retombe bas après le paroxysme ; cloches plus rares (une toutes les 4,5 s au début, 1,6 s à la fin), résonance 5,5 s.
+- Seconde reprise de 1 et 1b (demandes de l'auteur) : couleurs adoucies (`sat` 0,62), teintes naturelles de feuillage seulement (vert jaune, olive, vert sombre bleuté : `tint`), feuillage qui couvre le dôme (`dens` 0,8, 21-30 % de noir : exception voulue à la règle des 40 %), frémissement plus lent (1,6 à 2,8 retournements/s). Réglage d'outil `fond:1` : le feuillage est posé derrière, les oiseaux, le saxophone et la fleur le **remplacent** au lieu de s'y ajouter.
+- **Transition feuilles → palmier** de 3:30 à 6:30 (phases 2 et 2b, `morph:[210,390]`) : les feuilles se retirent d'abord entre les palmes, puis sur les palmes, qui se dessinent à leur place ; teinte et force des feuilles gardées (`flook`, `lvf`) pour qu'il n'y ait aucun saut à 5:05.
+- Troisième retouche : feuilles irrégulières (longueur, écart, parfois chevauchées ou trouées, pointe décentrée, éclat propre à chaque feuille) au lieu de pointillés réguliers.
+- Sauvegarde : `clean/backups/avant-secondaires-20261222/` (même état de départ).
+
+## Accalmies de la techno tribale (22 déc. 2026, demande de l'auteur, à juger)
+- Six accalmies repérées sur la forme d'onde (−7 à −12 dB, basse et percussions coupées, médiums et aigus gardés) deviennent des sous-phases : 7b (21:41), 7d (22:54, la ronde revient à 23:11), 10b (23:59), 11 (26:07, entrée calme de 7 s), 11c (27:42), 11e (29:05) ; reprises : 7c, 10c, 11b, 11d, 11f (copies des effets du morceau). Pas d'autre accalmie dans 6, 6b et 12.
+- Vocabulaire commun des accalmies (un look) : la ronde s'efface en 3 s ; **Infini** lent (bandes en hélice qui montent, ou descendent pour la seconde accalmie d'un morceau) ; **Marais** (reflets lents au pied) ; **Stridule** ; grenouilles et oiseaux du morceau gardés ; couleurs du morceau, assombries (≈ 40 % de noir, 3 à 4 fois moins de mouvement).
+- Les variations d'intensité s008 à s012 (creux dans les cassures) sont supprimées : les sous-phases les remplacent. Sauvegarde : `clean/backups/avant-accalmies-20261222/`.
+
+## Anims secondaires (22 déc. 2026, à la demande de l'auteur, **à juger par l'auteur**)
+Le mix n'en avait aucune. Elles sont toutes tirées d'une primaire (variations d'intensité dans `layers.js`, ids `s001`…`s012`) et suivent la forme du morceau, que les primaires ne suivent pas : elles réagissent aux frappes, pas au volume.
+- **Cassures** (le son retombe, la batterie continue) : la primaire s'atténue de moitié, remonte dans les 6 dernières secondes et s'éclaire (×1,3) à la reprise. Phases 13:05 (Canopée), 14:30 (Sève, Claves), 21:30 (Transe), 23:17 (Transe, Peaux), 26:07 (Transe, Claves).
+- **Montées** : 09:41 (Saccade, Arpège jusqu'à la trap), 18:30 (Transe, Peaux, 18:30 → 18:55).
+- Écartées car déjà dessinées par les primaires : partie calme de 20:31 (Transe et Peaux entrent par leurs fenêtres), ralentissement de 32:45 (Vertige s'éteint par sa fenêtre), montée de 32:59 (Bricole grandit seule), éclat de 10:00 (Saccade trop rare). Les primaires qui suivent déjà le volume (Infra, Géants, Fontaine) n'en ont pas.
+- Mesures : creux −13 à −40 %, reprises +7 à +17 %, ni saut nouveau ni valeur invalide, noir inchangé. Sauvegarde : `clean/backups/avant-secondaires-20261222/`.
+
+## De la forêt millénaire à la fin : l'automne, puis le vert (22 déc. 2026, demande de l'auteur, **à juger**)
+- **Récit** : le feuillage de la phase 1 (`mode:'feuilles'`, `fond:1`) revient dans la phase 16, sombre entre les troncs, et tourne à l'automne feuille après feuille (`turn` : 0 → 35 % en 16, 60 % en 17, tout or, rouille et pourpre brun à la fin de 18). La phase 19 est le cœur de l'automne, puis le vert repousse de 43:18 à 43:52.
+- **Phase 17** : Infini passe du bleu violet à la rouille et l'or (`#7A2E0E` → `#F2B34A`), l'oiseau en blanc chaud. Même mouvement qu'avant.
+- **Phase 18** (validée le 22 déc.) : rien d'enlevé ni accéléré ; seul un feuillage très sombre s'ajoute derrière et s'efface devant l'orgue (39:50).
+- **Phase 20** : **feuillage verdoyant et calme** (consigne de l'auteur). Fontaine et Chœur gardés mais ralentis : une vague toutes les 3,2 s au lieu de 1,15 s, sans éclaboussure vive (`soft`), un halo toutes les 5 s au plus (`gap`, `att`), un seul oiseau. Mesure : moitié moins de mouvement, 7 fois moins de sauts de lumière.
+- **Secondaires** `s008` à `s012` (le feuillage suit le saxophone, l'orgue et les voix ; l'eau suit les chants). **Events** : `Chute` (feuilles mortes qui descendent en se balançant) à 38:34, 39:24, 40:36, 41:48, 42:54 et 43:21, de plus en plus nombreuses.
+- Sauvegarde : `clean/backups/avant-ambisonie-20261222/`.
+
 ### Notes de collaborateurs
 (à ajouter sous un titre `### Notes de <utilisateur>`)
+
+<!-- STYLE-MIX:DEBUT (géré par « Gérer ce Mix ») -->
+Règle : toute animation de ce mix respecte la description globale et s'inspire de ces couleurs et de leurs nuances (teinte à ±15°, variations de clarté, fondus doux entre couleurs voisines). Parts de lumière à viser : dominante ≈ 50 %, importante ≈ 25 %, tertiaire ≈ 15 %, accent ≈ 8 % (touches sur les détails), flash ≈ 2 % (uniquement éclats brefs et coups forts). Le descriptif d'une phase prévaut : une couleur qu'il nomme peut être utilisée même si elle n'est pas dans le nuancier.
+
+## Description globale du mix
+Une forêt tropicale vivante en 45:10 : oiseaux très spatialisés, électro, trap puis techno tribale. Le dôme est la canopée, vue d'en dessous.
+Déroulé : aube et matinée, oiseaux-synthés et trap (8:24), tourterelles (12:41), bois vivant (14:30), techno tribale, oiseaux de nuit, insectes, grenouilles (18:30), électro (32:59), forêt millénaire puis mystérieuse (36:23), fontaines et chants magiques (43:36).
+Chaque oiseau a sa couleur et son territoire. Sa lumière part d'où vient son chant : stéréo, ou position posée dans AMBISONIE.
+Un instrument = un geste, le même tout le mix : didgeridoo et voix sur les couronnes, saxophone ou flûte en ligne qui court, percussions en pulsations et rondes, synthés en cascades.
+Ce qui existe dans la nature doit se reconnaître : feuillage, troncs, eau, fleurs qui éclosent.
+Effets globaux (feuillage, nuit, eau) et locaux (oiseau, fleur, grenouille) restent séparés. Au plus 3 éléments locaux à la fois, environ 40 % du dôme en noir.
+Dessiner avec les barres et les nœuds, jamais avec une image peinte, sauf pour un effet très organique et détaillé (un feuillage sous le vent, par exemple). Chaque effet global a ses barres : rayons, couronnes ou bord.
+Feuillage vert, turquoise pâle au sommet, au plus 3 couleurs d'oiseaux par phase. La nuit : bleu-vert sombre, violet, blanc lunaire.
+Ambiance organique, qui respire, jamais agressive ; la techno tribale est dense mais reste une forêt.
+Chaque instrument part de son stem. Fondus entre phases, jamais abrupts.
+
+## Nuancier du mix
+Couleurs choisies : #2d6a4f, #95d5b2, #00a896, #4cc9f0, #caf0f8, #7209b7, #ff007f, #ffb703
+Rôles : dominante (≈ 50 %) #2d6a4f ; importante (≈ 25 %) #95d5b2 ; tertiaire (≈ 15 %) #00a896 ; accent (≈ 8 %) #4cc9f0, #caf0f8, #7209b7, #ff007f, #ffb703
+Nuances conseillées : #0b3014 #1a4d30 #2d6a4f #46816c #649387 | #6b926d #7fb38e #95d5b2 #afeed4 #cbffef | #00684c #00886f #00a896 #48bfb7 #7cd1d1 | #008b9b #1faac6 #4cc9f0 #80e0ff #b2f2ff | #8fafb0 #abcfd3 #caf0f8 #d8f8ff #dff6ff | #2b0074 #4c0098 #7209b7 #9038bf #a65cbc | #a00067 #d10075 #ff007f #ff5085 #ff8592 | #c17200 #e29300 #ffb703 #ffd857 #fff191
+
+<!-- STYLE-MIX:FIN -->
