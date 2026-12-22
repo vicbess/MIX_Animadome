@@ -8,8 +8,8 @@ Les **mix** de l'outil [ANIMADÔME](https://github.com/vicbess/ANIMADOME) : pour
 
 | Mix | Durée | État |
 |---|---|---|
-| `pyrobeats/` | 49:37 | scénario complet : 35 phases, 113 events |
-| `sylvasonic/` | 45:10 | 35 phases animées, 24 events dont 6 automatiques (leurs effets demandent l'outil en version **3.0.0** ou plus récente) |
+| `pyrobeats/` | 49:37 | scénario complet : 35 phases, 113 events, plus 363 ajoutés automatiquement |
+| `sylvasonic/` | 45:10 | 35 phases animées, 24 events dont 6 automatiques (placement des oiseaux et phases complètes : outil en version **3.1.0** ou plus récente) |
 
 Le bouton « publish phases » n'envoie que `<mix>/publish/` et `CONTEXT.md` : c'est là qu'est la version la plus récente des phases. Les autres fichiers d'un mix (descriptif, réglages, analyse du son) sont envoyés à part ; dernier envoi : 2026-12-22.
 
@@ -65,13 +65,13 @@ Chaque mix contient un fichier **CONTEXT.md** : le contexte à donner à une ses
 
 ## Ce qui reste local
 
-Ne sont pas versionnés : l'audio, les pistes séparées (`tracks/`), l'ambisonie (`ambisonie/`), l'historique des prompts de chacun (`prompts.jsonl`, `prompts-done.json`), les sauvegardes de nettoyage (`clean/backups/`) et les copies de secours (`*.bak.txt`).
+Ne sont pas versionnés : l'audio, la copie complète sans perte du mix (`mix-complet.flac`, d'où part l'ambisonie), les pistes séparées (`tracks/`, anciens lots dans `pistes-remplacees/`), l'ambisonie (`ambisonie/`), l'historique des prompts de chacun (`prompts.jsonl`, `prompts-done.json`), les sauvegardes de nettoyage (`clean/backups/`) et les copies de secours (`*.bak.txt`).
 
 ## Publier ses phases
 
 Le bouton **publish phases** (en haut de la page, à côté du choix du mix) publie **toutes les phases** du mix d'un coup dans `<mix>/publish/<utilisateur>_phases.json` puis l'envoie sur GitHub. Le nom d'utilisateur est **toujours en préfixe du fichier** : si deux personnes publient en même temps, chacune écrit dans son propre fichier et rien n'est écrasé.
 
-Chaque phase publiée contient son texte du descriptif, ses réglages d'effets, ses events (copies comprises) et son timing dans le mix, avec un numéro de version propre : il augmente seulement quand le contenu de la phase change. Le `CONTEXT.md` et la carte visuelle d'ambisonie partent avec, s'ils existent.
+Chaque phase publiée contient son texte du descriptif, ses réglages d'effets, ses events (copies comprises), ses variations et events automatiques (`layers.js`, depuis la version 3.1.0 de l'outil) et son timing dans le mix, avec un numéro de version propre : il augmente seulement quand le contenu de la phase change. Le `CONTEXT.md` et la carte visuelle d'ambisonie partent avec, s'ils existent.
 
 ## Récupérer une phase
 
