@@ -164,5 +164,39 @@ Un mix de 49:37 qui raconte une éruption volcanique : terre aride, braises qui 
 - Non touchées volontairement : 1 à 4, 8 à 12, 26, 27, 29.
 - `lag: .047` dans les nouveaux effets : retard connu du MP3 ; à enlever s'il est recalé.
 
+## Secondaires revues après le passage aux barres (21 déc. 2026, **validées par l'auteur le 22 déc. 2026**)
+Règle de l'auteur : **une anim secondaire découle forcément d'une anim primaire**. Quand la primaire change, revoir ses secondaires.
+- **7** : *Geysers* prolonge *Magma*, seulement sur les six coups forts (les jets ordinaires sont ceux de Magma) ; l'éclat de Magma suit le volume ; Battement 0,14-0,18 → 0,20-0,25.
+- **28** : *Épanche* retirée (doublon de *Chenaux*) ; l'éclat de Chenaux suit le volume, Battement ajouté.
+- **31** : deux variations automatiques sans cible retirées (m059, m060) ; image inchangée.
+- **32** : *Résidus* ne joue que la remontée finale (44:20 → 45:00), à partir des restes d'*Océane* ; Battement ajouté.
+- Rattachées sans changer l'image : Bassins → Tunnels de lave (5), Remontée et Relance → Magma (18, 20), Remous → Tourbillon (22), Limace et Éboulis → Chenaux (24, 25), Ressac → Océane (33). Sillages et Trempe ont été retirées ensuite (voir la suite).
+- Sauvegarde : `clean/backups/avant-secondaires-20261221/`.
+- **Suite, après examen de chaque secondaire à côté de sa primaire** (sauvegarde `clean/backups/avant-secondaires-suite-20261221/`) :
+  - retirées, doublons des primaires : *Pression* (6, Magma), *Sillages* (21, Filantes), *Trempe* (30, Océane et Chenaux). À la place : Battement et variations d'intensité des primaires ;
+  - limitées au moment où elles apportent quelque chose : *Veilleuse* (13, s'efface quand Chenaux part, vers 15:35), *Remous* (22, roulement final), *Ressac* (33, dès 46:46), *Figée* (15, sans le halo de voix, déjà fait par Nimbe) ;
+  - gardées, elles suivent bien leur primaire : 17, 20, 23, 24, 25, 34 ;
+  - non touchées, timings réglés par l'auteur dans la phase : 5, 14, 18, 19.
+- Règles de l'auteur : une secondaire inutile peut être supprimée ; une anim (primaire ou secondaire) dont il a modifié le timing lui convient, ne pas y toucher par défaut.
+
 ## Notes de collaborateurs
+
 Chaque collaborateur ajoute ses propres notes durables sous un titre `### Notes de <utilisateur>` pour éviter les conflits d'édition ; la partie ci-dessus est tenue par le propriétaire du mix.
+
+<!-- STYLE-MIX:DEBUT (géré par « Gérer ce Mix ») -->
+Règle : toute animation de ce mix respecte la description globale et s'inspire de ces couleurs et de leurs nuances (teinte à ±15°, variations de clarté, fondus doux entre couleurs voisines). Le descriptif d'une phase prévaut : une couleur qu'il nomme peut être utilisée même si elle n'est pas dans le nuancier.
+
+## Description globale du mix
+Une éruption volcanique en 49:37, sur une drum & bass menée par la batterie et la caisse claire, avec des passages dubstep. Le dôme est le volcan, vu de l'intérieur puis de loin.
+Déroulé : braises qui dorment, magma et tunnels (2:15), pression puis éruption (9:05), montagne et coulées (11:10), croûte qui se brise (17:20), tourbillon et seconde éruption (23:34), forêt en feu (32:40), rencontre avec l'océan et extinction sous l'eau (36:50).
+Chaque kick fait pulser tout le dôme, chaque wobble ou variation de synthé déclenche un effet, chaque montée ou ralentissement se voit. Une phase calme pulse aussi.
+La lumière est une matière : lave épaisse, braises qui respirent, croûte sombre qui se fend. Garder du noir pour que la lave brille.
+La lave qui s'écoule va du sommet vers le bord. Celle qui jaillit, explose ou remonte va du bord vers le sommet.
+Rouge dominant jusqu'à 4:40, puis orange et jaune. Blanc pour les têtes de coulée et les explosions, violet par touches, bleus dès l'océan. Au plus 3 familles de couleurs par phase.
+Dessiner avec les barres et les nœuds (tunnels, failles, coulées, fronts), jamais avec une image peinte. Les couches s'ajoutent sans rendre le dôme multicolore.
+Pas de passage abrupt entre deux phases. Flashs réservés aux explosions et aux coups marquants.
+À éviter : un effet global sans raison musicale, un dôme plein et uniforme.
+Les phases 26 et 27, la forêt qui brûle, sont la référence : ne pas les dénaturer.
+
+<!-- STYLE-MIX:FIN -->
+NUANCIER-PROPOSE: #8a1500, #ff3a1e, #ff5a00, #ffb45a, #ffe9a0, #7a2bd6, #2f55ff
