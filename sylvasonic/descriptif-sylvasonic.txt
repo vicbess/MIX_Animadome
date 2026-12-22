@@ -27,7 +27,7 @@ Le jour se lève sous la canopée : feuillage sombre, un puits de lumière au so
 **Les oiseaux émettent des bruits épars, comme si la forêt se réveillait. Il y a n petit fond d'insectes aigu, permanent.**
 **Dans cette phase il n'y a aucune musique, seulement des chants d'oiseaux**
 **▸ Canopée**
-**• Le palmier s'éveille : la lumière gagne ses feuilles une à une, d'un côté du dôme à l'autre, en 1 min 25 ; brise légère, trouée de ciel turquoise au sommet.**
+**• Une canopée de petites feuilles qui couvre tout le dôme, aux teintes naturelles adoucies (vert jaune, vert olive, vert sombre) : la lumière la gagne d'un côté du dôme à l'autre, en 1 min 25. Les feuilles frémissent doucement, la brise change de force d'une minute à l'autre, des rafales passent, les branches balancent les masses et les feuilles retournées montrent leur revers pâle ; trouée de ciel au sommet, rares taches de soleil. Les oiseaux se dessinent à la place des feuilles, pas par-dessus.**
 **▸ Stridule**
 **• Le petit fond d'insectes permanent : un frémissement discret au bord du dôme.**
 **▸ Chants**
@@ -38,7 +38,7 @@ _Son : à noter (ambiance zen, premiers chants, instruments)._
 **La forêt est maintenant éveillée et entame sa matinée. Les oiseaux sont un peu plus nombreux. Le feuillage s'anime doucement. Les instruments se joignent progressivement à l'ambiance sonore : d'abord un fond diffus légèrement vibrant, accompagné de percussions très lentes (bongos, cajons, djembés). Puis le saxophone se joint à la musique à 1mn56, il fait des envolées lentes et progressives.**
 **Clairière au petit jour**
 **▸ Canopée**
-**• Plein jour, vent plus vif ; les percussions lentes secouent un peu les feuilles.**
+**• La même canopée en plein jour, par vent plus vif : le vent passe du calme au vent fort, les feuilles frissonnent et brillent en se retournant ; des taches de soleil glissent dessus ; les percussions lentes les secouent un peu. Le saxophone, la fleur et les oiseaux remplacent les feuilles là où ils passent.**
 **▸ Volute**
 **• Le saxophone, à partir de 1:56 : deux lignes d'or qui montent quand la note monte.**
 **▸ Éclosion**
@@ -51,7 +51,7 @@ _Son : à noter (ambiance zen, premiers chants, instruments)._
 Plus rien que les oiseaux : tout le dôme devient une volière, chaque espèce à sa place.
 **Pareil que la phase précédente sauf que tous les instruments sont bien installés, ils prennent le pas sur les oiseaux (on les entend plus que les sons de la forêt). Le didgeridoo arrive lentement, pour devenir de plus en plus présent (il est très présent à partir de 4mn01). Le saxophone fait des envolées parfois un peu plus rapides. A partir de 4mn 30 le saxophone répète la même phase, de plus en plus espacée, avec un son qui se fade.**
 **▸ Canopée**
-**• En retrait, plus secouée par les percussions.**
+**• De 3:30 à 6:30 (phases 2 et 2b), la canopée de feuilles laisse lentement place au palmier : les feuilles se retirent d'abord entre les palmes, puis sur les palmes, qui se dessinent à leur place. Ici, plus secouée par les percussions.**
 **▸ Didgé**
 **• Arrive en fondu dès 3:38 et prend toute sa force vers 4:01 : vagues de terre cuite sur les couronnes.**
 **▸ Volute**
@@ -63,7 +63,7 @@ _Son : à noter (espèces entendues, placement dans l'espace, densité des chant
 [05:05 => 06:30] {2b} Accalmie dans la forêt profonde
 **Il n'y a plus de percussions. Même chose que la phase 1b saus qu'on entend uniquement des cordes dans le fond, les insectes sont plus présents que le cri des oiseaux, et le didgeridoo est très présent aussi. La flute feutrée et le digeridoo donnent l'impression d'une forêt plus ancienne, plus profonde et plus dense**
 **▸ Canopée**
-**• Version « forêt dense » : vert profond, presque sans vent.**
+**• Suite du passage des feuilles au palmier, achevé à 6:30 ; version « forêt dense » : vert profond, presque sans vent.**
 **▸ Didgé**
 **• Très présent, sur les couronnes intérieures.**
 **▸ Stridule**
@@ -105,10 +105,12 @@ _Son : à noter (entrée de l'électro, bascule en trap, grosses basses, oiseaux
 **Pareil que la phase précédente. Vers 9:40, les percussions entrent en scène (caisse claire tres saccadée). Une voix arrive par-dessus, annonçant la "bird machine"**
 **▸ Saccade**
 **• La caisse claire saccadée : chaque frappe claque sur un pan de zigzag, qui saute d'un côté à l'autre du dôme.**
+**• Secondaire : la caisse claire grandit jusqu'à l'entrée de la trap (10:00).**
 **▸ Nimbe**
 **• La voix qui annonce la « bird machine » allume une étoile or et orange au sommet.**
 **▸ Arpège**
 **• Le synthétiseur de la phase précédente continue, couronne par couronne.**
+**• Secondaire : les cascades grandissent avec elle jusqu'à 10:00.**
 **▸ Canopée**
 **• Le feuillage passe en retrait.**
 **▸ Chants**
@@ -158,6 +160,7 @@ _Son : à noter (percussions, oiseaux étranges, insectes)._
 **• Les cymbales claires font scintiller le bord, en doré.**
 **▸ Canopée**
 **• Feuillage doré, secoué par les percussions.**
+**• Secondaire : le feuillage s'assombrit dans la cassure de 13:52, remonte puis s'illumine à la reprise (14:07).**
 
 [14:30 => 18:30] Techno expérimentale : le bois et les arbres sont vivants
 ⏱ Timing : début __:__ → fin __:__ · repères : ____________________
@@ -165,8 +168,10 @@ Les grenouilles se répondent au ras du sol, sous les percussions.
 **Bruits de grincements de bois, petits bruits de percussions bois distantes, augmentant en intensité et rapidité avec le temps. Le beat arrive à 15:18, puis du synthé imitant des cordes, rapide, arrive par-dessus le beat à partir de 16:00 avant de monter en puissance très progressivement.**
 **▸ Sève**
 **• Les arbres sont vivants : cinq troncs d'écorce se tordent et tremblent quand le bois grince ; dès que le beat arrive (15:18), la sève vert clair monte des racines à la cime, et les branches s'allongent jusqu'à la fin de la phase.**
+**• Secondaire : la sève s'atténue dans la cassure de 14:46, remonte et éclate à la reprise (15:18) ; elle s'efface quand le morceau retombe (18:07).**
 **▸ Claves**
 **• Les petites percussions de bois, rares au début, de plus en plus serrées.**
+**• Secondaire : même creux et même éclat que la Sève (14:46 → 15:18, puis 18:07).**
 **▸ Arpège**
 **• Le synthé qui imite des cordes arrive vers 16:00 et monte en puissance, or et terre cuite.**
 **▸ Coassée**
@@ -181,8 +186,10 @@ _Son : à noter (grenouilles, percussions, morceau suivant)._
 **La nuit tombe sur la forêt, laissant place au ballet endiablé des animaux nocturnes et de leurs chants. Beaucoup de percus, insectes dans le fond, bruitages d'oiseaux étranges.**
 **▸ Transe**
 **• La ronde tribale démarre, encore large : chevrons violet, bleu glacier et blanc lunaire.**
+**• Secondaire : la ronde grandit avec la montée du morceau (18:30 → 18:55).**
 **▸ Peaux**
 **• Un gros tambour par mesure frappe une peau sur un nœud du dôme.**
+**• Secondaire : les tambours grandissent avec elle (18:30 → 18:55).**
 **▸ Stridule**
 **• Les insectes, dans le fond, au bord.**
 **▸ Chants**
@@ -205,7 +212,7 @@ _Son : à noter._
 **CHAPITRE [21:30]**
 Fin zen, sans basses, avec oiseaux et forêt tropicale.
 
-[21:30 => 23:17] Techno tribale II
+[21:30 => 21:41] Techno tribale II
 ⏱ Timing : début __:__ → fin __:__ · repères : ____________________
 La forêt se réveille dans une clairière : lianes en fleurs, feuillage vert, derniers chants.
 **On est dans la nuit avancée, les oiseaux deviennent bizarres mais leur danse endiablée continue. On entend le cri des grenouilles en rythme répétitif en plus du rythme de la techno tribale. Les percussions tribales deviennent envoutantes.**
@@ -217,7 +224,46 @@ La forêt se réveille dans une clairière : lianes en fleurs, feuillage vert, d
 **• Un oiseau bizarre à la fois, au chant haché.**
 _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 
-[23:17 => 26:07] Techno tribale III
+[21:41 => 21:53] {7b} Accalmie : la nuit respire
+**Accalmie : les percussions et la basse se retirent ; restent les nappes, les insectes et les animaux de la nuit. Tout ralentit et devient éthéré.**
+**▸ Transe**
+**• La ronde s'efface en quelques secondes.**
+**▸ Infini**
+**• De lentes bandes violet sombre et bleu glacier montent sans fin en hélice vers le sommet.**
+**▸ Marais**
+**• De longs reflets violets et blanc lunaire glissent lentement au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Coassée**
+**• Les cinq grenouilles continuent de répondre au bord.**
+**▸ Chants**
+**• L'oiseau bizarre continue, seul.**
+
+[21:53 => 22:54] {7c} Reprise de la techno tribale II
+**Les percussions reviennent : la danse reprend là où elle s'était arrêtée.**
+**▸ Transe**
+**• La ronde revient d'un coup, chevrons violet, bleu glacier et blanc lunaire, et continue de se resserrer.**
+**▸ Coassée**
+**• Les cinq grenouilles continuent de répondre au bord.**
+**▸ Chants**
+**• L'oiseau bizarre continue, seul.**
+
+[22:54 => 23:17] {7d} Accalmie : la nuit retombe
+**Accalmie : les percussions et la basse se retirent ; restent les nappes, les insectes et les animaux de la nuit. Tout ralentit et devient éthéré.**
+**▸ Transe**
+**• La ronde s'efface en quelques secondes, puis revient à 23:11 avec les percussions, juste avant la phase suivante.**
+**▸ Infini**
+**• Les bandes violet sombre et blanc lunaire descendent cette fois, sans fin, du sommet vers le bord.**
+**▸ Marais**
+**• De longs reflets violets et blanc lunaire glissent lentement au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Coassée**
+**• Les cinq grenouilles continuent de répondre au bord.**
+**▸ Chants**
+**• L'oiseau bizarre continue, seul.**
+
+[23:17 => 23:59] Techno tribale III
 **La danse folle des animaux de nuit s'accélère. Les percussions tribales deviennent plus présentes.**
 **▸ Transe**
 **• La danse s'accélère : la ronde se resserre ; violet, magenta et or.**
@@ -226,7 +272,42 @@ _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 **▸ Chants**
 **• Un oiseau étrange à la fois (turquoise, blanc lunaire).**
 
-[26:07 => 29:53] Techno tribale IV
+[23:59 => 24:27] {10b} Accalmie : nuit pourpre
+**Accalmie : les percussions et la basse se retirent ; restent les nappes, les insectes et les animaux de la nuit. Tout ralentit et devient éthéré.**
+**▸ Transe**
+**• La ronde s'efface en quelques secondes.**
+**▸ Infini**
+**• De lentes bandes pourpres et rose pâle montent sans fin en hélice vers le sommet.**
+**▸ Marais**
+**• De longs reflets pourpres et dorés glissent au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Chants**
+**• L'oiseau étrange continue, seul (turquoise, blanc lunaire).**
+
+[24:27 => 26:07] {10c} Reprise de la techno tribale III
+**La danse folle reprend et s'accélère jusqu'à la fin du morceau.**
+**▸ Transe**
+**• La ronde revient d'un coup ; violet, magenta et or.**
+**▸ Peaux**
+**• Les tambours reviennent, de plus en plus serrés.**
+**▸ Chants**
+**• L'oiseau étrange continue, seul (turquoise, blanc lunaire).**
+
+[26:07 => 26:14] Techno tribale IV
+**Entrée calme du morceau : quelques secondes de nappes, d'insectes et de grenouilles avant que la danse ne reprenne.**
+**▸ Infini**
+**• De lentes bandes vert sombre et vert tendre montent en hélice vers le sommet.**
+**▸ Marais**
+**• De longs reflets verts glissent au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Coassée**
+**• Les grenouilles jaunes et vertes continuent au bord.**
+**▸ Chants**
+**• Les mêmes animaux étranges (orange, rose vif).**
+
+[26:14 => 27:42] {11b} Techno tribale IV : la danse
 **Continuité de la phase précédente, musique endiablée techno tribale, mais avec des variations différentes et cris d'animaux différents**
 **▸ Transe**
 **• La même ronde, encore plus serrée, change de peau : vert profond, émeraude et jaune.**
@@ -236,6 +317,58 @@ _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 **• Cinq grenouilles jaunes et vertes répondent au bord.**
 **▸ Chants**
 **• D'autres animaux : deux au plus (orange, rose vif).**
+
+[27:42 => 27:55] {11c} Accalmie : clairière verte
+**Accalmie : les percussions et la basse se retirent ; restent les nappes, les insectes et les animaux de la nuit. Tout ralentit et devient éthéré.**
+**▸ Transe**
+**• La ronde s'efface en quelques secondes.**
+**▸ Infini**
+**• De lentes bandes vert sombre et vert tendre montent sans fin en hélice vers le sommet.**
+**▸ Marais**
+**• De longs reflets verts glissent au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Coassée**
+**• Les grenouilles jaunes et vertes continuent au bord.**
+**▸ Chants**
+**• Les mêmes animaux étranges (orange, rose vif).**
+
+[27:55 => 29:05] {11d} Reprise de la techno tribale IV
+**Les percussions reviennent ; la danse reprend.**
+**▸ Transe**
+**• La ronde revient d'un coup : vert profond, émeraude et jaune.**
+**▸ Claves**
+**• Les coups de bois et leurs échos reviennent.**
+**▸ Coassée**
+**• Les grenouilles jaunes et vertes continuent au bord.**
+**▸ Chants**
+**• Les mêmes animaux étranges (orange, rose vif).**
+
+[29:05 => 29:18] {11e} Accalmie : la clairière retombe
+**Accalmie : les percussions et la basse se retirent ; restent les nappes, les insectes et les animaux de la nuit. Tout ralentit et devient éthéré.**
+**▸ Transe**
+**• La ronde s'efface en quelques secondes.**
+**▸ Infini**
+**• Les bandes vert sombre et jaune pâle descendent cette fois, sans fin, du sommet vers le bord.**
+**▸ Marais**
+**• De longs reflets verts glissent au pied du dôme.**
+**▸ Stridule**
+**• Les insectes vibrent doucement au bord du dôme.**
+**▸ Coassée**
+**• Les grenouilles jaunes et vertes continuent au bord.**
+**▸ Chants**
+**• Les mêmes animaux étranges (orange, rose vif).**
+
+[29:18 => 29:53] {11f} Reprise finale de la techno tribale IV
+**Dernière reprise de la danse avant l'hypnose de la phase suivante.**
+**▸ Transe**
+**• La ronde revient d'un coup, au plus serré : vert profond, émeraude et jaune.**
+**▸ Claves**
+**• Les coups de bois et leurs échos reviennent.**
+**▸ Coassée**
+**• Les grenouilles jaunes et vertes continuent au bord.**
+**▸ Chants**
+**• Les mêmes animaux étranges (orange, rose vif).**
 
 [29:53 => 32:45] Techno tribale V
 **Techno plus hypnotique et répétitive, moins de percussions endiablées mais on reste dans la techno tribale, mais avec des variations différentes et cris d'animaux différents se faisant un peu plus rares.**
@@ -279,6 +412,8 @@ _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 
 [36:23 => 38:46] Entrée dans la forêt millénaire
 **On passe le seuil d'une grande forêt aux arbres millénaires. Des marais et des oiseaux inconnus. Le saxophone mystérieux et inquiétant symbolise la grandeur et l'âge avancé de cette forêt qui se dresse devant le spectateur. Le saxophone est grave, lent, il vient ajouter un côté éthéré et envoûtant**
+**▸ Canopée**
+**• Entre les troncs, un feuillage dense et sombre ; vers la fin, les premières feuilles virent à l'or et à la rouille.**
 **▸ Géants**
 **• On passe le seuil : les cinq troncs sortent de l'ombre l'un après l'autre en 40 s ; le saxophone grave les éclaire de la racine à la cime.**
 **▸ Marais**
@@ -290,19 +425,23 @@ _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 
 [38:46 => 39:36] Phase expérimentale : oiseau répétitif
 **Bruitages et sons composés pour faire de la psychoaccoustique : Illusions de progression infinie, continuité perceptive, glissando / gamme de shepard, progression frequentielle.**
+**▸ Canopée**
+**• Le feuillage tourne à l'automne, feuille après feuille.**
 **▸ Infini**
-**• La montée sans fin : des bandes de lumière en hélice montent toujours du bord vers le sommet, sans qu'on les voie commencer ni finir.**
+**• La montée sans fin, couleur de feuilles mortes (rouille et or) : des bandes de lumière en hélice montent toujours du bord vers le sommet, sans qu'on les voie commencer ni finir.**
 **▸ Chants**
 **• L'oiseau répétitif, toujours au même endroit, blanc et or pâle.**
 
 [39:36 => 43:23] Forêt mystérieuse.
 **On commence par des bruits d'oiseaux, puis l'orgue monte jusqu'à atteindre son paroxysme à 39mn50. On est au coeur d'une forêt moins tropicale, plus européenne désormais, ou plus nordique. Les sons des oiseaux dans le fond. Une ambiance lourde, inquiétante presque tellement la forêt est épaisse. On sent le poids des montagnes environnantes, l'âge avancé de cette forêt et de ses arbres millénaires, des sources secrètes. Des clochettes au son grave se multiplient, comme des troupeaux d'animaux sacrés qui seraient là dans les entrailles de la forêt, paisibles mais étranges.**
+**▸ Canopée**
+**• Un feuillage d'automne très sombre derrière les arbres : il s'efface devant l'orgue, puis revient tout en or, rouille et pourpre brun.**
 **▸ Orgue**
-**• Des tuyaux de lumière se dressent tout autour du dôme avec l'orgue, se rejoignent au paroxysme (39:50), puis redescendent à mi-hauteur.**
+**• Des tuyaux de lumière bleu nuit se dressent tout autour du dôme avec l'orgue, se rejoignent au paroxysme (39:50), puis retombent bas et restent dans la pénombre.**
 **▸ Géants**
-**• Cinq grands arbres du Nord, vert sapin, sortent de l'ombre.**
+**• Cinq arbres millénaires, vert sapin sombre, sortent lentement de l'ombre ; une lumière d'or vieilli monte très lentement de leurs racines avec la mélodie.**
 **▸ Clarines**
-**• Des cloches graves se balancent sur les nœuds du dôme : rares au début, puis tout un troupeau.**
+**• Des cloches graves se balancent sur les nœuds du dôme : très rares au début, puis un petit troupeau ; elles résonnent longtemps.**
 **▸ Marais**
 **• Les sources secrètes : des reflets lents au bord.**
 **▸ Chants**
@@ -313,17 +452,17 @@ _Son : à noter (sortie des basses, derniers oiseaux, fin)._
 **▸ Chants**
 **• Des oiseaux d'Europe, simples : orange, bleu et jaune.**
 **▸ Canopée**
-**• Le jour revient dans les feuilles.**
+**• Le jour revient dans les feuilles : l'automne s'éclaire, puis le vert repousse.**
 **▸ Clarines**
 **• Les dernières cloches s'éteignent.**
 
 [43:36 => 45:11] Fontaines et oiseaux, chants magiques
 **Retour dans une forêt tropicale presque magique. Bruits d'eaux, chorales cristallines magiques, la forêt est ensoleillée et rayonne de beauté, les oiseaux au chants clairs s'entendent en arriere plan. Harmonie.**
 **▸ Canopée**
-**• Les herbes du bord, baignées de soleil.**
+**• Un grand feuillage vert et calme, traversé de soleil.**
 **▸ Fontaine**
-**• L'eau jaillit au sommet et ruisselle jusqu'au bord.**
+**• L'eau sort au sommet et ruisselle lentement jusqu'au bord, sans éclat.**
 **▸ Chœur**
-**• Les voix cristallines ouvrent des halos dorés sur les couronnes.**
+**• Les voix cristallines ouvrent de larges halos dorés, lents, sur les couronnes.**
 **▸ Chants**
-**• Deux oiseaux clairs au plus, en arrière-plan (or, rose).**
+**• Un oiseau clair à la fois, en arrière-plan (or, rose).**

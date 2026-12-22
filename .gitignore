@@ -26,3 +26,9 @@ ambisonie/
 
 # Type des pistes choisi avant analyse (local)
 analysis-types.json
+
+# Versions gardées par l’onglet COMPARER (locales)
+variants/
+
+# Empreinte de l’audio analysé (local)
+analysis-audio.json

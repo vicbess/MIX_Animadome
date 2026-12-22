@@ -1,1 +1,104 @@
-[]
+[
+ {
+  "name": "Chute",
+  "on": 2314,
+  "span": 9,
+  "why": "la première feuille morte tombe quand la forêt commence à tourner à l'automne",
+  "ov": {
+   "th": 0.6,
+   "count": 1,
+   "level": 0.9,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ },
+ {
+  "name": "Chute",
+  "on": 2364,
+  "span": 10,
+  "why": "deux feuilles tombent quand l'oiseau répétitif s'éteint",
+  "ov": {
+   "th": 2.9,
+   "count": 2,
+   "level": 0.9,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ },
+ {
+  "name": "Chute",
+  "on": 2436,
+  "span": 11,
+  "why": "des feuilles tombent quand l'orgue est retombé",
+  "ov": {
+   "th": -1.9,
+   "count": 2,
+   "level": 0.85,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ },
+ {
+  "name": "Chute",
+  "on": 2508,
+  "span": 11,
+  "why": "les feuilles tombent plus nombreuses, l'automne s'installe",
+  "ov": {
+   "th": 1.5,
+   "count": 3,
+   "level": 0.85,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ },
+ {
+  "name": "Chute",
+  "on": 2574,
+  "span": 11,
+  "why": "les feuilles tombent pendant que les cloches se multiplient",
+  "ov": {
+   "th": -0.4,
+   "count": 3,
+   "level": 0.85,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ },
+ {
+  "name": "Chute",
+  "on": 2601,
+  "span": 10,
+  "why": "les dernières feuilles de l'automne tombent avant le retour du vert",
+  "ov": {
+   "th": 2.3,
+   "count": 4,
+   "level": 1,
+   "set": [
+    "#C9772A",
+    "#E0B04A",
+    "#8A2F1C"
+   ]
+  },
+  "snap": false
+ }
+]
