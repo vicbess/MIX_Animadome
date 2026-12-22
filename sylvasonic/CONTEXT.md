@@ -90,13 +90,18 @@ Constat : une image peinte sur le dôme (feuille, frise) se réduit à des point
 | Chants, Éclosion, Coassée | **locaux** : oiseaux, fleurs, grenouilles | un nœud et ses barres |
 Son : `voix.js` (écrit par `tools/voix.py <mix>`, 1 min 20) suit la mélodie, le bourdon, les insectes et les chants d'oiseaux ; **à relancer si l'audio change**. Dans ces phases, les 21 events et les variations automatiques calés sur l'ancien audio ont été retirés ; sauvegarde : `clean/backups/avant-refonte-foret-20261219/`. Les autres phases gardent les anciens effets. Ne pas relancer `auto-layers.py` sans vérifier qu'il n'y remet rien.
 
-## Les 16 phases restantes (20 déc. 2026, **à juger par l'auteur**)
+## Ambisonie du mix (22 déc. 2026, choix de l'auteur)
+Répartition **« tout autour »** (pas « face au nord ») : un son à droite s'entend à l'est, sans avant ni arrière ; une animation qui le suit va à l'est et garde son côté avant ou arrière.
+
+**Oiseaux : placement très marqué autour du dôme** (règle de l'auteur). Toute animation d'oiseau va franchement du côté de son chant, même si l'écart est faible dans le son. Les autres animations suivent leur son avec une exagération plus légère.
+
+## Les 16 phases restantes (20 déc. 2026, **validées par l'auteur le 22 déc. 2026**)
 Phases 3b1, 4, 4b, 4b1, 5, 6, 6b, 10, 11, 12, 13, 14, 15, 17, 18, 19 dessinées selon l'ensemble de règles (`docs/moteur-effets.md`, « Dessiner avec les barres »). Onze effets nouveaux, détail dans le descriptif : Saccade, Infra, Ouh, Claves, Sève, Peaux, Vertige, Bricole, Infini, Orgue, Clarines. Feuillage, Plumage, Ramage, Lucioles et Grenouilles (ancienne génération) ne servent plus dans aucune phase.
 - **Fil de la nuit tribale** : la ronde (Transe) se resserre de la phase 6 à la phase 11 et change de couleurs à chaque morceau (violet glacé, puis magenta et or, puis vert et jaune) ; la phase 12 passe à l'hypnose (Vertige).
 - Les 11 events et 7 variations automatiques qui restaient étaient calés sur l'ancien audio : retirés. Sauvegarde : `clean/backups/avant-barres-20261220/`.
 - Les phases déjà validées n'ont pas été touchées.
 
-## Events dans les moments vides (20 déc. 2026, **à juger par l'auteur**)
+## Events dans les moments vides (20 déc. 2026, **validés par l'auteur le 22 déc. 2026**)
 Demande de l'auteur : peu d'events, surtout là où l'image « fait vide ». 18 events, 5 types, tous dessinés avec les barres ; posés par la page, calés sur un son réel, couleurs de la phase, place et taille différentes à chaque fois. Les anciens events (Parade, Colibri, Duo, Envol, CriAra, Floraison) ne servent plus.
 | Event | Ce qu'on voit | Où |
 |---|---|---|
@@ -107,7 +112,7 @@ Demande de l'auteur : peu d'events, surtout là où l'image « fait vide ». 18 
 | Goutte | goutte depuis le sommet, ronds dans l'eau | 37:05 ; 37:47 ; 38:21 |
 Pour Goutte et Dominos, c'est l'impact (30 % et 25 % de la durée) qui tombe sur le son, pas le début. Trouver les vides : `tools/mesure-vide.js`.
 
-## Phases 1, 1b et 18 retouchées (22 déc. 2026 ; **18 validée par l'auteur**, 1 et 1b reprises deux fois, à juger)
+## Phases 1, 1b et 18 retouchées (22 déc. 2026 ; **validées par l'auteur**)
 - **1 et 1b** : Canopée en mode `feuilles` (demande de l'auteur : « comme si de vraies petites feuilles bougeaient ») : petites feuilles en masses irrégulières qui dérivent, chaque feuille frémit à son rythme et montre son revers pâle sous les rafales, taches de soleil (`sun`). Reprise d'après une vidéo de vent dans les feuilles choisie par l'auteur (mesures image par image : 24 à 64 % de l'image bouge, 2 à 4 retournements par seconde selon le vent) : état du vent lent (calme → vent fort, 1 à 3 min), frémissement permanent dont la vitesse suit le vent, balancement des branches, bords des masses qui scintillent ; mesuré sur le dôme : 16-25 % (1) à 55 % (1b) de lumière qui bouge, 2 à 5 retournements/s. C'est l'exception « image détaillée » de la règle n° 1. Les palmes et les herbes ne sont plus dessinées dans ces phases.
 - **18** (Forêt mystérieuse, « pas assez lente et mystérieuse ») : plus sombre (lumière moyenne 0,18 → 0,10, noir 36-41 % → 40-56 %), un tiers de mouvement en moins ; Géants vert sapin sombre et or vieilli, lumière qui monte en 8 s ; orgue bleu nuit qui retombe bas après le paroxysme ; cloches plus rares (une toutes les 4,5 s au début, 1,6 s à la fin), résonance 5,5 s.
 - Seconde reprise de 1 et 1b (demandes de l'auteur) : couleurs adoucies (`sat` 0,62), teintes naturelles de feuillage seulement (vert jaune, olive, vert sombre bleuté : `tint`), feuillage qui couvre le dôme (`dens` 0,8, 21-30 % de noir : exception voulue à la règle des 40 %), frémissement plus lent (1,6 à 2,8 retournements/s). Réglage d'outil `fond:1` : le feuillage est posé derrière, les oiseaux, le saxophone et la fleur le **remplacent** au lieu de s'y ajouter.
@@ -115,19 +120,19 @@ Pour Goutte et Dominos, c'est l'impact (30 % et 25 % de la durée) qui tombe sur
 - Troisième retouche : feuilles irrégulières (longueur, écart, parfois chevauchées ou trouées, pointe décentrée, éclat propre à chaque feuille) au lieu de pointillés réguliers.
 - Sauvegarde : `clean/backups/avant-secondaires-20261222/` (même état de départ).
 
-## Accalmies de la techno tribale (22 déc. 2026, demande de l'auteur, à juger)
+## Accalmies de la techno tribale (22 déc. 2026, demande de l'auteur, **validées**)
 - Six accalmies repérées sur la forme d'onde (−7 à −12 dB, basse et percussions coupées, médiums et aigus gardés) deviennent des sous-phases : 7b (21:41), 7d (22:54, la ronde revient à 23:11), 10b (23:59), 11 (26:07, entrée calme de 7 s), 11c (27:42), 11e (29:05) ; reprises : 7c, 10c, 11b, 11d, 11f (copies des effets du morceau). Pas d'autre accalmie dans 6, 6b et 12.
 - Vocabulaire commun des accalmies (un look) : la ronde s'efface en 3 s ; **Infini** lent (bandes en hélice qui montent, ou descendent pour la seconde accalmie d'un morceau) ; **Marais** (reflets lents au pied) ; **Stridule** ; grenouilles et oiseaux du morceau gardés ; couleurs du morceau, assombries (≈ 40 % de noir, 3 à 4 fois moins de mouvement).
 - Les variations d'intensité s008 à s012 (creux dans les cassures) sont supprimées : les sous-phases les remplacent. Sauvegarde : `clean/backups/avant-accalmies-20261222/`.
 
-## Anims secondaires (22 déc. 2026, à la demande de l'auteur, **à juger par l'auteur**)
+## Anims secondaires (22 déc. 2026, à la demande de l'auteur, **validées**)
 Le mix n'en avait aucune. Elles sont toutes tirées d'une primaire (variations d'intensité dans `layers.js`, ids `s001`…`s012`) et suivent la forme du morceau, que les primaires ne suivent pas : elles réagissent aux frappes, pas au volume.
 - **Cassures** (le son retombe, la batterie continue) : la primaire s'atténue de moitié, remonte dans les 6 dernières secondes et s'éclaire (×1,3) à la reprise. Phases 13:05 (Canopée), 14:30 (Sève, Claves), 21:30 (Transe), 23:17 (Transe, Peaux), 26:07 (Transe, Claves).
 - **Montées** : 09:41 (Saccade, Arpège jusqu'à la trap), 18:30 (Transe, Peaux, 18:30 → 18:55).
 - Écartées car déjà dessinées par les primaires : partie calme de 20:31 (Transe et Peaux entrent par leurs fenêtres), ralentissement de 32:45 (Vertige s'éteint par sa fenêtre), montée de 32:59 (Bricole grandit seule), éclat de 10:00 (Saccade trop rare). Les primaires qui suivent déjà le volume (Infra, Géants, Fontaine) n'en ont pas.
 - Mesures : creux −13 à −40 %, reprises +7 à +17 %, ni saut nouveau ni valeur invalide, noir inchangé. Sauvegarde : `clean/backups/avant-secondaires-20261222/`.
 
-## De la forêt millénaire à la fin : l'automne, puis le vert (22 déc. 2026, demande de l'auteur, **à juger**)
+## De la forêt millénaire à la fin : l'automne, puis le vert (22 déc. 2026, demande de l'auteur, **validé**)
 - **Récit** : le feuillage de la phase 1 (`mode:'feuilles'`, `fond:1`) revient dans la phase 16, sombre entre les troncs, et tourne à l'automne feuille après feuille (`turn` : 0 → 35 % en 16, 60 % en 17, tout or, rouille et pourpre brun à la fin de 18). La phase 19 est le cœur de l'automne, puis le vert repousse de 43:18 à 43:52.
 - **Phase 17** : Infini passe du bleu violet à la rouille et l'or (`#7A2E0E` → `#F2B34A`), l'oiseau en blanc chaud. Même mouvement qu'avant.
 - **Phase 18** (validée le 22 déc.) : rien d'enlevé ni accéléré ; seul un feuillage très sombre s'ajoute derrière et s'efface devant l'orgue (39:50).

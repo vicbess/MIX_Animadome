@@ -1,9 +1,10 @@
 {
  "format": 1,
+ "layers": 1,
  "mix": "sylvasonic",
  "user": "vicbess",
- "publishedAt": "2026-12-22T02:27:00.627Z",
- "toolVersion": "3.0.0",
+ "publishedAt": "2026-12-22T12:27:57.555Z",
+ "toolVersion": "3.1.0",
  "audio": "audio.mp3",
  "duration": 2711,
  "style": "<!-- STYLE-MIX:DEBUT (géré par « Gérer ce Mix ») -->\nRègle : toute animation de ce mix respecte la description globale et s'inspire de ces couleurs et de leurs nuances (teinte à ±15°, variations de clarté, fondus doux entre couleurs voisines). Parts de lumière à viser : dominante ≈ 50 %, importante ≈ 25 %, tertiaire ≈ 15 %, accent ≈ 8 % (touches sur les détails), flash ≈ 2 % (uniquement éclats brefs et coups forts). Le descriptif d'une phase prévaut : une couleur qu'il nomme peut être utilisée même si elle n'est pas dans le nuancier.\n\n## Description globale du mix\nUne forêt tropicale vivante en 45:10 : oiseaux très spatialisés, électro, trap puis techno tribale. Le dôme est la canopée, vue d'en dessous.\nDéroulé : aube et matinée, oiseaux-synthés et trap (8:24), tourterelles (12:41), bois vivant (14:30), techno tribale, oiseaux de nuit, insectes, grenouilles (18:30), électro (32:59), forêt millénaire puis mystérieuse (36:23), fontaines et chants magiques (43:36).\nChaque oiseau a sa couleur et son territoire. Sa lumière part d'où vient son chant : stéréo, ou position posée dans AMBISONIE.\nUn instrument = un geste, le même tout le mix : didgeridoo et voix sur les couronnes, saxophone ou flûte en ligne qui court, percussions en pulsations et rondes, synthés en cascades.\nCe qui existe dans la nature doit se reconnaître : feuillage, troncs, eau, fleurs qui éclosent.\nEffets globaux (feuillage, nuit, eau) et locaux (oiseau, fleur, grenouille) restent séparés. Au plus 3 éléments locaux à la fois, environ 40 % du dôme en noir.\nDessiner avec les barres et les nœuds, jamais avec une image peinte, sauf pour un effet très organique et détaillé (un feuillage sous le vent, par exemple). Chaque effet global a ses barres : rayons, couronnes ou bord.\nFeuillage vert, turquoise pâle au sommet, au plus 3 couleurs d'oiseaux par phase. La nuit : bleu-vert sombre, violet, blanc lunaire.\nAmbiance organique, qui respire, jamais agressive ; la techno tribale est dense mais reste une forêt.\nChaque instrument part de son stem. Fondus entre phases, jamais abrupts.\n\n## Nuancier du mix\nCouleurs choisies : #2d6a4f, #95d5b2, #00a896, #4cc9f0, #caf0f8, #7209b7, #ff007f, #ffb703\nRôles : dominante (≈ 50 %) #2d6a4f ; importante (≈ 25 %) #95d5b2 ; tertiaire (≈ 15 %) #00a896 ; accent (≈ 8 %) #4cc9f0, #caf0f8, #7209b7, #ff007f, #ffb703\nNuances conseillées : #0b3014 #1a4d30 #2d6a4f #46816c #649387 | #6b926d #7fb38e #95d5b2 #afeed4 #cbffef | #00684c #00886f #00a896 #48bfb7 #7cd1d1 | #008b9b #1faac6 #4cc9f0 #80e0ff #b2f2ff | #8fafb0 #abcfd3 #caf0f8 #d8f8ff #dff6ff | #2b0074 #4c0098 #7209b7 #9038bf #a65cbc | #a00067 #d10075 #ff007f #ff5085 #ff8592 | #c17200 #e29300 #ffb703 #ffd857 #fff191\n\n<!-- STYLE-MIX:FIN -->",
@@ -364,8 +365,8 @@
   {
    "id": "p00581",
    "num": "3b1",
-   "version": 2,
-   "hash": "6tyjuoujy",
+   "version": 3,
+   "hash": "18enac0ojra",
    "start": 581,
    "end": 600,
    "title": "Caisse claire et synthé et voix",
@@ -404,7 +405,47 @@
      }
     ]
    },
-   "events": []
+   "events": [],
+   "layers": {
+    "mods": [
+     {
+      "ph": 581,
+      "on": "Saccade",
+      "kind": "level",
+      "t0": 581,
+      "t1": 599.9,
+      "pts": [
+       [
+        581,
+        0.7
+       ],
+       [
+        599.9,
+        1.2
+       ]
+      ],
+      "why": "la caisse claire monte jusqu'à l'entrée de la trap (10:00)"
+     },
+     {
+      "ph": 581,
+      "on": "Arpège",
+      "kind": "level",
+      "t0": 581,
+      "t1": 599.9,
+      "pts": [
+       [
+        581,
+        0.75
+       ],
+       [
+        599.9,
+        1.15
+       ]
+      ],
+      "why": "les cascades du synthé grandissent jusqu'à l'entrée de la trap (10:00)"
+     }
+    ]
+   }
   },
   {
    "id": "p00600",
@@ -526,8 +567,8 @@
   {
    "id": "p00785",
    "num": "4b1",
-   "version": 2,
-   "hash": "pc985ilx9z",
+   "version": 3,
+   "hash": "1g4b9csem0h",
    "start": 785,
    "end": 870,
    "title": "Tourterelle",
@@ -588,13 +629,51 @@
      }
     ]
    },
-   "events": []
+   "events": [],
+   "layers": {
+    "mods": [
+     {
+      "ph": 785,
+      "on": "Canopée",
+      "kind": "level",
+      "t0": 832,
+      "t1": 850.5,
+      "pts": [
+       [
+        832,
+        1
+       ],
+       [
+        834,
+        0.5
+       ],
+       [
+        841.5,
+        0.55
+       ],
+       [
+        847.45,
+        1.05
+       ],
+       [
+        847.85,
+        1.3
+       ],
+       [
+        850.5,
+        1
+       ]
+      ],
+      "why": "le feuillage s'assombrit dans la cassure de 13:52, remonte et s'illumine à la reprise (14:07)"
+     }
+    ]
+   }
   },
   {
    "id": "p00870",
    "num": "5",
-   "version": 4,
-   "hash": "sqjr59a08",
+   "version": 5,
+   "hash": "20psimhjsys",
    "start": 870,
    "end": 1110,
    "title": "Techno expérimentale : le bois et les arbres sont vivants",
@@ -705,13 +784,109 @@
      },
      "cid": "915"
     }
-   ]
+   ],
+   "layers": {
+    "mods": [
+     {
+      "ph": 870,
+      "on": "Sève",
+      "kind": "level",
+      "t0": 886,
+      "t1": 1110,
+      "pts": [
+       [
+        886,
+        1
+       ],
+       [
+        888,
+        0.5
+       ],
+       [
+        912.5,
+        0.55
+       ],
+       [
+        918.45,
+        1.05
+       ],
+       [
+        918.85,
+        1.3
+       ],
+       [
+        921.5,
+        1
+       ],
+       [
+        1087,
+        1
+       ],
+       [
+        1089,
+        0.5
+       ],
+       [
+        1110,
+        0.5
+       ]
+      ],
+      "why": "s'atténue dans la cassure de 14:46, remonte et éclate à la reprise (15:18) ; s'efface quand le morceau retombe (18:07)"
+     },
+     {
+      "ph": 870,
+      "on": "Claves",
+      "kind": "level",
+      "t0": 886,
+      "t1": 1110,
+      "pts": [
+       [
+        886,
+        1
+       ],
+       [
+        888,
+        0.5
+       ],
+       [
+        912.5,
+        0.55
+       ],
+       [
+        918.45,
+        1.05
+       ],
+       [
+        918.85,
+        1.3
+       ],
+       [
+        921.5,
+        1
+       ],
+       [
+        1087,
+        1
+       ],
+       [
+        1089,
+        0.5
+       ],
+       [
+        1110,
+        0.5
+       ]
+      ],
+      "why": "s'atténue dans la cassure de 14:46, remonte et éclate à la reprise (15:18) ; s'efface quand le morceau retombe (18:07)"
+     }
+    ]
+   }
   },
   {
    "id": "p01110",
    "num": "6",
-   "version": 3,
-   "hash": "96ofvpb3tg",
+   "version": 4,
+   "hash": "19ut7ydjhc6",
    "start": 1110,
    "end": 1231,
    "title": "Techno tribale I",
@@ -752,7 +927,47 @@
      }
     ]
    },
-   "events": []
+   "events": [],
+   "layers": {
+    "mods": [
+     {
+      "ph": 1110,
+      "on": "Transe",
+      "kind": "level",
+      "t0": 1110,
+      "t1": 1135,
+      "pts": [
+       [
+        1110,
+        0.55
+       ],
+       [
+        1135,
+        1
+       ]
+      ],
+      "why": "grandit avec la montée du morceau (18:30 → 18:55)"
+     },
+     {
+      "ph": 1110,
+      "on": "Peaux",
+      "kind": "level",
+      "t0": 1110,
+      "t1": 1135,
+      "pts": [
+       [
+        1110,
+        0.55
+       ],
+       [
+        1135,
+        1
+       ]
+      ],
+      "why": "grandit avec la montée du morceau (18:30 → 18:55)"
+     }
+    ]
+   }
   },
   {
    "id": "p01231",
@@ -1927,8 +2142,8 @@
   {
    "id": "p02183",
    "num": "16",
-   "version": 3,
-   "hash": "tapjualb9z",
+   "version": 4,
+   "hash": "2gc9ivme0d8",
    "start": 2183,
    "end": 2326,
    "title": "Entrée dans la forêt millénaire",
@@ -2054,13 +2269,61 @@
      },
      "cid": "2301.3"
     }
-   ]
+   ],
+   "layers": {
+    "mods": [
+     {
+      "ph": 2183,
+      "on": "Canopée",
+      "kind": "level",
+      "t0": 2230,
+      "t1": 2326,
+      "pts": [
+       [
+        2230,
+        0.85
+       ],
+       [
+        2271,
+        1.2
+       ],
+       [
+        2300,
+        1.15
+       ],
+       [
+        2326,
+        0.8
+       ]
+      ],
+      "why": "le feuillage s'éclaire quand le saxophone est au plus fort (37:51), puis s'assombrit avant l'oiseau répétitif"
+     }
+    ],
+    "events": [
+     {
+      "k": "lib:Chute",
+      "on": 2314,
+      "span": 9,
+      "ov": {
+       "th": 0.6,
+       "count": 1,
+       "level": 0.9,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "la première feuille morte tombe quand la forêt commence à tourner à l'automne"
+     }
+    ]
+   }
   },
   {
    "id": "p02326",
    "num": "17",
-   "version": 2,
-   "hash": "1cftmr8x03n",
+   "version": 3,
+   "hash": "1alqjpsttb1",
    "start": 2326,
    "end": 2376,
    "title": "Phase expérimentale : oiseau répétitif",
@@ -2105,13 +2368,57 @@
      }
     ]
    },
-   "events": []
+   "events": [],
+   "layers": {
+    "mods": [
+     {
+      "ph": 2326,
+      "on": "Infini",
+      "kind": "level",
+      "t0": 2326,
+      "t1": 2376,
+      "pts": [
+       [
+        2326,
+        0.75
+       ],
+       [
+        2352,
+        1.05
+       ],
+       [
+        2376,
+        0.85
+       ]
+      ],
+      "why": "la montée sans fin prend de la force au milieu de la phase, puis laisse venir l'orgue"
+     }
+    ],
+    "events": [
+     {
+      "k": "lib:Chute",
+      "on": 2364,
+      "span": 10,
+      "ov": {
+       "th": 2.9,
+       "count": 2,
+       "level": 0.9,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "deux feuilles tombent quand l'oiseau répétitif s'éteint"
+     }
+    ]
+   }
   },
   {
    "id": "p02376",
    "num": "18",
-   "version": 2,
-   "hash": "11okyxn3oz0",
+   "version": 3,
+   "hash": "ujgbledp3r",
    "start": 2376,
    "end": 2603,
    "title": "Forêt mystérieuse.",
@@ -2233,7 +2540,111 @@
      }
     ]
    },
-   "events": []
+   "events": [],
+   "layers": {
+    "mods": [
+     {
+      "ph": 2376,
+      "on": "Canopée",
+      "kind": "level",
+      "t0": 2376,
+      "t1": 2603,
+      "pts": [
+       [
+        2376,
+        1
+       ],
+       [
+        2388,
+        0.5
+       ],
+       [
+        2406,
+        0.5
+       ],
+       [
+        2432,
+        1
+       ],
+       [
+        2560,
+        1.1
+       ],
+       [
+        2603,
+        1
+       ]
+      ],
+      "why": "le feuillage s'efface devant l'orgue au paroxysme (39:50), puis revient avec les cloches"
+     }
+    ],
+    "events": [
+     {
+      "k": "lib:Chute",
+      "on": 2436,
+      "span": 11,
+      "ov": {
+       "th": -1.9,
+       "count": 2,
+       "level": 0.85,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "des feuilles tombent quand l'orgue est retombé"
+     },
+     {
+      "k": "lib:Chute",
+      "on": 2508,
+      "span": 11,
+      "ov": {
+       "th": 1.5,
+       "count": 3,
+       "level": 0.85,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "les feuilles tombent plus nombreuses, l'automne s'installe"
+     },
+     {
+      "k": "lib:Chute",
+      "on": 2574,
+      "span": 11,
+      "ov": {
+       "th": -0.4,
+       "count": 3,
+       "level": 0.85,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "les feuilles tombent pendant que les cloches se multiplient"
+     },
+     {
+      "k": "lib:Chute",
+      "on": 2601,
+      "span": 10,
+      "ov": {
+       "th": 2.3,
+       "count": 4,
+       "level": 1,
+       "set": [
+        "#C9772A",
+        "#E0B04A",
+        "#8A2F1C"
+       ]
+      },
+      "why": "les dernières feuilles de l'automne tombent avant le retour du vert"
+     }
+    ]
+   }
   },
   {
    "id": "p02603",
@@ -2294,8 +2705,8 @@
   {
    "id": "p02616",
    "num": "20",
-   "version": 3,
-   "hash": "89u7ujr7me",
+   "version": 4,
+   "hash": "a38pmwmx7t",
    "start": 2616,
    "end": 2711,
    "title": "Fontaines et oiseaux, chants magiques",
@@ -2373,7 +2784,63 @@
      },
      "cid": "2619"
     }
-   ]
+   ],
+   "layers": {
+    "mods": [
+     {
+      "ph": 2616,
+      "on": "Canopée",
+      "kind": "level",
+      "t0": 2616,
+      "t1": 2711,
+      "pts": [
+       [
+        2616,
+        0.85
+       ],
+       [
+        2658,
+        1.1
+       ],
+       [
+        2690,
+        1
+       ],
+       [
+        2711,
+        0.5
+       ]
+      ],
+      "why": "le vert respire avec les voix, au plus clair vers 44:18, et s'éteint avec la fin du mix"
+     },
+     {
+      "ph": 2616,
+      "on": "Fontaine",
+      "kind": "level",
+      "t0": 2622,
+      "t1": 2711,
+      "pts": [
+       [
+        2622,
+        0.8
+       ],
+       [
+        2658,
+        1.1
+       ],
+       [
+        2685,
+        0.9
+       ],
+       [
+        2711,
+        0.4
+       ]
+      ],
+      "why": "l'eau suit doucement la force des chants, puis se tarit à la fin"
+     }
+    ]
+   }
   }
  ]
 }
