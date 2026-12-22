@@ -71,7 +71,7 @@ Ne sont pas versionnés : l'audio, la copie complète sans perte du mix (`mix-co
 
 Le bouton **publish phases** (en haut de la page, à côté du choix du mix) publie **toutes les phases** du mix d'un coup dans `<mix>/publish/<utilisateur>_phases.json` puis l'envoie sur GitHub. Le nom d'utilisateur est **toujours en préfixe du fichier** : si deux personnes publient en même temps, chacune écrit dans son propre fichier et rien n'est écrasé.
 
-Chaque phase publiée contient son texte du descriptif, ses réglages d'effets, ses events (copies comprises), ses variations et events automatiques (`layers.js`, depuis la version 3.1.0 de l'outil) et son timing dans le mix, avec un numéro de version propre : il augmente seulement quand le contenu de la phase change. Le `CONTEXT.md` et la carte visuelle d'ambisonie partent avec, s'ils existent.
+Chaque phase publiée contient son texte du descriptif, ses réglages d'effets, ses events (copies comprises), ses variations et events automatiques (`layers.js`, depuis la version 3.1.0 de l'outil ; prendre la **3.1.1** ou plus récente pour récupérer aussi les effets d'une phase absente de ton mix) et son timing dans le mix, avec un numéro de version propre : il augmente seulement quand le contenu de la phase change. Le `CONTEXT.md` et la carte visuelle d'ambisonie partent avec, s'ils existent.
 
 ## Récupérer une phase
 
