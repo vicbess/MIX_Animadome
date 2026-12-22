@@ -184,7 +184,7 @@ Règle de l'auteur : **une anim secondaire découle forcément d'une anim primai
 Chaque collaborateur ajoute ses propres notes durables sous un titre `### Notes de <utilisateur>` pour éviter les conflits d'édition ; la partie ci-dessus est tenue par le propriétaire du mix.
 
 <!-- STYLE-MIX:DEBUT (géré par « Gérer ce Mix ») -->
-Règle : toute animation de ce mix respecte la description globale et s'inspire de ces couleurs et de leurs nuances (teinte à ±15°, variations de clarté, fondus doux entre couleurs voisines). Le descriptif d'une phase prévaut : une couleur qu'il nomme peut être utilisée même si elle n'est pas dans le nuancier.
+Règle : toute animation de ce mix respecte la description globale et s'inspire de ces couleurs et de leurs nuances (teinte à ±15°, variations de clarté, fondus doux entre couleurs voisines). Parts de lumière à viser : dominante ≈ 50 %, importante ≈ 25 %, tertiaire ≈ 15 %, accent ≈ 8 % (touches sur les détails), flash ≈ 2 % (uniquement éclats brefs et coups forts). Le descriptif d'une phase prévaut : une couleur qu'il nomme peut être utilisée même si elle n'est pas dans le nuancier.
 
 ## Description globale du mix
 Une éruption volcanique en 49:37, sur une drum & bass menée par la batterie et la caisse claire, avec des passages dubstep. Le dôme est le volcan, vu de l'intérieur puis de loin.
@@ -198,5 +198,9 @@ Pas de passage abrupt entre deux phases. Flashs réservés aux explosions et aux
 À éviter : un effet global sans raison musicale, un dôme plein et uniforme.
 Les phases 26 et 27, la forêt qui brûle, sont la référence : ne pas les dénaturer.
 
+## Nuancier du mix
+Couleurs choisies : #8a1500, #ff3a1e, #ff5a00, #ffb45a, #ffe9a0, #7a2bd6, #2f55ff
+Rôles : dominante (≈ 50 %) #8a1500 ; importante (≈ 25 %) #ff3a1e ; tertiaire (≈ 15 %) #ff5a00 ; accent (≈ 8 %) #ffb45a, #ffe9a0, #7a2bd6, #2f55ff
+Nuances conseillées : #420000 #670000 #8a1500 #9e3d18 #a75e3a | #a9002a #d60126 #ff3a1e #ff6b31 #ff985d | #ad191f #d83614 #ff5a00 #ff832e #ffab63 | #bd733d #e09247 #ffb45a #ffd47e #ffeda7 | #c5a46e #e3c684 #ffe9a0 #fef4b1 #f6f6c2 | #30008d #5304b5 #7a2bd6 #9a4dde #b26ed9 | #0026a2 #003cd4 #2f55ff #6270ff #8b8aff
+
 <!-- STYLE-MIX:FIN -->
-NUANCIER-PROPOSE: #8a1500, #ff3a1e, #ff5a00, #ffb45a, #ffe9a0, #7a2bd6, #2f55ff
